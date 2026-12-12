@@ -1,0 +1,314 @@
+{
+  "train": {
+    "per_group": {
+      "en/hotel": {
+        "num_sentences": 1255,
+        "num_triplets": 1630,
+        "num_unique_aspects": 221,
+        "polarity_distribution": {
+          "positive": 1335,
+          "negative": 253,
+          "neutral": 42
+        }
+      },
+      "en/laptop": {
+        "num_sentences": 1264,
+        "num_triplets": 1758,
+        "num_unique_aspects": 409,
+        "polarity_distribution": {
+          "positive": 1108,
+          "negative": 539,
+          "neutral": 111
+        }
+      },
+      "en/restaurant": {
+        "num_sentences": 1264,
+        "num_triplets": 1989,
+        "num_unique_aspects": 549,
+        "polarity_distribution": {
+          "positive": 1369,
+          "neutral": 62,
+          "negative": 558
+        }
+      },
+      "vi/hotel": {
+        "num_sentences": 1253,
+        "num_triplets": 1618,
+        "num_unique_aspects": 213,
+        "polarity_distribution": {
+          "positive": 1323,
+          "negative": 253,
+          "neutral": 42
+        }
+      },
+      "vi/laptop": {
+        "num_sentences": 1263,
+        "num_triplets": 1757,
+        "num_unique_aspects": 377,
+        "polarity_distribution": {
+          "positive": 1107,
+          "negative": 539,
+          "neutral": 111
+        }
+      },
+      "vi/restaurant": {
+        "num_sentences": 1262,
+        "num_triplets": 1987,
+        "num_unique_aspects": 544,
+        "polarity_distribution": {
+          "positive": 1367,
+          "neutral": 62,
+          "negative": 558
+        }
+      },
+      "zh/hotel": {
+        "num_sentences": 1255,
+        "num_triplets": 1626,
+        "num_unique_aspects": 224,
+        "polarity_distribution": {
+          "positive": 1332,
+          "negative": 252,
+          "neutral": 42
+        }
+      },
+      "zh/laptop": {
+        "num_sentences": 1263,
+        "num_triplets": 1757,
+        "num_unique_aspects": 394,
+        "polarity_distribution": {
+          "positive": 1107,
+          "negative": 539,
+          "neutral": 111
+        }
+      },
+      "zh/restaurant": {
+        "num_sentences": 1260,
+        "num_triplets": 1983,
+        "num_unique_aspects": 509,
+        "polarity_distribution": {
+          "positive": 1364,
+          "neutral": 62,
+          "negative": 557
+        }
+      }
+    },
+    "combined": {
+      "num_sentences": 11339,
+      "num_triplets": 16105,
+      "num_unique_aspects": 2953,
+      "polarity_distribution": {
+        "negative": 4048,
+        "positive": 11412,
+        "neutral": 645
+      }
+    }
+  },
+  "dev": {
+    "per_group": {
+      "en/hotel": {
+        "num_sentences": 308,
+        "num_triplets": 354,
+        "num_unique_aspects": 76,
+        "polarity_distribution": {
+          "positive": 271,
+          "negative": 67,
+          "neutral": 16
+        }
+      },
+      "en/laptop": {
+        "num_sentences": 326,
+        "num_triplets": 440,
+        "num_unique_aspects": 156,
+        "polarity_distribution": {
+          "positive": 279,
+          "neutral": 24,
+          "negative": 137
+        }
+      },
+      "en/restaurant": {
+        "num_sentences": 316,
+        "num_triplets": 507,
+        "num_unique_aspects": 183,
+        "polarity_distribution": {
+          "negative": 143,
+          "positive": 341,
+          "neutral": 23
+        }
+      },
+      "vi/hotel": {
+        "num_sentences": 308,
+        "num_triplets": 354,
+        "num_unique_aspects": 64,
+        "polarity_distribution": {
+          "positive": 271,
+          "negative": 67,
+          "neutral": 16
+        }
+      },
+      "vi/laptop": {
+        "num_sentences": 326,
+        "num_triplets": 440,
+        "num_unique_aspects": 148,
+        "polarity_distribution": {
+          "positive": 279,
+          "neutral": 24,
+          "negative": 137
+        }
+      },
+      "vi/restaurant": {
+        "num_sentences": 316,
+        "num_triplets": 507,
+        "num_unique_aspects": 182,
+        "polarity_distribution": {
+          "negative": 143,
+          "positive": 341,
+          "neutral": 23
+        }
+      },
+      "zh/hotel": {
+        "num_sentences": 308,
+        "num_triplets": 354,
+        "num_unique_aspects": 81,
+        "polarity_distribution": {
+          "positive": 271,
+          "negative": 67,
+          "neutral": 16
+        }
+      },
+      "zh/laptop": {
+        "num_sentences": 326,
+        "num_triplets": 440,
+        "num_unique_aspects": 156,
+        "polarity_distribution": {
+          "positive": 279,
+          "neutral": 24,
+          "negative": 137
+        }
+      },
+      "zh/restaurant": {
+        "num_sentences": 313,
+        "num_triplets": 503,
+        "num_unique_aspects": 177,
+        "polarity_distribution": {
+          "negative": 143,
+          "positive": 337,
+          "neutral": 23
+        }
+      }
+    },
+    "combined": {
+      "num_sentences": 2847,
+      "num_triplets": 3899,
+      "num_unique_aspects": 1089,
+      "polarity_distribution": {
+        "positive": 2669,
+        "negative": 1041,
+        "neutral": 189
+      }
+    }
+  },
+  "test": {
+    "per_group": {
+      "en/hotel": {
+        "num_sentences": 584,
+        "num_triplets": 975,
+        "num_unique_aspects": 146,
+        "polarity_distribution": {
+          "positive": 824,
+          "negative": 132,
+          "neutral": 19
+        }
+      },
+      "en/laptop": {
+        "num_sentences": 532,
+        "num_triplets": 757,
+        "num_unique_aspects": 223,
+        "polarity_distribution": {
+          "negative": 245,
+          "positive": 470,
+          "neutral": 42
+        }
+      },
+      "en/restaurant": {
+        "num_sentences": 544,
+        "num_triplets": 799,
+        "num_unique_aspects": 263,
+        "polarity_distribution": {
+          "negative": 176,
+          "positive": 583,
+          "neutral": 40
+        }
+      },
+      "vi/hotel": {
+        "num_sentences": 583,
+        "num_triplets": 973,
+        "num_unique_aspects": 151,
+        "polarity_distribution": {
+          "positive": 822,
+          "negative": 132,
+          "neutral": 19
+        }
+      },
+      "vi/laptop": {
+        "num_sentences": 532,
+        "num_triplets": 757,
+        "num_unique_aspects": 198,
+        "polarity_distribution": {
+          "negative": 245,
+          "positive": 470,
+          "neutral": 42
+        }
+      },
+      "vi/restaurant": {
+        "num_sentences": 541,
+        "num_triplets": 796,
+        "num_unique_aspects": 257,
+        "polarity_distribution": {
+          "negative": 176,
+          "positive": 580,
+          "neutral": 40
+        }
+      },
+      "zh/hotel": {
+        "num_sentences": 584,
+        "num_triplets": 975,
+        "num_unique_aspects": 143,
+        "polarity_distribution": {
+          "positive": 824,
+          "negative": 132,
+          "neutral": 19
+        }
+      },
+      "zh/laptop": {
+        "num_sentences": 532,
+        "num_triplets": 757,
+        "num_unique_aspects": 215,
+        "polarity_distribution": {
+          "negative": 245,
+          "positive": 470,
+          "neutral": 42
+        }
+      },
+      "zh/restaurant": {
+        "num_sentences": 540,
+        "num_triplets": 794,
+        "num_unique_aspects": 251,
+        "polarity_distribution": {
+          "negative": 176,
+          "positive": 579,
+          "neutral": 39
+        }
+      }
+    },
+    "combined": {
+      "num_sentences": 4972,
+      "num_triplets": 7583,
+      "num_unique_aspects": 1603,
+      "polarity_distribution": {
+        "negative": 1659,
+        "positive": 5622,
+        "neutral": 302
+      }
+    }
+  }
+}
