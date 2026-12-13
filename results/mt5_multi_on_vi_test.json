@@ -1,0 +1,324 @@
+{
+  "precision": 61.49,
+  "recall": 60.02,
+  "f1": 60.74,
+  "total_gold": 2176,
+  "total_pred": 2124,
+  "true_positives": 1306,
+  "macro_f1": 44.28,
+  "per_class": {
+    "positive": {
+      "precision": 66.48,
+      "recall": 66.77,
+      "f1": 66.62,
+      "tp": 1049,
+      "n_pred": 1578,
+      "n_gold": 1571
+    },
+    "negative": {
+      "precision": 51.16,
+      "recall": 47.65,
+      "f1": 49.34,
+      "tp": 243,
+      "n_pred": 475,
+      "n_gold": 510
+    },
+    "neutral": {
+      "precision": 19.72,
+      "recall": 14.74,
+      "f1": 16.87,
+      "tp": 14,
+      "n_pred": 71,
+      "n_gold": 95
+    }
+  },
+  "aspect_only": {
+    "precision": 70.8,
+    "recall": 70.2,
+    "f1": 70.5,
+    "tp": 1496,
+    "n_pred": 2113,
+    "n_gold": 2131
+  },
+  "polarity_acc_on_matched_aspects": 85.19,
+  "n_matched_aspects": 1533,
+  "polarity_confusion(gold->pred)": {
+    "positive": {
+      "positive": 1049,
+      "negative": 64,
+      "neutral": 19
+    },
+    "negative": {
+      "positive": 74,
+      "negative": 243,
+      "neutral": 21
+    },
+    "neutral": {
+      "positive": 30,
+      "negative": 19,
+      "neutral": 14
+    }
+  },
+  "explicit_only": {
+    "precision": 59.65,
+    "recall": 62.46,
+    "f1": 61.02,
+    "tp": 995,
+    "n_pred": 1668,
+    "n_gold": 1593
+  },
+  "null_only": {
+    "precision": 68.2,
+    "recall": 53.34,
+    "f1": 59.87,
+    "tp": 311,
+    "n_pred": 456,
+    "n_gold": 583
+  },
+  "n_sentences": 1656,
+  "per_domain": {
+    "hotel": {
+      "precision": 64.62,
+      "recall": 64.46,
+      "f1": 64.54,
+      "total_gold": 785,
+      "total_pred": 783,
+      "true_positives": 506,
+      "macro_f1": 42.7,
+      "per_class": {
+        "positive": {
+          "precision": 69.5,
+          "recall": 70.35,
+          "f1": 69.92,
+          "tp": 458,
+          "n_pred": 659,
+          "n_gold": 651
+        },
+        "negative": {
+          "precision": 41.28,
+          "recall": 38.79,
+          "f1": 40.0,
+          "tp": 45,
+          "n_pred": 109,
+          "n_gold": 116
+        },
+        "neutral": {
+          "precision": 20.0,
+          "recall": 16.67,
+          "f1": 18.18,
+          "tp": 3,
+          "n_pred": 15,
+          "n_gold": 18
+        }
+      },
+      "aspect_only": {
+        "precision": 71.26,
+        "recall": 72.38,
+        "f1": 71.82,
+        "tp": 553,
+        "n_pred": 776,
+        "n_gold": 764
+      },
+      "polarity_acc_on_matched_aspects": 88.77,
+      "n_matched_aspects": 570,
+      "polarity_confusion(gold->pred)": {
+        "positive": {
+          "positive": 458,
+          "negative": 19,
+          "neutral": 4
+        },
+        "negative": {
+          "positive": 23,
+          "negative": 45,
+          "neutral": 8
+        },
+        "neutral": {
+          "positive": 6,
+          "negative": 4,
+          "neutral": 3
+        }
+      },
+      "explicit_only": {
+        "precision": 61.94,
+        "recall": 68.85,
+        "f1": 65.21,
+        "tp": 389,
+        "n_pred": 628,
+        "n_gold": 565
+      },
+      "null_only": {
+        "precision": 75.48,
+        "recall": 53.18,
+        "f1": 62.4,
+        "tp": 117,
+        "n_pred": 155,
+        "n_gold": 220
+      },
+      "n_sentences": 583
+    },
+    "laptop": {
+      "precision": 56.58,
+      "recall": 54.67,
+      "f1": 55.61,
+      "total_gold": 653,
+      "total_pred": 631,
+      "true_positives": 357,
+      "macro_f1": 44.42,
+      "per_class": {
+        "positive": {
+          "precision": 60.96,
+          "recall": 63.19,
+          "f1": 62.05,
+          "tp": 242,
+          "n_pred": 397,
+          "n_gold": 383
+        },
+        "negative": {
+          "precision": 53.77,
+          "recall": 46.52,
+          "f1": 49.88,
+          "tp": 107,
+          "n_pred": 199,
+          "n_gold": 230
+        },
+        "neutral": {
+          "precision": 22.86,
+          "recall": 20.0,
+          "f1": 21.33,
+          "tp": 8,
+          "n_pred": 35,
+          "n_gold": 40
+        }
+      },
+      "aspect_only": {
+        "precision": 68.3,
+        "recall": 67.03,
+        "f1": 67.66,
+        "tp": 431,
+        "n_pred": 631,
+        "n_gold": 643
+      },
+      "polarity_acc_on_matched_aspects": 81.51,
+      "n_matched_aspects": 438,
+      "polarity_confusion(gold->pred)": {
+        "positive": {
+          "positive": 242,
+          "negative": 15,
+          "neutral": 10
+        },
+        "negative": {
+          "positive": 27,
+          "negative": 107,
+          "neutral": 8
+        },
+        "neutral": {
+          "positive": 11,
+          "negative": 10,
+          "neutral": 8
+        }
+      },
+      "explicit_only": {
+        "precision": 53.92,
+        "recall": 56.54,
+        "f1": 55.2,
+        "tp": 268,
+        "n_pred": 497,
+        "n_gold": 474
+      },
+      "null_only": {
+        "precision": 66.42,
+        "recall": 49.72,
+        "f1": 56.87,
+        "tp": 89,
+        "n_pred": 134,
+        "n_gold": 179
+      },
+      "n_sentences": 532
+    },
+    "restaurant": {
+      "precision": 62.39,
+      "recall": 60.03,
+      "f1": 61.19,
+      "total_gold": 738,
+      "total_pred": 710,
+      "true_positives": 443,
+      "macro_f1": 43.74,
+      "per_class": {
+        "positive": {
+          "precision": 66.86,
+          "recall": 64.99,
+          "f1": 65.91,
+          "tp": 349,
+          "n_pred": 522,
+          "n_gold": 537
+        },
+        "negative": {
+          "precision": 54.49,
+          "recall": 55.49,
+          "f1": 54.98,
+          "tp": 91,
+          "n_pred": 167,
+          "n_gold": 164
+        },
+        "neutral": {
+          "precision": 14.29,
+          "recall": 8.11,
+          "f1": 10.34,
+          "tp": 3,
+          "n_pred": 21,
+          "n_gold": 37
+        }
+      },
+      "aspect_only": {
+        "precision": 72.52,
+        "recall": 70.72,
+        "f1": 71.61,
+        "tp": 512,
+        "n_pred": 706,
+        "n_gold": 724
+      },
+      "polarity_acc_on_matched_aspects": 84.38,
+      "n_matched_aspects": 525,
+      "polarity_confusion(gold->pred)": {
+        "positive": {
+          "positive": 349,
+          "negative": 30,
+          "neutral": 5
+        },
+        "negative": {
+          "positive": 24,
+          "negative": 91,
+          "neutral": 5
+        },
+        "neutral": {
+          "positive": 13,
+          "negative": 5,
+          "neutral": 3
+        }
+      },
+      "explicit_only": {
+        "precision": 62.25,
+        "recall": 61.01,
+        "f1": 61.62,
+        "tp": 338,
+        "n_pred": 543,
+        "n_gold": 554
+      },
+      "null_only": {
+        "precision": 62.87,
+        "recall": 57.07,
+        "f1": 59.83,
+        "tp": 105,
+        "n_pred": 167,
+        "n_gold": 184
+      },
+      "n_sentences": 541
+    }
+  },
+  "meta": {
+    "model_path": "checkpoints/mt5_multi_wl_e6_s42/best_model",
+    "data_dir": "data/multi_domain_vi",
+    "split": "test",
+    "num_beams": 1
+  }
+}

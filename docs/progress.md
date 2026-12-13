@@ -79,11 +79,13 @@ Các công việc đã thực hiện:
   - [x] Huấn luyện hội tụ 8 epoch cho `baseline_e8_s42` (Test Micro-F1 = 64.55%, Macro-F1 = 46.43%) và `wl_p03_e8_s42` (Test Micro-F1 = 64.61%, Macro-F1 = 52.23%, Neutral F1 = 30.51%, Polarity Acc = 87.72%).
   - [x] Kiểm thử thành công trên 20 câu đánh giá tiếng Anh tự nhiên (`src/smoke_test_en.py`).
   - [x] Cập nhật tự động biểu đồ từ `results/*.json` (`docs/picture/generate_slide_charts.py`) và đồng bộ Slide/README.
-📌 GIAI ĐOÀN 5: Mở rộng Cuối kỳ (Final Term Scope - Đa ngôn ngữ)
-Thời gian dự kiến: Thực hiện sau khi kết thúc báo cáo giữa kỳ.
-Thuận lợi lớn: Codebase M-ABSA và mô hình mT5 vốn được xây dựng cho 21 ngôn ngữ.
-Nội dung thực hiện:
-Đổi tập dữ liệu huấn luyện hoặc kiểm thử sang dạng Đa ngôn ngữ (Ví dụ: Train trên tiếng Anh, Test trên tiếng Việt vi, hoặc Train hỗn hợp đa ngôn ngữ).
-Đánh giá tính khái quát hóa và khả năng chuyển giao xuyên ngôn ngữ (Cross-lingual Transfer).
-So sánh mô hình baseline mT5 với các LLM (LLaMA, Gemma) thông qua các file có sẵn trong eval_llm/.
-Hoàn thiện Technical Report và Báo cáo tổng kết đồ án.
+📌 GIAI ĐOÀN 5: Mở rộng Cuối kỳ (Final Term Scope - Đa ngôn ngữ & So sánh Kiến trúc) — HOÀN THÀNH 100%
+- [x] Xây dựng dữ liệu Đa miền × Đa ngôn ngữ (`en`, `vi`, `zh` — `data/multilingual_en_vi_zh`: 11,339 train / 2,847 dev / 4,972 test).
+- [x] Xây dựng trọn bộ kiến trúc **XLM-RoBERTa 2-Head Hard Parameter Sharing (+ NULL Head)** (`src/dataset_xlmr.py`, `src/model_xlmr.py`, `src/train_xlmr.py`, `src/evaluate_xlmr.py`).
+- [x] Huấn luyện trên Cloud GPU Kaggle P100 qua `notebooks/train_final_cloud.ipynb` và hoàn tất 16 thí nghiệm đối chuẩn (3 trục so sánh):
+  - **XLM-R 2-Head Multilingual:** EN `72.25%` (Macro `58.61%`), VI `66.57%` (Macro `53.59%`), ZH `69.28%` (Macro `54.04%`), Polarity Acc `>90%` trên cả 3 ngôn ngữ.
+  - **mT5-small Multilingual:** EN `65.99%`, VI `60.74%`, ZH `65.56%` (chứng minh Positive Cross-lingual Transfer vượt Monolingual EN `64.61%` & VI `59.17%`).
+  - **Zero-shot Cross-lingual:** BART-base `en -> vi` sụp đổ xuống `1.60%` vs mT5-small `16.56%` (VI) & `39.46%` (ZH).
+- [x] Kiểm thử thực tế 18 câu đa ngôn ngữ (`src/smoke_test_multilingual.py`).
+- [x] Nâng cấp Web UI `app.py` (4 Tab: Live Demo EN/VI/ZH cho cả XLM-R & Seq2Seq + Tab 4 so sánh 16 thí nghiệm).
+- [x] Xuất 4 biểu đồ Cuối kỳ tự động từ JSON (`docs/picture/generate_final_charts.py`), viết `docs/technical_report.md`, `docs/slide_cuoi_ky.md` và cập nhật `README.md`.

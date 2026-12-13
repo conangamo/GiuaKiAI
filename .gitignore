@@ -11,14 +11,14 @@ __pycache__/
 *.so
 .pytest_cache/
 
-# Large model weights (exceeds GitHub 100MB limit)
+# Large model weights & archives (exceeds GitHub 100MB limit)
 *.safetensors
 *.bin
 *.pt
 *.pth
 *.onnx
-checkpoints/**/model.safetensors
-checkpoints/**/pytorch_model.bin
+*.zip
+checkpoints/
 
 # OS generated files
 .DS_Store

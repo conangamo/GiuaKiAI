@@ -169,7 +169,7 @@ def decode_xlmr_prediction(sentence, offsets, attention_mask, bio_preds, sent_lo
         if attention_mask[i] == 0 or ce <= cs:
             i += 1
             continue
-        if bio_preds[i] == BIO2ID["B-ASP"]:
+        if bio_preds[i] in (BIO2ID["B-ASP"], BIO2ID["I-ASP"]):
             start_char = cs
             end_char = ce
             span_logits = [sent_logits[i]]

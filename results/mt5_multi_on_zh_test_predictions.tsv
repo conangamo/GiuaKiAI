@@ -1,0 +1,1657 @@
+domain	sentence	gold	prediction	exact_match
+hotel	糟糕位置、傲慢工作人员以及餐厅看上去更像军队食堂而不是酒店餐厅，所有这一切都导致这次酒店体验非常不愉快。	(位置, negative); (工作人员, negative)	(位置, negative); (工作人员, negative); (餐厅, negative); (酒店, negative); (酒店, negative)	0
+restaurant	它不是最便宜的寿司但每次都是值得的。	(寿司, neutral); (寿司, positive)	(寿司, negative)	0
+restaurant	土豆配菜美味极了，labne（酸奶酱）也同样美味。	(土豆配菜, positive); (labne（酸奶酱, positive)	(土豆配菜, positive); (labne(酸奶酱, positive)	0
+restaurant	首先，我们可爱的服务员布鲁克很快就过来为我拿下饮料订单。	(布鲁克, positive)	(服务员布鲁克, positive)	0
+restaurant	这个地方是我妈妈做的饭菜以外最好的。	(NULL, positive)	(地方, positive)	0
+restaurant	服务 不错。	(服务, neutral)	(服务, positive)	0
+hotel	41 绝对是一颗宝石，它很舒适，而且工作人员非常周到、真诚友好。	(工作人员, positive)	(宝石, positive); (工作人员, positive)	0
+restaurant	服务 有点慢，我们的 女服务员 花了很长时间才给我们账单，尽管当时不是很忙。	(服务, negative); (女服务员, negative)	(服务, negative); (女服务员, negative)	1
+restaurant	我喜欢它。	(NULL, positive)	(NULL, positive)	1
+hotel	好的一面是，他们确实允许我们提前入住，并且房间很干净。	(房间, positive); (NULL, positive)	(房间, positive)	0
+hotel	房间非常干净，浴室很漂亮，住宿条件非常现代化。	(房间, positive); (NULL, positive)	(房间, positive); (浴室, positive); (住宿, positive)	0
+restaurant	晚餐的第一部分，有两个淘气的孩子坐在我们附近......后来他们被一个可爱的青春期前儿童所取代，每次在她的餐桌上提到海鲜，她都会假装作呕。	(NULL, negative)	(NULL, negative)	1
+restaurant	从 食物 方面来说，还不错，但是考虑到 餐厅 并不是一个高档的地方，所以价格有点贵。	(食物, neutral); (餐厅, negative); (餐厅, neutral)	(食物, neutral); (餐厅, negative)	0
+hotel	酒店附近就有一家货币兑换商，他给我们兑换了美元，给了我们很优惠的价格。	(NULL, positive)	(酒店, positive)	0
+laptop	四核赛扬 n3160 获得了相当不错的接近 8000 辛烷值分数。	(四核赛扬 n3160, positive)	(四核赛扬 n3160, positive)	1
+laptop	声音 对我来说不错，但不如 外部扬声器。	(声音, positive); (外部扬声器, positive)	(声音, neutral); (外部扬声器, negative)	0
+hotel	工作人员非常友好且乐于助人。	(工作人员, positive)	(工作人员, positive)	1
+laptop	google docs运行良好。	(google docs, positive)	(google docs, positive)	1
+laptop	- 它运行起来很热！	(NULL, negative)	(NULL, positive)	0
+laptop	-电池寿命很长，与宣传的差不多 - 大概 7 到 10 小时，具体取决于屏幕亮度等变量以及您对它的要求。	(电池寿命, positive)	(电池寿命, neutral); (屏幕亮度, positive); (NULL, positive)	0
+hotel	浴室也很旧，而且漏水。	(浴室, negative)	(浴室, negative); (浴室, negative)	1
+restaurant	这是一个非常适合观赏人们的地方。	(地方, positive)	(NULL, positive)	0
+restaurant	即使提供独特的菜肴，煎饼也应该更大（至少 8 英寸）才能证明花费是合理的。	(煎饼, negative)	(菜肴, positive); (煎饼, neutral)	0
+restaurant	西雅图最佳 酒单	(酒单, positive)	(酒单, positive)	1
+hotel	该地理位置对于到达市中心的景点来说很方便，而且也有良好的公交和地铁连接前往苏荷区、格林威治村等地。	(地理位置, positive)	(地理位置, positive)	1
+hotel	房间和走廊有点旧了，但是一尘不染，而且有很多便利设施。	(房间, negative); (走廊, negative); (房间, positive); (走廊, positive); (便利设施, positive)	(房间, negative); (走廊, positive); (设施, positive)	0
+laptop	运行第一人称射击游戏相对较好。	(第一人称射击游戏, positive)	(第一人称射击游戏, positive)	1
+restaurant	永远是赢家。	(NULL, positive)	(NULL, positive)	1
+restaurant	龙虾烩饭鲈鱼是最好的。	(龙虾烩饭鲈鱼, positive)	(龙虾烩饭鲈鱼, positive)	1
+laptop	价格合理，品质优良笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	看起来，厕所经常被水淹没已经够糟糕了，但实际上，他们还让白蚁肆虐。	(NULL, negative)	(厕所, negative); (NULL, negative)	0
+restaurant	室外露台区有一个简短的菜单。	(菜单, neutral)	(室外露台区, positive)	0
+laptop	经过一个月的使用，磁盘（c:）一直以100％运行。	(NULL, negative)	(磁盘(c:, positive)	0
+hotel	附近有几家餐馆，而且酒店有非常好的免费早餐（2 份）。	(早餐, positive); (NULL, positive)	(早餐, positive)	0
+restaurant	尝试一下主厨精选寿司，因为烟熏黄尾鱼令人难以置信，而且卷也很美味。	(卷, positive); (烟熏黄尾鱼, positive); (主厨精选寿司, positive)	(主厨精选寿司, negative); (烟熏黄尾鱼, positive); (卷, positive)	0
+hotel	位置很好，靠近喧嚣的时代广场。	(位置, positive)	(位置, positive)	1
+hotel	干净整洁女服务员毛巾有点不稳定，但这不是问题海滩非常漂亮和干净，有很多娱乐活动，无论你喜欢什么	(NULL, positive); (女服务员, neutral); (海滩, positive)	(女服务员毛巾, positive); (海滩, positive)	0
+laptop	mx150 gaphics卡也相当糟糕。	(mx150 gaphics卡, negative)	(mx150 gaphics卡, negative)	1
+restaurant	我们分享了家庭拼盘，我特别喜欢酒糟黑鳕鱼。	(酒糟黑鳕鱼, positive)	(家庭拼盘, positive); (酒糟黑鳕鱼, positive)	0
+hotel	棒极了位置员工非常友好。	(位置, positive); (员工, positive)	(位置员工, positive)	0
+laptop	唯一的缺点是它不能运行原生的 Android 版本Microsoft Office，他们应该就这一点警告你。	(Microsoft Office, negative)	(NULL, negative)	0
+laptop	笔记本电脑立即启动，并且设置非常简单。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	唯一的抱怨是免费 wifi速度比较慢。	(免费 wifi, negative)	(wifi速度, negative)	0
+laptop	纳米边缘显示屏不错。	(纳米边缘显示屏, positive)	(纳米边缘显示屏, positive)	1
+laptop	我真的很喜欢它不笨重的特点。	(NULL, positive)	(NULL, positive)	1
+laptop	它只是关闭了并且无法重新打开。	(NULL, negative)	(NULL, negative)	1
+laptop	做任何事都很慢。	(NULL, negative)	(NULL, negative)	1
+laptop	对于有责任心的小学生来说很好电脑。	(电脑, positive)	(电脑, positive)	1
+laptop	我真的很高兴得到这个笔记本电脑！	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	很好 - 孩子们喜欢周末，这才是重点 - 但考虑到成本，可以更好地养活成年人	(NULL, positive)	(NULL, positive); (NULL, positive)	1
+hotel	唯一的抱怨是房间里的电视太小了。	(电视, negative)	(电视, negative)	1
+hotel	酒店位置优越位置，Sanjay 为我们推荐了很棒的晚餐，全程都非常乐于助人。	(位置, positive); (NULL, positive)	(位置, positive); (Sanjay, positive)	0
+laptop	尺寸 非常合适，可以轻松地将它与我的课本和笔记本一起放入我的挎包或背包中，并且有足够的空间。	(尺寸, positive); (NULL, positive)	(尺寸, positive)	0
+laptop	不用说，第三次去百思买是纯粹的回程，因为如此昂贵的设备却只得到 0/2 的折扣，这让人感觉很不好，你知道吗？	(设备, negative)	(设备, negative); (设备, negative)	1
+laptop	笔记本电脑 运行良好并且 包裹 准时送达。	(笔记本电脑, positive); (包裹, positive)	(笔记本电脑, positive); (包裹, positive)	1
+restaurant	– 我真的很喜欢在这里吃的顿饭。	(顿饭, positive)	(顿饭, positive)	1
+laptop	到 2018 年 6 月，键盘停止工作，我不得不拔下电源插头并重新启动。	(键盘, negative)	(键盘, negative)	1
+restaurant	这个地方很迷人，让人放松。	(地方, positive)	(地方, positive)	1
+restaurant	注意——对于热爱极品的人来说，它是真正的食物。	(食物, positive)	(食物, positive)	1
+laptop	总体而言，笔记本电脑给人一种坚固的感觉。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	我真的很喜欢位置，而且工作人员也很棒，因为我去的时候正值 Essence 音乐节	(位置, positive); (工作人员, positive)	(位置, positive); (工作人员, positive)	1
+restaurant	老可靠	(NULL, positive)	(NULL, positive)	1
+laptop	它有故障，几乎无法使用。	(NULL, negative)	(NULL, negative)	1
+hotel	老与小	(NULL, negative)	(NULL, positive)	0
+restaurant	此外，他们还提供美国最好的鹰嘴豆泥，淋上芳香的橄榄油（我相信这是传统方式）！	(鹰嘴豆泥, positive)	(鹰嘴豆泥, positive); (淋上芳香的橄榄油, positive)	0
+laptop	硬重启、重置、刷新 + 电源、esc + 刷新 + 电源、充电、让其耗尽，都无法让它恢复活力。	(NULL, negative)	(NULL, positive)	0
+hotel	豪华住宿，超值（以伦敦价格计算）。	(NULL, positive)	(NULL, positive)	1
+restaurant	多么棒的发现啊！	(NULL, positive)	(NULL, positive)	1
+hotel	我们一定会再来的，并且强烈推荐给任何去伦敦旅行的人！	(NULL, positive)	(NULL, positive)	1
+hotel	工作人员 非常有礼貌，房间 宽敞、干净。	(工作人员, positive); (房间, positive)	(工作人员, positive); (房间, positive)	1
+laptop	我给这个笔记本电脑两颗星的原因是因为总的来说我认为它的质量很好，特别是考虑到它的价格。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+restaurant	城里最友善的 服务员。	(服务员, positive)	(服务员, positive)	1
+restaurant	价格也合适。	(NULL, positive)	(NULL, positive)	1
+laptop	它又被锁上了。	(NULL, negative)	(NULL, negative)	1
+hotel	唯一的问题是 3 间卧室没有客厅房间也没有全套厨房	(房间, negative)	(卧室, negative); (房间, negative)	0
+laptop	它的速度更快，屏幕更漂亮，并且拥有两倍的内存和四倍的驱动器空间。	(NULL, positive); (屏幕, positive); (内存, positive); (驱动器空间, positive)	(NULL, positive); (屏幕, positive); (内存, positive); (驱动器空间, positive)	1
+hotel	我们的房间最近经过了重新装修，非常漂亮，甚至还有饮用水龙头。	(房间, positive)	(房间, positive); (饮用水龙头, positive)	0
+restaurant	致芝麻开门的主人......太棒了......我迫不及待地想回来到你们的餐厅吃饭！	(芝麻开门, positive)	(芝麻开门的主人, positive)	0
+restaurant	您一定会度过一段非常愉快的时光。	(NULL, positive)	(NULL, positive)	1
+laptop	无法连接到wifi，开启时调整时 amd屏幕闪烁。	(wifi, negative); (屏幕, negative)	(md屏幕, negative)	0
+restaurant	洋葱圈 很棒！	(洋葱圈, positive)	(洋葱圈, positive)	1
+restaurant	– 我第一次来这家餐厅吃饭是和我儿子一起，那真是太糟糕了！	(餐厅, negative)	(餐厅, negative)	1
+hotel	这家汽车旅馆一直很受欢迎，因为它靠近福尔瑟姆街和夜生活场所 - 但现在它变得更好了，因为它获得了 AAA 一钻评级并升级了房间。	(汽车旅馆, positive); (房间, positive)	(汽车旅馆, positive); (房间, positive)	1
+laptop	这无疑是目前最好的整体chromebook（价格低于 500 美元）。	(chromebook, positive)	(chromebook, positive)	1
+laptop	快速运送，产品与描述完全一致，正品苹果，全新，原厂密封在盒子中。	(运送, positive); (产品, positive)	(运送, positive); (苹果, positive); (NULL, positive)	0
+laptop	它重量很轻但感觉非常耐用和坚固。	(NULL, positive)	(NULL, positive); (NULL, positive)	1
+restaurant	除非你只是来喝几杯，否则我不建议你去这里。	(NULL, negative)	(NULL, negative)	1
+restaurant	我找到了新家并且刚刚搬进来并且签订了长期租约。	(NULL, positive)	(NULL, positive)	1
+laptop	这个产品太棒了——很棒制造质量，屏幕分辨率，键盘——直到有一天它无法开机了。	(产品, positive); (制造质量, positive); (屏幕分辨率, positive); (键盘, positive); (NULL, negative)	(制造质量, positive); (屏幕分辨率, positive); (键盘, positive)	0
+laptop	我注意到电池电量无缘无故降到了 67%。	(电池, negative)	(电池电量, negative)	0
+hotel	西雅图的好住处	(NULL, positive)	(NULL, positive)	1
+hotel	我们住在桥到桥景观房间 - 价格昂贵 - 但我们在住在酒店时并没有感到任何特别的待遇。	(房间, negative); (酒店, negative)	(酒店, negative)	0
+restaurant	而且他们把所有东西都包装得很好，所以不会洒出来。	(NULL, positive)	(NULL, positive)	1
+laptop	屏幕 可以保持在任意位置，只要您将其稳固地放置即可使用触摸（1：屏幕）。	(屏幕, neutral)	(屏幕, positive)	0
+laptop	我差点就退货了，以后再也不买其他产品了宏碁产品。	(宏碁产品, negative)	(宏碁产品, negative)	1
+restaurant	首先，大约 8-10 盎司橙汁的价格为 3 美元。	(橙汁, negative)	(橙汁, neutral)	0
+restaurant	美味可口	(NULL, positive)	(NULL, positive)	1
+laptop	所以我会避免这种情况，而且我几乎避免了可能是问题一部分的optane 驱动器。	(optane 驱动器, negative)	(optane 驱动器, negative)	1
+laptop	使用一段时间后，我发现功能确实很有用。	(功能, positive)	(NULL, positive)	0
+hotel	阿斯特皇冠假日酒店 是一家很棒的酒店。我们在 阿斯特皇冠假日酒店 的住宿非常愉快。	(阿斯特皇冠假日酒店, positive)	(阿斯特皇冠假日酒店, positive)	1
+laptop	另一件小事是扬声器声音不够大。	(扬声器, negative)	(扬声器声音, negative)	0
+hotel	绝对会再次入住。	(NULL, positive)	(NULL, positive)	1
+hotel	优点 - 允许携带宠物 - 大堂每天早晨提供有机咖啡和茶 - Aveda洗漱用品 - 柔软浴袍 - 葡萄酒很棒接待处 - 柔软极了床单缺点 - 房间大小 -	(浴袍, positive); (洗漱用品, positive); (床单, positive); (接待处, positive)	(大堂, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间, positive); (房间	0
+hotel	干净、装饰可爱、舒适（4 张床）。	(床, positive)	(NULL, positive); (床, positive)	0
+restaurant	我品尝了她盘子里的所有三道菜，味道都很棒。	(盘子, positive)	(三道菜, positive)	0
+hotel	非常有帮助且友好。	(NULL, positive)	(NULL, positive)	1
+laptop	更新操作系统后，我尝试恢复出厂设置，但 8 小时内电量仍然消耗了 9%。	(操作系统, neutral)	(操作系统, negative)	0
+hotel	工作人员非常友好并在各种旅游等方面提供了许多有用的建议。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	哦，我忘了说了，他们没有面包服务。	(NULL, negative)	(服务, negative)	0
+hotel	非常值得	(NULL, positive)	(NULL, positive)	1
+hotel	我住了 4 晚，共付了 535.00 美元。	(NULL, positive)	(NULL, negative)	0
+restaurant	好清酒，好食物——说实话，我根本不太了解日本食物。	(清酒, positive); (食物, positive)	(清酒, positive); (食物, positive)	1
+hotel	优秀位置和景观！	(位置, positive)	(位置, positive); (景观, positive)	0
+laptop	我起初因为价格而犹豫不决，但我不得不说，这确实是一台令人惊叹的机器。	(NULL, neutral); (机器, positive)	(机器, positive)	0
+restaurant	作为我的主菜，我非常喜欢烤阿拉斯加海扇贝搭配瑞士甜菜、洋蓟心、茴香和托斯卡纳佩科里诺奶酪。	(烤阿拉斯加海扇贝, positive)	(烤阿拉斯加海扇贝, positive); (瑞士甜菜, positive); (洋蓟心, positive); (茴香和托斯卡纳佩科里诺奶酪, positive)	0
+laptop	这是我的第三台三星 chromebook，我将继续使用它品牌。	(三星 chromebook, positive); (品牌, positive)	(三星 chromebook, positive)	0
+restaurant	很棒服务	(服务, positive)	(服务, positive)	1
+hotel	良好位置，被动 - 主动服务	(位置, positive); (服务, neutral)	(位置, positive); (服务, negative)	0
+hotel	该酒店距离亚历山大广场仅几步之遥，那里拥有非常高效的地铁系统，可覆盖柏林的大部分地区。	(酒店, positive)	(酒店, positive)	1
+restaurant	气氛还不错。	(气氛, neutral)	(气氛, positive)	0
+laptop	当它运转时，效果很好。	(NULL, negative)	(NULL, positive)	0
+hotel	很喜欢我们的斯波尔丁酒店非常好位置，位于中心位置，靠近剧院和购物中心。	(斯波尔丁酒店, positive); (位置, positive)	(位置, positive)	0
+laptop	这macbook真是一件幸事，如果没有它我会感到有些失落。	(macbook, positive)	(macbook, negative)	0
+laptop	我很少使用键盘。	(键盘, negative)	(键盘, negative)	1
+hotel	我和我的新未婚夫去了新奥尔良，我们住在运河街的Doubletree酒店，玩得很开心。	(Doubletree, positive)	(NULL, positive)	0
+restaurant	由于没有人在桌边停留，所以我们可能有的任何其他需求都无法得到满足。	(NULL, negative)	(NULL, negative)	1
+restaurant	虽然不是最新鲜的海鲜，但是味道和外观还不错。	(海鲜, neutral)	(海鲜, positive); (外观, positive)	0
+hotel	现代、优秀床、优秀位置（尽管它靠近伦勃朗	(NULL, positive); (床, positive); (位置, positive)	(床, positive); (位置, positive)	0
+hotel	我再也不会住在这里了。	(NULL, negative)	(NULL, positive)	0
+hotel	工作人员 很热情。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	我知道很多人都有自己喜欢的披萨类型和披萨餐厅，但是 Mioposto 的披萨质量不佳，味道也不好。	(披萨, negative)	(披萨, negative); (Mioposto 的披萨, negative)	0
+laptop	声音真的很糟糕而且很刺耳。	(声音, negative)	(声音, negative)	1
+hotel	唯一更好的是酒店员工！	(员工, positive)	(酒店员工, positive)	0
+laptop	这终于是我一直在等待的 chromebook，它不是价值 1300 美元的像素。	(chromebook, positive)	(chromebook, negative)	0
+laptop	也许如果没有互联网连接，这个东西确实很糟糕。	(NULL, negative)	(互联网连接, negative)	0
+hotel	巴塞罗那的完美住宿	(NULL, positive)	(NULL, positive)	1
+hotel	酒店的位置很棒，就在海滩对面，附近有很多餐馆和商店。	(酒店的位置, positive)	(位置, positive)	0
+laptop	我用了四天了，效果非常好。	(NULL, positive)	(NULL, positive)	1
+restaurant	这是一个享用美味餐点的好地方。	(餐点, positive)	(地方, positive)	0
+restaurant	如果外面天气好的话，可以要求一张阳台的桌子。	(阳台, positive)	(阳台, neutral)	0
+restaurant	每次都很喜欢	(NULL, positive)	(NULL, positive)	1
+laptop	我喜欢它的大小刚好适合全尺寸键盘（不是带数字键盘，而是全尺寸按键）。	(NULL, positive); (键盘, positive)	(键盘, positive); (按键, positive)	0
+restaurant	如果你来到该地区你一定不会失望。	(NULL, positive)	(NULL, positive)	1
+laptop	屏幕大约每 30 秒闪烁一秒钟。	(屏幕, negative)	(屏幕, neutral)	0
+restaurant	坐下后大约花了 30 分钟才终于吃到饭。	(NULL, negative)	(NULL, positive)	0
+restaurant	酒单 很棒，食物让我想起了最近去意大利的旅行。	(酒单, positive)	(酒单, positive); (食物, positive)	0
+laptop	这太完美了。	(NULL, positive)	(NULL, positive)	1
+hotel	我以前使用过酒店，将来还会继续使用。	(酒店, positive)	(酒店, neutral)	0
+laptop	当您将所有这些优势叠加起来，并以 299 美元的价格出售时，您将获得一款相当令人印象深刻的价值主张chromebook。	(chromebook, positive)	(chromebook, positive)	1
+restaurant	食物 很美味，令人胃口大开。	(食物, positive)	(食物, positive)	1
+restaurant	我喜欢这个地方！	(地方, positive)	(地方, positive)	1
+laptop	使用应用程序时有触摸屏真是太好了，而且我可以根据我正在做的事情无缝过渡回使用触控板/键盘。	(触摸屏, positive)	(触摸屏, positive)	1
+laptop	我喜欢键盘和触控板——我现在终于明白为什么这两者都获得好评了。	(键盘, positive); (触控板, positive)	(键盘, positive); (触控板, positive)	1
+laptop	笔记本电脑仅使用 3 个月就出现故障并停止工作。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+hotel	泳池边的毛巾用完了，泳池边的服务员也不够（1），肋眼牛排（2）晚餐很差，等了 45 分钟。	(服务员, negative); (晚餐, negative)	(泳池边毛巾, negative); (肋眼牛排(2)晚餐, negative)	0
+hotel	这家酒店没有什么特别之处，健身房很古雅，房间很小，浴室实际上很大，大约是卧室的一半大小……	(健身房, negative); (房间, negative); (房间, positive)	(健身房, positive); (房间, neutral); (浴室, neutral)	0
+restaurant	它很朴实，很隐秘。	(NULL, positive)	(NULL, positive)	1
+hotel	完美位置位置，位置，位置！	(位置, positive)	(位置, positive); (位置, positive); (位置, positive)	1
+restaurant	食物 很好，但比平常 莎莎酱 稍微好吃一点。	(食物, positive); (莎莎酱, positive)	(食物, positive); (莎莎酱, positive)	1
+hotel	我在这家酒店住得很愉快。	(NULL, positive)	(酒店, positive)	0
+hotel	特别感谢Karda帮助安排骑马旅行！	(Karda, positive)	(Karda, positive)	1
+restaurant	享用美味的夜宵食物。	(食物, positive)	(夜宵食物, positive)	0
+restaurant	室内氛围很现代。	(室内氛围, positive)	(室内氛围, positive)	1
+restaurant	我们后来又回来了，并且获得了很棒的体验，品尝了更多的小吃和各种各样的啤酒（冰凉、美味）。	(啤酒, positive); (NULL, positive)	(NULL, positive); (小吃, positive); (啤酒, positive)	0
+hotel	尽管位置很好，但是如果我知道房间是这个样子，我就会去罗斯福酒店了。	(位置, positive)	(位置, positive); (房间, positive)	0
+hotel	靠近杂志街 (Magazine Street) 上的一些不错的餐厅和大型全食超市。	(NULL, positive)	(餐厅, positive); (全食超市, positive)	0
+laptop	我订购了一个，但触摸板无法正常工作。	(触摸板, negative)	(触摸板, negative)	1
+restaurant	在我们团体中的一名成员被一名女服务员反复撞倒后，我们礼貌地请求他不要被撞，这让那名女服务员开始破口大骂。	(女服务员, negative)	(女服务员, negative)	1
+restaurant	柜台后面的服务员 总是友好而乐于助人。	(柜台后面的服务员, positive)	(服务员, positive)	0
+restaurant	我喜欢珍宝蟹，在 Ray's 你可以用大约 6 种不同的方式享用它们！	(珍宝蟹, positive)	(珍宝蟹, positive)	1
+restaurant	寿司非常新鲜？你会觉得海洋就在他们家的后院，这可不是开玩笑！	(寿司, positive)	(寿司, positive)	1
+restaurant	– 我很喜欢南瓜馄饨和山羊奶酪面疙瘩（一盘里有 5 个大面疙瘩，而不是 20 个左右的小面疙瘩），我姐姐也很喜欢她菠菜和土豆泥上的菲力牛排。	(南瓜馄饨, positive); (山羊奶酪面疙瘩, positive); (菠菜和土豆泥上的菲力牛排, positive)	(南瓜馄饨和山羊奶酪面疙瘩, positive); (菲力牛排, positive)	0
+hotel	我绝对会再次住在那里。	(NULL, positive)	(NULL, positive)	1
+restaurant	很显然他并不真的关心。	(NULL, negative)	(NULL, negative)	1
+laptop	如果确实是软件问题而且已经修复，我强烈推荐这个设备。	(设备, positive)	(设备, negative)	0
+hotel	对于一家机场酒店来说，它出奇的安静，房间极其舒适且准备充分，工作人员都非常乐于助人且彬彬有礼。	(酒店, positive); (房间, positive); (工作人员, positive)	(NULL, positive); (房间, positive); (工作人员, positive)	0
+hotel	坐落在共和广场 (Plazza Della Republica)，风景优美，是一家美丽的 酒店，拥有一流的 房间 和一流的餐厅，以及我们曾遇到过的训练有素的 员工， 服务 也是首屈一指的，经理应该为自己感到自豪。	(酒店, positive); (房间, positive); (员工, positive); (服务, positive)	(酒店, positive); (房间, positive); (餐厅, positive); (员工, positive); (服务, positive); (服务, positive); (员工, positive)	0
+restaurant	我可能不是寿司大师，但我可以告诉你，这里的食物只是一般，没有什么特别之处。	(食物, negative)	(食物, neutral)	0
+hotel	房间很好，一尘不染，早餐很棒，但是	(早餐, positive)	(房间, positive); (早餐, positive); (早餐, positive)	0
+laptop	到目前为止，我已经加载了许多游戏、密码库、几个生产力应用程序、Skype、Spotify 和一些网络扫描Android 应用程序，它们都运行良好。	(NULL, positive); (Android 应用程序, positive)	(游戏, positive); (存储程序, positive); (Android 应用程序, positive)	0
+restaurant	寿司 很棒而且 服务员 很快。	(寿司, positive); (服务员, positive)	(寿司, positive); (服务员, positive)	1
+hotel	探索旧金山的绝佳基地 第一次探索旧金山时在这里住了 3 天 - 真是个好地方！	(NULL, positive)	(地方, positive)	0
+laptop	背光 相当，但 mbp 变得更亮。	(背光, positive); (mbp, positive)	(背光, neutral); (mbp, positive)	0
+restaurant	在这种情况发生之前，我的建议是远离。	(NULL, negative)	(NULL, negative)	1
+hotel	当我退房时，工作人员指责我试图节省迷你吧的购买费用。	(工作人员, negative)	(工作人员, negative)	1
+laptop	然而，如果你想要一台真正快速的chromebook，它就很棒。	(chromebook, positive)	(chromebook, positive)	1
+laptop	当我将它送回acer修理时，他们只是说它被水损坏了，无法修复。	(acer, negative)	(acer修理, negative)	0
+hotel	商务旅客、游客的绝佳选择非常好的酒店。	(酒店, positive)	(酒店, positive)	1
+hotel	我希望再次回去，这次是为了度蜜月。	(NULL, positive)	(NULL, positive)	1
+hotel	太愉快了！	(NULL, positive)	(NULL, positive)	1
+hotel	唯一的缺点——这不是什么秘密——就是个房间很小（尽管布置得很好）并且浴室个房间是共用的（至少我的是）。	(个房间, negative); (个房间, positive)	(房间, negative); (浴室个房间, negative)	0
+laptop	该单位的起始成本为 275 美元，因此不值得修理。	(单位, negative)	(单位, negative)	1
+restaurant	我们只在西雅图呆了一晚，我很高兴我们选择了光芒作为晚餐！	(光芒, positive)	(光芒, positive)	1
+restaurant	工作人员 真的很友好。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	鹰嘴豆咖喱（chana masala）也非常棒。	(鹰嘴豆咖喱（chana masala, positive)	(鹰嘴豆咖喱(chana masala, positive)	0
+hotel	酒店提供的出租车服务非常友好且乐于助人。	(出租车服务, positive)	(酒店, positive)	0
+hotel	有了好的酒店设施和友好而乐于助人的工作人员，我发现自己能够完成我的生意并享受一些因波旁街而闻名的夜生活。	(设施, positive); (工作人员, positive)	(酒店设施, positive); (工作人员, positive)	0
+laptop	我的acer aspiree 15 工作正常一天，然后就自动关机了。	(acer aspire, positive); (acer aspire, negative)	(acer aspiree 14, neutral)	0
+hotel	我花了 48 小时才收到回复，而且到现在为止还没有人打电话告诉我那天晚上到底发生了什么。	(NULL, negative)	(NULL, negative)	1
+hotel	一切都很棒：游泳池、海滩、食物、鸡尾酒，但有个问题：房间有股难闻的气味，肯定不是 5 星，而是 3 星。	(游泳池, positive); (海滩, positive); (食物, positive); (鸡尾酒, positive); (房间, negative)	(游泳池, positive); (海滩, positive); (食物, negative); (鸡尾酒, negative)	0
+hotel	食物 很棒，您可以从 5 家不同的餐厅中进行选择。	(食物, positive)	(食物, positive)	1
+restaurant	最好食物，卓越服务	(食物, positive); (服务, positive)	(食物, positive); (服务, positive)	1
+hotel	热情而高效的工作人员使一切进行得非常顺利，我们的房间也很漂亮。	(工作人员, positive); (房间, positive)	(工作人员, positive); (房间, positive)	1
+restaurant	咖喱鸡和鸡肉咖喱是我最喜欢的肉类菜肴。	(咖喱鸡, positive); (鸡肉咖喱, positive)	(咖喱鸡和鸡肉咖喱, positive)	0
+hotel	下次去新西兰一定会再次入住	(NULL, positive)	(NULL, positive)	1
+hotel	房间宽敞、干净，工作人员非常乐于助人、友好。	(房间, positive); (工作人员, positive)	(房间, positive); (工作人员, positive)	1
+hotel	喜欢这个酒店	(酒店, positive)	(酒店, positive)	1
+hotel	我没有任何抱怨并且强烈推荐波士顿公园广场酒店。	(波士顿公园广场酒店, positive)	(波士顿公园广场酒店, positive)	1
+restaurant	– Schooner or Later 的迷人之处位于长滩码头的位置和平凡之处食物遗憾的是无法弥补其极差的品质客户服务。	(位于长滩码头的位置, positive); (食物, neutral); (客户服务, negative)	(位置, positive); (食物, positive); (客户服务, positive)	0
+laptop	我喜欢它的速度、处理器、混合存储单元（128ssd 和 1tera），但是网络摄像头很烂，分辨率很差，键盘没有数字部分，大写锁定或数字锁定没有任何指示灯或指南来帮助你。	(处理器, positive); (混合存储单元, positive); (网络摄像头, negative); (键盘, negative); (大写锁定, negative); (数字锁定, negative)	(速度, positive); (处理器, negative); (混合存储单元, negative); (数字锁定, negative); (数字锁定, negative); (数字锁定, negative)	0
+restaurant	这就像在一家完全不同的餐厅用餐一样。	(NULL, positive)	(餐厅, positive)	0
+hotel	太棒了 我们公司在米开朗基罗酒店举行了一次商务会议，共有 16 名参与者。	(米开朗基罗酒店, positive)	(米开朗基罗酒店, positive)	1
+laptop	非常适合图形，没有什么复杂的，但它可以完成工作	(图形, positive)	(图形, positive)	1
+restaurant	– 这是我最喜欢的午餐地点之一，份量足份量，速度快服务，味道棒极了玛格丽塔酒！！	(NULL, positive); (份量, positive); (服务, positive); (玛格丽塔酒, positive)	(份量, positive); (服务, positive); (玛格丽塔酒, positive)	0
+restaurant	好吃。	(NULL, positive)	(NULL, positive)	1
+laptop	内存 可升级	(内存, positive)	(内存, neutral)	0
+restaurant	好食物！	(食物, positive)	(食物, positive)	1
+restaurant	适合无需预订的深夜用餐（最后一刻计划）。	(NULL, positive)	(NULL, positive)	1
+hotel	工作人员 非常优秀 — — 非常友好且乐于助人。	(工作人员, positive)	(工作人员, positive)	1
+hotel	自始至终，服务都很优秀（1）。	(服务, positive)	(服务, positive)	1
+restaurant	尝试一下Insalata 披萨！	(Insalata 披萨, positive)	(Insalata 披萨, positive)	1
+restaurant	它可搭配胡椒酱或红酒浓汁一起食用，但两者的味道难以区分。	(胡椒酱, neutral); (红酒浓汁, neutral)	(NULL, negative)	0
+restaurant	最好的事情是，价格也相当合理。	(NULL, positive)	(NULL, positive)	1
+hotel	该酒店管理良好，整洁迷人，给人一种柔和现代的感觉。	(酒店, positive)	(酒店, positive)	1
+hotel	早上无需起床！工作人员	(工作人员, positive)	(工作人员, negative)	0
+restaurant	一直都很好。	(NULL, positive)	(NULL, positive)	1
+restaurant	最佳邻居待命。	(待命, positive)	(邻居, positive)	0
+hotel	一切 似乎 都 有点 不对劲 .	(NULL, negative)	(NULL, negative)	1
+restaurant	坐在外面后排的每个人都同意这是我们所经历过的最差的服务。	(服务, negative)	(服务, negative)	1
+laptop	- 单次电池充电可持续使用 13 - 9 小时，具体取决于 wifi/视频/应用程序需求	(电池充电, positive)	(电池充电, neutral)	0
+laptop	苹果更新很容易。	(苹果更新, positive)	(苹果更新, positive)	1
+restaurant	工作人员非常友好，彬彬有礼，而且显然是中国人。	(工作人员, positive)	(工作人员, positive)	1
+laptop	它作为平板电脑效果很好。	(平板电脑, positive)	(平板电脑, positive)	1
+hotel	这些房间好像刚刚修缮过，现在显得干净明亮多了。	(房间, positive)	(房间, positive)	1
+hotel	该位置距离地铁和伦敦塔很近，因此交通很方便。	(位置, positive)	(位置, positive)	1
+hotel	早餐种类丰富，味道鲜美。	(早餐, positive)	(早餐, positive)	1
+restaurant	绝对美味。	(NULL, positive)	(NULL, positive)	1
+laptop	这台笔记本电脑使用还不到 30 天。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+restaurant	好寿司，价格高	(寿司, positive); (寿司, negative)	(寿司, positive)	0
+hotel	我们希望尽快再次拜访您！非常感谢整个团队！	(NULL, positive)	(团队, positive)	0
+hotel	酒店工作人员很粗鲁，不要相信他们网站上展示的图片，看起来根本不是那样。	(工作人员, negative)	(酒店工作人员, negative)	0
+laptop	我认为长时间使用这个键盘不利于健康。	(键盘, negative)	(键盘, negative)	1
+laptop	我别无选择，只能关闭计算机，拔下电源插头，重新插入，然后重新启动。	(计算机, negative)	(计算机, negative)	1
+laptop	硬盘导致这个笔记本电脑非常慢。	(硬盘, negative); (笔记本电脑, negative)	(硬盘, negative)	0
+laptop	我几乎一直将其插着电，因此我无法评论电池寿命。	(电池寿命, neutral)	(电池寿命, negative)	0
+hotel	酒店 很棒，位置 很棒，床真的很舒服，尤其是从英国飞过来之后。	(酒店, positive); (位置, positive); (NULL, positive)	(酒店, positive); (位置, positive); (床, positive)	0
+hotel	还不错，过去我在这里住过很多次，这家酒店开始有点破旧了。	(酒店, negative)	(酒店, positive)	0
+restaurant	食物非常好，菲力牛排大概是我尝过的最好的。	(食物, positive); (菲力牛排, positive)	(食物, positive); (菲力牛排, positive)	1
+restaurant	而且他们提供的数量和价格都很合适。	(NULL, positive)	(NULL, positive)	1
+restaurant	– 与西雅图的大多数餐厅一样，Mioposto 的服务很差而且食物价格过高。	(服务, negative); (食物, negative)	(Mioposto 服务, negative); (食物, negative)	0
+laptop	到目前为止非常喜欢这个笔记本电脑，只是在拥有它并收到那个好东西msi 耳机之后才写了这篇评论。	(笔记本电脑, positive); (msi 耳机, positive)	(笔记本电脑, positive); (msi 耳机, positive)	1
+restaurant	星期六下午 6 点，百老汇戏剧演出前，我们很快就入座并得到了服务。	(NULL, positive)	(百老汇戏剧演出前, positive)	0
+hotel	我的房间手机信号没有问题，当时大概拨打了 50 个电话。	(房间, positive)	(房间, neutral)	0
+restaurant	– 这个地方因其早餐而闻名。	(早餐, positive)	(早餐, positive)	1
+restaurant	装饰 美丽而独特。	(装饰, positive)	(装饰, positive)	1
+restaurant	他们的菜单一定不会令你失望。	(菜单, positive)	(菜单, positive)	1
+restaurant	等待是值得的。	(NULL, positive)	(等待, positive)	0
+hotel	停车费非常昂贵，而且还要加税。	(停车费, negative)	(停车费, negative)	1
+laptop	显然很棒电脑	(电脑, positive)	(电脑, positive)	1
+laptop	但华硕工程师将外壳和笔记本电脑设计为不可被用户打开。	(外壳, negative); (笔记本电脑, negative)	(华硕工程师, negative); (笔记本电脑设计, negative)	0
+hotel	柏林一家物美价廉的基地。	(NULL, positive)	(基地, positive)	0
+hotel	很棒位置	(位置, positive)	(位置, positive)	1
+laptop	- 新品i5移动处理器。	(i5移动处理器, neutral)	(i5移动处理器, positive)	0
+laptop	这是使用第一天的第一印象	(NULL, neutral)	(NULL, positive)	0
+laptop	在经过 10 分钟的核实某种信息之后，我第二次拨打了 支持 的电话，他们告诉我打电话给谷歌，甚至没有尝试提供帮助。	(支持, negative)	(支持 的电话, negative)	0
+restaurant	业主 非常有趣，啤酒选择 值得一去。	(业主, positive); (啤酒选择, positive)	(业主, positive); (啤酒选择, positive)	1
+hotel	物有所值，非常干净，还可以早餐。	(NULL, positive); (早餐, neutral)	(NULL, positive); (早餐, positive)	0
+hotel	位置极佳地理位置，步行即可到达火车站和酒店停车场（每天的费用合理，为 13.00 美元）。	(地理位置, positive); (NULL, positive)	(地理位置, positive)	0
+laptop	便于使用 。	(NULL, positive)	(NULL, positive)	1
+restaurant	Mioposto 唯一的优点是其优越的位置。	(位置, positive)	(Mioposto, positive)	0
+restaurant	很多人都在谈论好吃的披萨和差的服务，所以这不可能只是少数不满意的顾客的牢骚。	(披萨, positive); (服务, negative)	(披萨, negative); (服务, negative); (NULL, negative)	0
+hotel	房间 装修得很好，尽管有点吵而且比较小。	(房间, positive); (房间, negative)	(房间, positive)	0
+hotel	不喜欢Chealsea Lodge首先，我依靠 Trip Advisor 进行旅行。	(Chealsea Lodge, positive)	(Chealsea Lodge, negative)	0
+laptop	自上次充电以来，我已经使用了至少 4 个小时，电量消耗了 23%。	(NULL, positive)	(电量, negative)	0
+restaurant	– 避免浪费时间，不要前往。	(NULL, negative)	(NULL, negative)	1
+laptop	我所拥有的最好的笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	平心而论，床确实提供了美丽的海景，而且工作人员真诚且乐于助人。	(床, negative); (工作人员, positive)	(床, positive); (工作人员, positive)	0
+laptop	电池寿命 很好 - 我可以连续打字大约 5-6 个小时，同时打开 3 个浏览器并且 wifi 一直开启。	(电池寿命, positive)	(电池寿命, positive); (wifi, neutral)	0
+hotel	美妙的度假村/礼宾	(度假村, positive); (NULL, positive)	(度假村/礼宾, positive)	0
+laptop	触摸屏运行良好。	(触摸屏, positive)	(触摸屏, positive)	1
+laptop	总体来说很棒chromebook。	(chromebook, positive)	(chromebook, positive)	1
+hotel	虽然并不便宜，但还是值得一游。	(NULL, positive)	(NULL, neutral)	0
+laptop	非常适合上网。	(NULL, positive)	(上网, positive)	0
+restaurant	– 周二早上不得不等三十分钟才能进门，但这非常值得。	(NULL, negative); (NULL, positive)	(NULL, positive)	0
+restaurant	很棒清酒的选择。	(清酒的选择, positive)	(清酒的选择, positive)	1
+laptop	如果你的计划是进行多任务处理、偶尔玩游戏和/或浏览网页时播放音乐，那么就不要购买此产品电脑。	(电脑, negative)	(电脑, negative)	1
+laptop	对这款产品chromebook的初步感觉非常棒。	(chromebook, positive)	(chromebook, positive)	1
+laptop	force touch触控板，非常棒。	(触控板, positive)	(force touch触控板, positive)	0
+hotel	工作人员 非常棒。	(工作人员, positive)	(工作人员, positive)	1
+hotel	距离新奥尔良不远	(NULL, negative)	(NULL, positive)	0
+laptop	我的笔记本电脑出了问题。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+laptop	真的很喜欢。	(NULL, positive)	(NULL, positive)	1
+laptop	我没有安装任何软件，但它每天都会更新一些东西并且想要重新启动。	(NULL, negative)	(NULL, neutral)	0
+hotel	工作人员 非常棒，他们总是热情友好地提供建议，比如一日游去哪里玩，去哪家餐厅吃饭。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	音乐 很棒，没有比这更好或更坏的夜晚，酒吧招待员 慷慨地倒酒，轻松的 氛围 会让你精神振奋。	(音乐, positive); (酒吧招待员, positive); (氛围, positive)	(音乐, positive); (酒吧招待员, positive); (氛围, positive)	1
+hotel	对这家酒店印象非常深刻酒店，景色优美位置，宽敞房间，超级好员工。	(酒店, positive); (位置, positive); (房间, positive); (员工, positive)	(酒店, positive); (位置, positive); (房间, positive); (员工, positive)	1
+laptop	足够明亮，适合所有用途，并且1080p非常完美 - 图像清晰。	(1080p, positive)	(NULL, positive); ( 1080p, positive)	0
+restaurant	就食品质量而言，晚餐一直都很棒。	(晚餐, positive)	(晚餐, positive)	1
+hotel	刚刚在 the Beacon 住了五晚回来，非常开心。	(the Beacon, positive)	(Beacon, positive)	0
+laptop	我还是觉得很震惊，为什么苹果这个所谓的行业领袖，功能却如此糟糕。	(苹果, negative)	(苹果, negative); (功能, negative)	0
+hotel	酒店也位于冯德尔公园旁边，非常适合漫步并观看当地人跑步、慢跑和遛狗（有时同时进行！）。下次访问阿姆斯特丹时，我一定会回到这里。	(位于, positive)	(酒店, positive)	0
+laptop	我已经修理产品多年了，很明显这是一个电源问题。	(电源问题, negative)	(电源, negative)	0
+laptop	我花了 500 美元买了一台 15 英寸的笔记本电脑，配有 8GB 内存、最新的 i5 - 8250u CPU，价格合理重量，而且扩展性很好，我对这笔交易很满意。	(重量, positive); (NULL, positive)	(笔记本电脑, positive); (内存, positive); (i5 - 8250u CPU, positive); (NULL, positive)	0
+laptop	我打电话给客户服务部，他们首先争辩说是客户损坏，然后为了试图安抚我，他们说他们有一次为期一年的 adp 意外损坏和保护计划。	(客户服务部, negative)	(adp, negative)	0
+hotel	美好住宿	(NULL, positive)	(NULL, positive)	1
+restaurant	你很可能会失望。	(NULL, negative)	(NULL, negative)	1
+restaurant	我们报了名，尽管还有空桌子，但我们被告知要等 30 分钟。	(NULL, negative)	(空桌子, neutral)	0
+hotel	靠近购物场所和市中心景点。	(NULL, positive)	(NULL, positive)	1
+restaurant	它新鲜，热情，美味，令人放松。	(NULL, positive)	(NULL, positive)	1
+laptop	没有任何地方说明它的用途。	(NULL, negative)	(NULL, negative)	1
+hotel	一定会再次入住！	(NULL, positive)	(NULL, positive)	1
+hotel	我会向任何想要参观旧金山的人推荐这个酒店。	(酒店, positive)	(酒店, positive)	1
+restaurant	我们每人轻易就花掉了 40 多美元（不包括酒水），而且仍然很饿。	(NULL, negative)	(NULL, negative)	1
+restaurant	这 是 一个 极大 的 赞美 , 特别 是 在 变化无常 的 餐饮 业 中 , ... 已经 足够 了 !	(NULL, positive)	(餐饮, positive); (NULL, positive)	0
+hotel	有比这家陈旧、过时的酒店更好的选择	(酒店, negative)	(酒店, positive)	0
+restaurant	最好的菜是亲爱的核桃虾——非常出色。	(亲爱的核桃虾, positive)	(核桃虾, positive)	0
+laptop	wi-fi 速度时快时慢，间歇性地重新加速。	(wi-fi, negative)	(wi-fi, negative)	1
+hotel	我们的房间里有咖啡，但没有水壶，所以你要热水，他们会送上来，但我还要求在咖啡里加牛奶（房间里没有超高温灭菌器）6 欧元！我的咖啡里加牛奶要 6 欧元！！！	(NULL, negative)	(NULL, negative); (水壶, negative); (NULL, negative)	0
+laptop	*构建质量* - 我对整体质量非常满意。	(构建质量, positive); (NULL, positive)	(构建质量, positive); (整体质量, positive)	0
+hotel	虽然它只有 2 星评价，这是因为它没有电梯、豪华的大堂或者供客人使用的熨斗等设施，但其他一切都是 4 星级的！	(NULL, negative)	(NULL, negative); (NULL, positive)	0
+hotel	工作人员 很棒，房间 大小合适，很棒 位置，而且干净，干净，干净。	(工作人员, positive); (房间, positive); (很棒, positive)	(工作人员, positive); (房间, positive); (位置, positive)	0
+laptop	她可以在线听音乐或看视频、做作业等等，所以我们对我们的购买感到非常满意。	(NULL, positive)	(NULL, positive)	1
+laptop	- ddr4 ram可升级。	(ddr4 ram, positive)	(ddr4 ram, neutral)	0
+hotel	总的来说，我们真的很享受在这里的经历。	(NULL, positive)	(NULL, positive)	1
+hotel	很喜欢酒店、工作人员和位置	(酒店, positive); (工作人员, positive); (位置, positive)	(酒店, positive); (工作人员, positive); (位置, positive)	1
+laptop	运输很快，产品与描述一致。	(运输, positive); (产品, positive)	(产品, positive)	0
+restaurant	我们的服务员根本不存在，而且在我们点餐一个多小时后食物终于送到了，却没有给我们任何水或餐具。	(服务员, negative)	(服务员, negative)	1
+restaurant	一旦进入内部，真正的体验就开始了。	(NULL, positive)	(内部, positive)	0
+hotel	事实上，他们非常好，当我被停车场的排水沟盖绊倒时，门卫立即去拿了一把螺丝刀，把盖子固定在地面上！	(NULL, positive)	(门卫, positive)	0
+laptop	现在我不太想给我的孩子买这个，因为这个笔记本电脑在其他地方的评价似乎很高。	(笔记本电脑, negative)	(笔记本电脑, positive)	0
+laptop	chormebook的工作原理与卖家描述的一致。	(chormebook, positive)	(chormebook, positive)	1
+laptop	使用 asus vivobook f510ua 对同一视频文件进行视频转换的过程仅需 25 分钟。	(asus vivobook f510ua, positive)	(asus vivobook f510ua, neutral)	0
+hotel	如果您使用淋浴，请注意，您可能会被烫伤，因为阀门系统已经过时并且维护不善。	(阀门系统, negative)	(淋浴, negative); (阀门系统, negative)	0
+laptop	我才刚刚开始，所以这篇评论可能会随着时间的推移而发生变化，但几天后，我对此购买感到非常满意，并将在可预见的未来向我的朋友们炫耀。	(购买, positive)	(NULL, positive)	0
+hotel	一个干净、漂亮的住宿地点，价格适中。	(NULL, positive); (NULL, neutral)	(NULL, positive)	0
+hotel	我离开西雅图的那天，飞机很晚才起飞，因此我被允许在我的房间多呆一会儿，而且不需要支付额外费用。	(房间, positive)	(NULL, negative)	0
+laptop	指纹扫描仪根本不起作用。	(指纹扫描仪, negative)	(指纹扫描仪, negative)	1
+hotel	晚上的表演非常有趣。	(NULL, positive)	(表演, positive)	0
+restaurant	– 令人伤心的是，曾经是“早餐或午餐的地方”的地方现在变成了“不用担心”的地方。	(地方, negative)	(地方, negative)	1
+hotel	最重要的是 工作人员 非常热情周到且乐于助人。	(工作人员, positive)	(工作人员, positive)	1
+hotel	如果我再次到新加坡出差，我一定会再次住在这里。	(NULL, positive)	(NULL, positive)	1
+hotel	总的来说，我因为这个原因没怎么睡觉	(NULL, negative)	(NULL, negative)	1
+restaurant	他们的蟹肉班尼迪克蛋令人上瘾。	(蟹肉班尼迪克蛋, positive)	(蟹肉班尼迪克蛋, positive)	1
+restaurant	永远不会太拥挤而且总是很棒服务。	(服务, positive); (NULL, positive)	(服务, positive)	0
+hotel	除了最初遇到的一些困难之外，工作人员 都很友善且乐于助人，酒店 看起来很干净。	(工作人员, positive); (酒店, positive)	(工作人员, positive); (酒店, positive)	1
+restaurant	非常好 ！	(NULL, positive)	(NULL, positive)	1
+hotel	达令港 (Darling Harbour) 有许多餐厅和酒吧，距离酒店仅有 2 分钟步行路程。	(NULL, positive)	(酒店, positive)	0
+restaurant	我想我可能已经尝试过他们菜单上的每道菜至少一次，每道菜都很棒。	(菜单, positive)	(NULL, positive)	0
+restaurant	– 我只去过芝麻开门一次，但我仍然对这次经历感到震惊！！	(芝麻开门, positive)	(芝麻开门, positive)	1
+hotel	我肯定会再次住在这里，因为出电梯就能很方便地赶往下一班航班。	(NULL, positive)	(NULL, positive)	1
+hotel	好消息是，这是一个方便的旅游区，有街头表演等有趣的景点。	(NULL, positive)	(NULL, positive)	1
+hotel	优秀位置从价格位置和水平服务来看，这是一家很棒的酒店。	(位置, positive); (酒店, positive); (服务, positive)	(位置, positive); (服务, positive)	0
+laptop	插头有好的也有坏的。	(插头, neutral)	(插头, negative)	0
+restaurant	唯一的问题是你真的必须先加热披萨然后才能食用，即使你提前订购也是如此。	(披萨, negative)	(NULL, negative)	0
+laptop	所以我去安装我最喜欢的编剧应用程序trelby，却发现它不可用。	(编剧应用程序, positive)	(trelby, negative)	0
+restaurant	甚至连我通常认为太干的鹰嘴豆都好吃。	(鹰嘴豆, positive)	(鹰嘴豆, positive)	1
+restaurant	好吃。	(吃, positive)	(NULL, positive)	0
+laptop	充电 不能像其声称的那样持续使用五个小时，而是持续三个小时。	(充电, negative)	(充电, negative)	1
+laptop	如果您正在考虑购买此产品macbook，请放心购买。	(macbook, positive)	(macbook, positive)	1
+hotel	该酒店独特、可爱且时尚。	(NULL, positive)	(酒店, positive)	0
+laptop	就笔记本电脑形式而言，它最多只能算是平庸之作。	(笔记本电脑形式, neutral)	(笔记本电脑形式, negative)	0
+hotel	最差的 这是我二十年旅行中住过的最差的酒店。	(酒店, negative)	(酒店, negative)	1
+hotel	请注意，这里没有健身设施并且现场餐厅价格昂贵；不过，步行 1 至 3 分钟即可抵达多家餐厅，方便客人用餐。	(设施, negative)	(NULL, negative); (NULL, negative)	0
+hotel	早餐很棒，酒店前面的酒吧气氛也很好。	(酒吧, positive)	(早餐, positive); (酒吧气氛, positive)	0
+restaurant	– 无论您是想庆祝什么特殊场合，这里的氛围都非常棒。	(氛围, positive)	(氛围, positive)	1
+hotel	房间比较简朴，但是里面有你需要的一切。	(房间, neutral)	(房间, neutral); (房间, neutral)	1
+hotel	按照日本标准，这些房间非常现代、宽敞。	(房间, positive)	(房间, positive)	1
+hotel	咖啡厅和酒吧给酒店带来了 极佳的氛围。	(咖啡厅和酒吧给酒店带来了, positive)	(咖啡厅, positive); (酒吧, positive)	0
+hotel	距离地铁站仅两个街区，步行五分钟即可到达埃菲尔铁塔。	(NULL, positive)	(埃菲尔铁塔, positive)	0
+restaurant	我刚刚发现你可以在晚上和周末拥有一个属于你自己的地方来举办一个私人聚会——迫不及待地想在那里庆祝我的下一个生日。	(地方, positive)	(NULL, positive)	0
+laptop	- 扬声器 声音有点小（虽然音量很大），而且目前无法在 chrome os 上自定义均衡器 : (	(扬声器, negative); (扬声器, positive); (chrome os, negative)	(扬声器, negative); (chrome os 上, negative)	0
+hotel	标准间房间不是很大，但如果您将衣服存放在衣柜里并将行李箱放在床下，您就会真正有家的感觉！！	(房间, negative); (房间, neutral)	(NULL, positive)	0
+hotel	工作人员非常乐于助人，位置令人惊叹，地铁非常近 - 尽管距离巴黎圣母院和拉丁区只有 15 分钟步行路程。	(工作人员, positive); (位置, positive)	(工作人员, positive); (位置, positive)	1
+hotel	很棒位置，很干净房间，每晚 6 点至 7 点之间还有一大杯免费葡萄酒可供享用，实属意外福利。	(位置, positive); (房间, positive); (葡萄酒, positive)	(位置, positive); (房间, positive); (葡萄酒, positive)	1
+laptop	扬声器：不错扬声器，但声音不是最大的。	(扬声器, positive); (NULL, positive)	(扬声器, positive); (扬声器, neutral); (声音, neutral)	0
+laptop	我唯一的愿望是它能够更快一些 / 更少延迟，因为它是一台 chromebook - 但就价格而言，它非常值得购买。	(NULL, positive)	(chromebook, positive); (chromebook, positive)	0
+hotel	酒吧 区域 - 友好。	(酒吧, positive)	(酒吧, positive)	1
+restaurant	令人惊叹西班牙鲭鱼特色开胃菜和完美盒装寿司（那鳗鱼配鳄梨——嗯嗯嗯）。	(西班牙鲭鱼特色开胃菜, positive); (盒装寿司, positive); (鳗鱼配鳄梨, positive)	(西班牙鲭鱼特色开胃菜, positive); (盒装寿司, positive)	0
+laptop	- 屏幕 看起来相当不错，除了在观看黑暗物体时。	(屏幕, positive)	(屏幕, positive)	1
+laptop	对于目前 99% 出于个人用途而购买 chromebook 的人来说，这款产品华硕可能是市场上最好的选择。	(华硕, positive)	(华硕, positive)	1
+hotel	张床 配有漂亮的羽绒被套，非常舒适。	(张床, positive)	(张床, positive)	1
+hotel	晚上有免费的开胃菜，包括巧克力草莓，非常棒。	(开胃菜, positive); (巧克力草莓, positive)	(开胃菜, positive); (巧克力草莓, positive)	1
+hotel	位置很棒，下次还会住在这里。	(位置, positive); (NULL, positive)	(位置, positive)	0
+hotel	餐厅的 服务 很差， 食物 很一般。	(服务, negative); (食物, negative)	(服务, negative); (食物, negative)	1
+hotel	迷人的	(NULL, positive)	(NULL, positive)	1
+hotel	非常干净，非常棒服务。	(NULL, positive); (服务, positive)	(服务, positive)	0
+laptop	这款笔记本电脑拥有所有这些出色的规格硬件，为什么还要在其中安装 5400rpm硬盘呢？	(规格, positive); (硬件, positive); (硬盘, negative)	(笔记本电脑, positive)	0
+hotel	我们有一间巨大的房间，一张舒适的特大号床和一个很棒的淋浴。	(房间, positive); (NULL, positive)	(房间, positive); (房间, positive); (淋浴, positive)	0
+laptop	它可以真正无缝且流畅地来回移动，并可以毫不费力地尝试不同的linux 配置和环境。	(linux 配置, positive); (环境, positive)	(linux 配置, positive); (环境, positive)	1
+restaurant	咖啡 也很好。	(咖啡, positive)	(咖啡, positive)	1
+laptop	现在我只能让它充电直至充满，但电池使用时间仍在减少。	(电池, negative)	(电池, negative)	1
+laptop	对于 Chromebook 来说，它有点贵，但现在还是值得的。	(NULL, negative); (NULL, positive)	(Chromebook, neutral)	0
+laptop	当我退回它的时候，系统的 msi 状态已经很差了。	(系统, negative)	(msi 状态, negative)	0
+restaurant	我在这里吃过的所有东西都很好吃，墨西哥沙拉，墨西哥卷饼，辣酱玉米卷饼我喜欢这个地方。	(墨西哥沙拉, positive); (墨西哥卷饼, positive); (辣酱玉米卷饼, positive); (地方, positive); (NULL, positive)	(NULL, positive)	0
+laptop	我认为你不会在这个价位找到更好的笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, negative)	0
+hotel	完美位置...	(位置, positive)	(位置, positive)	1
+laptop	价格很棒，性能很棒，但是很糟糕电池。	(NULL, positive); (电池, negative)	(NULL, positive); (电池, negative)	1
+hotel	按照意大利的标准来看，这个浴室非常大，而且非常现代。	(浴室, positive)	(浴室, positive)	1
+hotel	十月底，我们在这里度过了几天，庆祝我们的周年纪念日，我们找不到比这里更好的地方了。	(NULL, positive)	(地方, positive)	0
+restaurant	西雅图最好的鱿鱼！	(鱿鱼, positive)	(鱿鱼, positive)	1
+laptop	我对这个产品非常满意！	(产品, positive)	(产品, positive)	1
+hotel	这家酒店很棒，非常现代化。	(酒店, positive)	(酒店, positive)	1
+hotel	很不错的（3 星酒店），有欧式风情，Ace 酒店非常干净漂亮，员工非常棒。	(酒店, positive)	(酒店, positive); (Ace 酒店, positive); (员工, positive)	0
+restaurant	食物 已经不像以前那样了 ( 药水 已经严重缩减) 价格上涨了，而且 服务 是我在任何地方 (包括欧洲大陆) 经历过的最差的。	(食物, negative); (药水, negative); (服务, negative)	(食物, negative); (药水, negative); (服务, negative)	1
+hotel	工作人员 很粗鲁，充满恶意，并且不遗余力地让我的住宿不愉快。	(工作人员, negative)	(工作人员, negative)	1
+restaurant	– 有一次我们在这里吃早餐时受到了非常粗鲁的对待。	(NULL, negative)	(早餐, negative)	0
+hotel	工作人员很虚伪，他们的笑容背后是一个很悲惨的人。	(工作人员, negative)	(工作人员, negative)	1
+hotel	很棒的经历	(NULL, positive)	(NULL, positive)	1
+laptop	这只不过是一台可以帮你完成基本工作活动的笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, neutral)	0
+hotel	你不会失望的。这是一家非常棒的四星级酒店。	(酒店, positive)	(酒店, positive)	1
+hotel	也很安静 -	(NULL, positive)	(NULL, positive)	1
+laptop	从 acer 15 升级到acer 11很困难，11 英寸对我来说太小了。	(acer 11, negative)	(acer 14, negative)	0
+restaurant	直奔主题吧--这真是太神奇了！	(NULL, positive)	(NULL, positive)	1
+hotel	然而，室内装修却过于节俭，导致房间许多维护工作被推迟。	(房间, negative)	(室内装修, negative); (房间, negative); (维护工作, negative)	0
+laptop	充电器 有缺陷，使用 45 天后 充电器 就坏了。	(充电器, negative)	(充电器, negative)	1
+laptop	电脑很好，但是扬声器使用一周后就坏了。	(电脑, positive); (扬声器, negative)	(电脑, positive); (扬声器, negative)	1
+hotel	该酒店最近经过了装修——而且我的房间布置得非常漂亮。	(房间, positive); (酒店, positive)	(酒店, positive); (房间, positive)	1
+hotel	床 是我见过的最舒服的，就像一块巨大的棉花糖！	(床, positive)	(床, positive)	1
+laptop	我不得不说，我有点犹豫是否购买这个chromebook，主要是因为一些评论。	(chromebook, negative)	(chromebook, negative)	1
+hotel	我今年将第三次回去，因为这家酒店太有吸引力了。	(酒店, positive)	(酒店, positive)	1
+laptop	触控板 使用四周后就停止工作了。	(触控板, negative)	(触控板, negative)	1
+hotel	我们在其附属酒店 La Concha 的海滩上度过了一天，感觉非常棒。	(NULL, positive)	(酒店 La Concha 的海滩, positive)	0
+laptop	到目前为止，该设备的唯一缺点是在平板模式下使用起来不是特别舒服；边框的边缘有点太“锋利”了，无法舒服地放置手掌，2。	(边框的边缘, negative)	(边框, negative); (边框, negative)	0
+laptop	现在我必须处理保修事宜并将其寄回等。	(保修事宜, neutral)	(保修, negative)	0
+restaurant	我们是当地人，感觉这个地方能够以如此平庸的食物生存下来的唯一原因是因为大多数顾客可能都是一次性游客。	(食物, negative)	(食物, negative)	1
+hotel	干净、舒适，而且工作人员很友好。	(NULL, positive); (工作人员, positive)	(工作人员, positive)	0
+restaurant	服务 非常棒，咖啡 甚至按照星巴克的标准来看也很不错，食物 非常出色。	(服务, positive); (咖啡, positive); (食物, positive)	(服务, positive); (咖啡, positive); (食物, positive)	1
+hotel	房间很现代、干净、标准很高。	(房间, positive)	(房间, positive)	1
+hotel	门卫非常友好热情，而且对旅游景点非常了解。	(门卫, positive)	(门卫, positive); (NULL, positive)	0
+laptop	根据我的经验，wifi 连接强大且稳定。	(wifi 连接, positive)	(wifi, positive)	0
+restaurant	非常开放和友好氛围。	(氛围, positive)	(氛围, positive)	1
+restaurant	我们两人的团队特别有野心，我们大吃了一顿希尔肖尔拼盘……各种各样的巨型白海湾虾、烟熏长鳍金枪鱼、用莳萝调味的雷氏美味马尼拉蛤蜊、美味的扇贝酱油调味汁，以及放在精致的黄油酱上的一小堆珍宝蟹。	(白海湾虾, positive); (马尼拉蛤蜊, positive); (酱油调味汁, positive); (黄油酱, positive); (希尔肖尔拼盘, positive)	(希尔肖尔拼盘, positive); (海湾虾, positive); (烟熏长鳍金枪鱼, positive); (扇贝酱油调味汁, positive); (雷氏甜味的雷氏甜味的雷氏甜味的雷氏甜味的雷氏甜	0
+hotel	新的便利设施，比如更大的衣柜和可以看电视的沙发，这些对我来说是完全出乎意料的。	(便利设施, positive); (衣柜, positive)	(设施, positive); (衣柜, positive); (沙发, positive)	0
+restaurant	之后我觉得口干舌燥，离开餐厅后，喉咙里仍然有股独特的“味精”味道。	(NULL, negative)	(NULL, negative)	1
+hotel	唷，这个地方太糟糕了。	(NULL, negative)	(地方, negative)	0
+restaurant	午餐菜单 太划算了！	(午餐菜单, positive)	(午餐菜单, positive)	1
+laptop	甚至不要打电话给客户支持，根据我的经验，他们不会给你带来任何好处。	(客户支持, negative)	(客户支持, negative)	1
+restaurant	– 我已经在这个地方吃饭超过 8 年了，从来没有吃过一顿糟糕的餐。	(餐, positive)	(NULL, positive)	0
+hotel	比迄今为止的评论好 10 倍 通过雅虎旅游/Travelocity 预订了Civic Center Ramada。	(Civic Center Ramada, positive)	(Civic Center Ramada, positive)	1
+hotel	那里的经历非常棒。	(NULL, positive)	(NULL, positive)	1
+laptop	其次，这确实是一台美观的机器。	(机器, positive)	(机器, positive)	1
+laptop	除了最初开机时出现小故障外，一切运行良好。	(NULL, positive)	(NULL, positive)	1
+laptop	核心 m3 处理器还允许 c302 无风扇，从而增加了时尚的设计。	(设计, positive)	(核心 m3 处理器, neutral)	0
+hotel	我们住在五楼，我可以诚实地说我们的房间（3）非常干净，有空调和保险箱。	(房间, positive)	(房间, positive); (空调, positive); (保险箱, positive)	0
+restaurant	优秀食物，不错氛围，相当昂贵	(食物, positive); (氛围, positive); (NULL, negative)	(食物, positive); (氛围, negative)	0
+laptop	-键盘太糟糕了。	(键盘, negative)	(键盘, negative)	1
+restaurant	墨菲餐厅的 早午餐 美味极了，我的拿手菜... 蛋清煎蛋卷，食物 总是新鲜烹制的。	(早午餐, positive); (食物, positive); (蛋清煎蛋卷, positive)	(早餐, positive); (蛋清煎蛋卷, positive); (食物, positive)	0
+laptop	笔记本电脑配备 4cpu 和 8gpu，速度非常快。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+laptop	作为一台笔记本电脑，这正是我需要的尺寸。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+restaurant	总是很忙，但是他们会及时为您安排座位并提供快速的服务。	(服务, positive); (NULL, positive)	(座位, negative); (服务, positive)	0
+hotel	体验很棒，价格合适，住宿条件也很好，尽管休息室服务很糟糕……	(NULL, positive); (服务, negative)	(NULL, positive); (NULL, positive); (NULL, negative); (NULL, negative); (NULL, negative)	0
+hotel	The Perak不像大型连锁酒店，但在新加坡性价比很高。	(The Perak, positive)	(Perak, positive)	0
+hotel	超级方便 我们刚到日本度假，很难找到任何有空房间的合理酒店，所以我们决定试试这个（当然是基于 TripAdvisor 的评论）。到达机场（成田）后，我们要求去新宿，并拿到了一张直达新宿的火车票，就在酒店的街对面。	(酒店, positive)	(酒店, positive)	1
+hotel	我也喜欢他们的南瓜汤和酸橙汁。	(南瓜汤, positive); (酸橙汁, positive)	(南瓜汤和酸橙汁, positive)	0
+restaurant	我以一种不寻常的方式结束了这顿晚餐波特酒和巧克力品尝甜点......真好吃！	(波特酒和巧克力品尝甜点, positive)	(波特酒和巧克力品尝甜点, positive)	1
+hotel	我们对我们的房间感到惊喜，高高的天花板有漂亮的木梁，而且房间很宽敞。	(房间, positive)	(天花板, positive); (木梁, positive); (房间, positive)	0
+laptop	- 用户界面 紧凑、响应迅速	(用户界面, positive)	(用户界面, positive)	1
+laptop	指纹扫描仪 只是草草地记下来了，几乎不能用。	(指纹扫描仪, negative)	(指纹扫描仪, negative)	1
+hotel	酒店 = 漂亮。	(酒店, positive)	(酒店, positive)	1
+laptop	但是这个屏幕真的很好，而且键盘和外形尺寸要好得多。	(屏幕, positive); (键盘, positive); (外形尺寸, positive)	(屏幕, positive); (键盘, positive); (外形尺寸, positive)	1
+restaurant	食物 很棒，玛格丽塔酒 也很棒，但是 女服务员 太忙于接待其他更大的聚会客人，而没有更好地照顾我和我的朋友。	(食物, positive); (玛格丽塔酒, positive); (女服务员, negative)	(食物, positive); (玛格丽塔酒, positive); (女服务员, negative); (女服务员, negative)	1
+restaurant	世界上最好的餐厅、优秀装饰、优秀客户服务、友好经理	(餐厅, positive); (装饰, positive); (客户服务, positive); (经理, positive)	(餐厅, positive); (装饰, positive); (客户服务, positive); (经理, positive)	1
+laptop	该设备不仅具有漂亮的铝制外壳（非常有吸引力），而且还具有不错的键盘，触感比我过去见过的任何 chromebook 都要好得多。	(铝制外壳, positive); (键盘, positive)	(铝制外壳, positive); (键盘, positive); (chromebook, positive)	0
+restaurant	管理层应该真正注意并培训他们的服务员并教他们一些适当的礼仪。	(服务员, negative)	(服务员, neutral)	0
+laptop	嘿，这个机器非常实用且功能强大。	(机器, positive)	(机器, positive)	1
+restaurant	说实话，如果您追求的是朴实无华的当地乐趣，那么来这里准没错。	(NULL, positive)	(NULL, positive)	1
+hotel	但事实上结果很棒。	(NULL, positive)	(NULL, positive)	1
+laptop	我这次选择购买一台三星 chromebook只是为了尝试不同的公司，而且它很便宜（我花了 189 美元）。	(三星 chromebook, positive)	(三星 chromebook, positive)	1
+hotel	不推荐	(NULL, negative)	(NULL, negative)	1
+laptop	我才使用这个三个月。	(NULL, negative)	(NULL, neutral)	0
+restaurant	我强烈推荐他们的各种萨格和奶豆腐和科尔马。	(萨格, positive); (奶豆腐, positive); (科尔马, positive)	(萨格和奶豆腐和科尔马, positive)	0
+hotel	住了 1 晚	(NULL, positive)	(NULL, positive)	1
+laptop	完美尺寸适合在床上使用，美观又明亮。	(尺寸, positive)	(尺寸, positive)	1
+restaurant	披萨 很美味，沙拉 也棒极了。	(披萨, positive); (沙拉, positive)	(披萨, positive); (沙拉, positive)	1
+restaurant	最佳地点是在游艇周围享用休闲的周日早餐，然后漫步到附近的农贸市场。	(地点, positive)	(地点, positive)	1
+hotel	这家酒店物有所值，我们预订了一间部分海景房房间，干净整洁。	(酒店, positive); (房间, positive)	(酒店, positive)	0
+hotel	我认为酒店只适合冲浪者和年轻人。	(酒店, neutral)	(酒店, positive)	0
+restaurant	完全被高估了！	(NULL, negative)	(NULL, negative)	1
+hotel	对于一家中等价位的三星级酒店来说，我们的住宿体验非常超值。	(酒店, positive)	(酒店, positive)	1
+laptop	我购买了这台电脑，因为它获得了《消费者报告》、《电脑杂志》和其他评级机构的高度评价。	(电脑, positive)	(电脑, positive)	1
+laptop	使用一天后，屏幕会在需要时自动关闭并注销您的账号。	(屏幕, negative)	(屏幕, neutral)	0
+hotel	我们还享受了池畔活动，例如西班牙语课程、水中有氧运动——感谢活动团队的出色工作。	(池畔活动, positive); (活动团队, positive)	(池畔, positive); (意大利语课程, positive); (水中有氧运动, positive)	0
+laptop	我确实喜欢这款手机的 屏幕，图像干净、清晰，4GB 的 RAM 内存让我可以打开更多标签页。	(屏幕, positive); (RAM, positive)	(屏幕, positive); (RAM 内存, positive)	0
+laptop	chromebook 总体来说非常出色。	(chromebook, positive)	(chromebook, positive)	1
+hotel	就价格而言还可以。。。2004 年 11 月中旬在Hotel Accademia住了 3 晚。	(Hotel Accademia, positive)	(Hotel Accademia, positive)	1
+laptop	所以，我想我是完蛋了，因为现在 6 个月过去了，我的tpm已经无法工作了，整个计算机也毫无用处了。	(tpm, negative); (计算机, negative)	(tpm, negative)	0
+restaurant	服务很礼貌，很周到。	(服务, positive)	(服务, positive)	1
+laptop	如果你用一只手拿起笔记本电脑，你可以感觉到塑料弯曲。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+laptop	总之，远离。	(NULL, negative)	(NULL, positive)	0
+restaurant	食物 非常棒，正宗，美味，而且非常非常实惠。	(食物, positive)	(食物, positive)	1
+hotel	清洁人员 非常友好。	(清洁人员, positive)	(清洁人员, positive)	1
+restaurant	我感到很尴尬，下次就去了赌场的卫生间。	(NULL, negative)	(NULL, negative)	1
+hotel	没有热水浴缸，我以为有	(NULL, negative)	(热水浴缸, negative)	0
+restaurant	所以关于虾，它们很新鲜并且面糊有点脆......非常好......核桃被切成小块并且非常脆并且很好吃。	(虾, positive); (面糊, positive); (核桃, positive)	(虾, positive); (面糊, positive); (核桃, positive)	1
+laptop	经过近六个月的时间，终于获得了保修权益。	(保修, negative)	(保修权益, positive)	0
+hotel	酒店位置很好，附近有一些景点、购物中心和地铁站。	(位置, positive)	(位置, positive)	1
+restaurant	我们只花了大约一个小时就吃完了这顿晚餐，价格也还不错，税后和小费后大约每人 50 美元（大约是平均水平）。	(NULL, neutral)	(NULL, positive)	0
+laptop	太棒了笔记本电脑！	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+restaurant	此外，只有一个卫生隔间——对于如此大的人群来说，可能需要更多。	(卫生隔间, negative)	(NULL, negative)	0
+laptop	产品 坚固，轻便，快速，并且 电池运行时间 与广告宣传的一致！	(产品, positive); (电池运行时间, positive)	(产品, positive); (电池运行时间, positive)	1
+laptop	* USB - C 端口 运行良好，我买了一个多端口适配器，它为我提供了一个常规 USB 端口、一个 HDMI 端口和另一个 USB - C 端口用于充电。	(USB - C 端口, positive)	(USB - C 端口, positive); (USB - C 端口, positive); (USB - C 端口, positive); (USB - C 端口, positive)	1
+restaurant	在那里吃过饭后，你绝不会感到恶心和饱。	(NULL, positive)	(NULL, positive)	1
+laptop	我真的很喜欢这款设备的 2-1 功能，并且非常喜欢折叠成平板电脑模式时，侧面没有任何奇怪的凹槽。	(平板电脑模式, positive)	(设备, positive); (平板电脑模式, positive)	0
+hotel	上周末我们在这里住了两个晚上，这里不辜负该网站的所有正面评价。	(NULL, positive)	(网站, negative)	0
+hotel	房间很小，但我们不会在里面花太多时间——而且很安静。	(房间, negative); (房间, positive)	(房间, neutral); (房间, positive)	0
+laptop	运输很快，卖家很棒	(运输, positive); (卖家很棒, positive)	(NULL, positive); (卖家, positive)	0
+restaurant	— 这是一个很大的声明，因为我从七岁左右就开始自己拉螃蟹笼和做蛋糕了——但这些小恶魔每次都有所进步。	(蛋糕, positive)	(NULL, negative)	0
+hotel	很棒位置，很棒服务，没有什么太麻烦的。	(位置, positive); (服务, positive)	(位置, positive); (服务, positive)	1
+hotel	我们最喜欢的小酒店干净、舒适、贴心、宽敞。	(酒店, positive)	(酒店, positive)	1
+restaurant	很棒食物，更好玛格丽塔酒！	(食物, positive); (玛格丽塔酒, positive)	(食物, positive); (玛格丽塔酒, positive)	1
+laptop	由于 prime 的优秀退货政策，我决定购买它。	(退货政策, positive)	(NULL, positive)	0
+hotel	把臭虫带回家 环境很美，但很大酒店并且有点没有人情味。	(酒店, negative)	(环境, positive); (酒店, negative)	0
+laptop	这chromebook确实是你能拥有的最好的产品之一，在我看来，总体来说它也是最好的笔记本电脑之一！	(chromebook, positive); (笔记本电脑, positive)	(chromebook, positive)	0
+laptop	我会向任何人推荐它。	(NULL, positive)	(NULL, positive)	1
+restaurant	披萨 又清淡又美味。	(披萨, positive)	(披萨, positive)	1
+laptop	我喜欢这个想法，即键盘亮起并具有“超时”功能来关闭。	(键盘, positive)	(键盘, positive)	1
+restaurant	她答应和那位怒气冲冲走的女服务员谈话，但我们很难把她的诺言当真，因为她根本没记下女服务员的名字。	(NULL, negative)	(女服务员, negative)	0
+hotel	完美的 ！  ！  ！	(NULL, positive)	(NULL, positive)	1
+hotel	太糟糕了	(NULL, negative)	(NULL, negative)	1
+laptop	停止你现在正在做的事情并得到这个电脑！	(电脑, positive)	(电脑, negative)	0
+hotel	单人间房间，双人价。	(房间, negative)	(房间, neutral)	0
+laptop	太棒了电脑！	(电脑, positive)	(电脑, positive)	1
+laptop	可怕的产品。	(产品, negative)	(产品, negative)	1
+hotel	不是五星级——需要翻新 这家酒店不能被视为五星级酒店。	(酒店, negative)	(酒店, negative)	1
+hotel	虽然外观不是特别特别，但我的房间双床房非常棒。	(双床房, positive)	(外观, positive); (房间, positive)	0
+laptop	- 电池寿命看起来非常好	(电池寿命, positive)	(电池寿命, positive)	1
+hotel	工作人员 非常棒，很友好，会尽力为您提供帮助。	(工作人员, positive)	(工作人员, positive)	1
+hotel	乡村非常舒适，绿色景观令人叹为观止，值得出去游览并体验当地文化。	(NULL, positive)	(景观, positive); (景观, positive)	0
+laptop	祝你好运，这个客户技术支持和msi完全不知道如何帮助你。	(客户技术支持, negative); (msi, negative)	(客户技术支持, positive); (msi, negative)	0
+restaurant	食物 很美味，又便宜。	(食物, positive)	(食物, positive)	1
+hotel	在 Travelzoo 上发现一项很棒的优惠后，我的妻子晚上就前往城里。	(NULL, positive)	(Holidayzoo, positive)	0
+laptop	买了第二台笔记本电脑，在一个月内就坏了，还是同样的事情。	(第二台笔记本电脑, negative)	(笔记本电脑, negative)	0
+restaurant	我吃了贝类和虾开胃菜，味道还不错。	(贝类和虾开胃菜, neutral)	(贝类和虾开胃菜, positive)	0
+hotel	Hotel Globus，靠近火车站，非常完美。	(Hotel Globus, positive)	(Hotel Globus, positive)	1
+hotel	去科德角之前我在这里住了四个晚上。这家酒店是游览波士顿所有景点的绝佳基地。	(酒店, positive)	(酒店, positive)	1
+restaurant	我很惊讶这个餐厅被归类为$ $ $ 而不是$ $ $ $ 。	(餐厅, negative)	(餐厅, positive)	0
+hotel	Casci 酒店令人愉快	(Casci 酒店, positive)	(Cassi 酒店, positive)	0
+hotel	聚酯片材	(NULL, negative)	(聚酯片材, positive)	0
+laptop	键盘本身可能就是一个物理弱点。	(键盘, negative)	(键盘, negative)	1
+restaurant	– 鸡蛋、煎饼、土豆、新鲜水果和酸奶——他们供应的一切都十分美味。	(鸡蛋, positive); (煎饼, positive); (土豆, positive); (新鲜水果, positive); (酸奶, positive); (NULL, positive)	(鸡蛋, positive); (煎饼, positive); (土豆, positive); (新鲜水果, positive); (酸奶, positive)	0
+laptop	我并没有像我想象的那样经常在平板电脑模式下使用它，因为在这种配置下它有点重。	(平板电脑模式, negative)	(NULL, negative)	0
+restaurant	不仅仅是一个伟大的景观！	(景观, positive)	(景观, positive)	1
+restaurant	也许在某个千载难逢的晚上，当厨师决定使用还算不错的鱼时，这道菜会很不错。	(鱼, negative)	(鱼, positive)	0
+hotel	距离海滩和餐厅非常近。	(NULL, positive)	(餐厅, positive)	0
+laptop	笔记本电脑 运行正常，但我买了一个二手的充电器，只用了一个星期。	(笔记本电脑, positive); (充电器, negative)	(笔记本电脑, neutral)	0
+hotel	对于预算有限的旅客来说，这是一个明智的选择（但不要太便宜！）。从这家酒店步行即可到达许多旅游景点、众多餐厅和购物区。	(NULL, positive)	(酒店, positive)	0
+restaurant	不要以为太精致，你就觉得不舒服，而要打扮。	(NULL, positive)	(NULL, negative)	0
+hotel	过去几个月我有幸在这家酒店住过两次，印象非常深刻。	(酒店, positive)	(酒店, positive)	1
+restaurant	之前的评论说对孩子很友好... 让我带着两个小孩休息一下，这真是太轻松了。	(NULL, negative)	(NULL, positive)	0
+laptop	因此，我很高兴和欣慰地看到它在c302上出色地运行。	(c302, positive)	(c302, positive)	1
+laptop	+ 可用端口数量充足（2 个）	(端口, positive)	(端口数量, positive)	0
+restaurant	不错食物但是没有香料！	(食物, positive); (食物, negative)	(食物, positive); (香料, negative)	0
+restaurant	他们把它放在一个又高又细的沙漏形玻璃杯中，以掩盖这样一个事实：你花在超市半加仑果汁的价钱却能买到一小杯果汁。	(果汁, negative)	(NULL, negative)	0
+hotel	这家酒店唯一可以改进的地方是主大厅的座位——那里只有几把椅子、一张沙发和很多空置空间。	(酒店, neutral)	(NULL, positive)	0
+laptop	注意：亚马逊支持做得很好，并立即给我发送了退货标签，通过第三方购买，但我会拿回我的钱，感谢上帝亚马逊客户服务	(亚马逊支持, positive); (亚马逊客户服务, positive)	(亚马逊支持, positive)	0
+hotel	很喜欢这个房间肯定会再回去……	(房间, positive)	(房间, positive)	1
+restaurant	我喜欢这里的早餐。	(早餐, positive)	(早餐, positive)	1
+hotel	总体而言，我喜欢莫瑟。	(莫瑟, positive)	(莫瑟, positive)	1
+restaurant	食物非常棒，而且每次我们去的时候，服务员都很完美。	(食物, positive); (服务员, positive)	(食物, positive); (服务员, positive)	1
+hotel	工作人员彬彬有礼、高效，酒吧服务也很棒。	(服务, positive)	(工作人员, positive); (酒吧服务, positive)	0
+restaurant	我们尝过的最好的蜂蜜核桃虾。	(蜂蜜核桃虾, positive)	(蜂蜜核桃虾, positive)	1
+restaurant	入口即化握寿司和生鱼片，而且非常美味卷寿司。	(握寿司, positive); (生鱼片, positive); (卷寿司, positive)	(握寿司, positive); (生鱼片, positive); (卷寿司, positive)	1
+restaurant	还不错，但没有什么特别的。	(NULL, neutral)	(NULL, neutral)	1
+restaurant	— 这个地方被高估得令人难以置信。	(地方, negative)	(地方, negative)	1
+restaurant	我吃了kafta 盘并且我很喜欢它。	(kafta 盘, positive)	(kafta 盘, positive)	1
+laptop	触控板和触摸屏都很出色。	(触控板, positive); (触摸屏, positive)	(触控板, positive); (触摸屏, positive)	1
+hotel	我的孩子很兴奋：全新的套房漂亮得令人难以置信，配有豪华的设施，而且服务非常友好服务。	(套房, positive); (服务, positive)	(套房, positive); (设施, positive); (服务, positive)	0
+laptop	它是全新的，从盒子里拿出来后从未掉过。	(NULL, neutral)	(NULL, positive)	0
+hotel	我们享受到了优质的服务、优美的景色、极好的位置以及一些大城市酒店不常见的设施（例如，枕头菜单和对身体/健康活动的重视）。	(服务, positive); (位置, positive); (NULL, positive)	(服务, positive); (位置, positive); (枕头菜单, positive); (设施, positive); (设施, positive)	0
+hotel	旋转餐厅的食物很棒，服务也很棒，尽管价格稍微贵了一点。	(食物, positive); (服务, positive); (食物, negative)	(食物, positive); (服务, positive)	0
+laptop	希望十年后他们能够解决这个问题，事情就不会那么糟糕了。	(NULL, negative)	(NULL, negative)	1
+laptop	还不错。	(NULL, positive)	(NULL, positive)	1
+laptop	性能出色、安静、凉爽处理器。	(处理器, positive)	(处理器, positive)	1
+restaurant	好吃！	(NULL, positive)	(NULL, positive)	1
+laptop	我收到的时候，金属屏幕外壳有点弯曲，我可以轻松地把它弯回去，不确定这东西的长期耐用性。	(金属屏幕外壳, negative)	(金属屏幕外壳, negative)	1
+hotel	他们给了我们非常有帮助的餐厅建议。	(NULL, positive)	(餐厅, positive)	0
+laptop	赶紧逃离这台机器。	(机器, negative)	(机器, negative)	1
+laptop	产品 很棒，但是 客户支持 很糟糕。	(产品, positive); (客户支持, negative)	(产品, positive); (客户支持, negative)	1
+hotel	精彩精品店酒店	(酒店, positive)	(酒店, positive)	1
+hotel	我们于 06 年 9 月在这家酒店 Ritz Millenia 住了 5 天。	(Ritz Millenia, positive)	(酒店 Ritz Millenia, positive)	0
+hotel	我们一定会再回来的。	(NULL, positive)	(NULL, positive)	1
+restaurant	– 在西雅图住了 12 年之后雷家被评为我们总是回去的地方。	(雷家, positive)	(雷家, positive)	1
+laptop	总体来说，它的性能足以满足我日常的互联网需求。	(NULL, positive)	(性能, positive)	0
+laptop	我很高兴购买了这个产品并且肯定会再次购买。	(NULL, positive)	(产品, positive)	0
+hotel	肮脏、闷热酒店	(酒店, negative)	(酒店, negative)	1
+hotel	城市中极其优秀地理位置。	(地理位置, positive)	(地理位置, positive)	1
+hotel	房间很干净，配有良好的淋浴，工作人员很友好。	(房间, positive); (淋浴, positive); (工作人员, positive)	(房间, positive); (淋浴, positive); (工作人员, positive)	1
+hotel	酒店房间正如预期的 Embassy Suites 酒店一样，靠近道路的床房间噪音很大且令人不安。	(房间, neutral); (房间, negative)	(房间, negative); (房间, negative)	0
+restaurant	装饰是质朴的、传统的日本风格。	(装饰, neutral)	(装饰, positive)	0
+laptop	太棒了电脑，你可以在这台电脑上玩 2015 年及以下的游戏。	(电脑, positive)	(电脑, positive)	1
+laptop	卖家 的描述是它“经过测试并且功能齐全”，但事实并非如此。	(卖家, negative)	(卖家, neutral)	0
+hotel	可爱大堂，漂亮房间，令人愉快员工。	(房间, positive); (大堂, positive); (员工, positive)	(大堂, positive); (房间, positive); (员工, positive)	1
+laptop	键盘有点令人困惑。	(键盘, negative)	(键盘, negative)	1
+hotel	友好员工、干净、宽敞房间、完美位置和绝对。	(员工, positive); (位置, positive); (房间, positive)	(员工, positive); (房间, positive); (位置, positive)	1
+laptop	触摸屏非常精确，并且360 翻转功能非常简单 - 我可以随时切换到平板电脑模式，尽管我更多地将其用作笔记本电脑。	(360 翻转, positive)	(触摸屏, positive); (360 翻转功能, positive)	0
+hotel	我们相信他们迎合了同性恋市场，虽然这并不困扰我们，但我们确实发现公共区域留下的露骨同性恋色情内容令人反感，并给酒店带来了一种肮脏的元素。	(酒店, negative)	(NULL, negative)	0
+restaurant	不过我可能不会再回去，因为我不知道是否值得。	(NULL, negative)	(NULL, negative)	1
+restaurant	我吃了美味的羊肉咖喱，萨格奶酪，萨莫萨三角饺，印度烤饼等。	(羊肉咖喱, positive); (萨格奶酪, positive); (萨莫萨三角饺, positive); (印度烤饼, positive)	(羊肉咖喱, positive); (萨格奶酪, positive); (印度烤饼, positive)	0
+hotel	但对于如此舒适的住宿来说，这些都是小疏忽。	(NULL, positive)	(NULL, positive)	1
+hotel	我们强烈推荐这家酒店，今年晚些时候我们会预订另一家酒店！！！！！！！！！	(酒店, positive)	(酒店, positive)	1
+hotel	我毫无保留地推荐这家酒店。	(酒店, positive)	(酒店, positive)	1
+laptop	打了无数次电话后，我终于收到确认信息保修有效，但只是‘一次性’保修。	(保修, negative)	(NULL, negative)	0
+hotel	我们注意到的唯一缺点是，从洛杉矶国际机场出发的班车服务是应要求提供的，而我们不知道，在打电话之前，我们在路边等了好久，浪费了不少时间；如果你租车或开车，请注意酒店停车费为每晚 15 美元。	(NULL, negative)	(NULL, negative)	1
+laptop	然后我把它带回家，用了一段时间，并意识到除非你在击球时将螺母准确击中按键中央，否则很容易失火。	(NULL, negative)	(按键中央, negative)	0
+restaurant	另外，我对米饭过敏，但服务员却非常热情周到——甚至都没有眨一下眼睛！	(服务员, positive)	(服务员, positive)	1
+hotel	还要准备好每天 25 美元的停车费。	(NULL, negative)	(停车费, negative)	0
+hotel	我们经常住假日酒店，这家酒店很不错。	(假日酒店, positive)	(假日酒店, positive)	1
+laptop	有点慢。	(NULL, negative)	(NULL, negative)	1
+restaurant	价格高得离谱	(NULL, negative)	(NULL, positive)	0
+restaurant	– Ray's 是享受高品质海鲜晚餐的最佳去处。	(海鲜晚餐, positive)	(海鲜晚餐, positive)	1
+laptop	它能够处理我业务所需的一切。	(NULL, positive)	(NULL, positive)	1
+restaurant	我最好的朋友吃了鸡肉沙威玛，她仍然赞叹不已，说它是最好吃的！	(鸡肉沙威玛, positive)	(鸡肉沙威玛, positive)	1
+laptop	当连接到其中一个usb - c 端口时，audio quest dragonfly 会被自动检测并完美运行。	(usb - c 端口, positive)	(audio quest dragonfly, positive)	0
+laptop	` ` ssd 驱动器 ` ` 不可由用户更换。	(ssd 驱动器 ` `, negative)	(ssd 驱动器, negative)	0
+restaurant	我们下了订单，虽然我们点了 4 份开胃菜，但食物直到 45 分钟后才送来......还有主菜。	(NULL, negative)	(开胃菜, positive); (主菜, negative)	0
+restaurant	毫无疑问，这是我吃过的最好吃的金枪鱼。	(金枪鱼, positive)	(金枪鱼, positive)	1
+restaurant	尽管鱼切得很薄，但它很新鲜。	(鱼, positive); (鱼, negative)	(鱼, negative); (鱼, positive)	1
+hotel	这家酒店有很多优点——美观环境、友好且乐于合作员工、舒适房间。	(环境, positive); (员工, positive); (房间, positive)	(环境, positive); (员工, positive); (房间, positive)	1
+laptop	ssd 硬件问题	(ssd, negative)	(ssd 硬件问题, negative)	0
+restaurant	播放的音乐很时髦，有20-30首流行音乐，但音响系统的低音炮却位于我的座位下方，这在晚餐时变得很烦人。	(音乐, positive); (音响系统的低音炮, negative)	(音响系统, negative); (音响系统的低音炮, negative)	0
+laptop	电脑 价格不错，但是 HDMI 端口 已经坏了。	(电脑, positive); (HDMI 端口, negative)	(电脑, positive); (HDMI 端口, negative)	1
+hotel	我计划下次返回纽约时再次住在这里。	(NULL, positive)	(NULL, positive)	1
+laptop	现在假设没有这个问题，它们是一台不错的笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+restaurant	我等了 10-15 分钟服务点了一杯啤酒，但之后再也没有人提供服务。	(服务, negative)	(服务, negative)	1
+restaurant	作为一个四人小团体的一部分，我们的食物被毫无评论地送走了；	(NULL, negative)	(食物, negative)	0
+laptop	网页加载很快。	(NULL, positive)	(网页, positive)	0
+hotel	总体还行	(NULL, positive)	(NULL, positive)	1
+laptop	- 价格对于 chromebook 来说有点贵	(chromebook, negative)	(chromebook, negative)	1
+laptop	对于它看起来有多慢感到非常失望。	(NULL, negative)	(NULL, negative)	1
+laptop	1080屏幕使得字体对于该尺寸屏幕来说太小。	(屏幕, negative)	(屏幕, negative)	1
+laptop	退货程序 如此复杂，我可能决定将这次购买写成一个大错误。	(退货程序, negative)	(退货程序, negative)	1
+restaurant	但价值和服务都严重缺乏。	(服务, negative); (NULL, negative)	(服务, negative)	0
+laptop	总而言之，我认为，如果您追求优质产品的感觉，那么额外的花费是值得的。	(NULL, positive)	(产品, positive)	0
+hotel	价格实惠，品质优良酒店	(酒店, positive)	(酒店, positive)	1
+laptop	我唯一不喜欢的是屏幕不够亮并且扬声器声音不够大。	(屏幕, negative); (扬声器, negative)	(屏幕, negative); (扬声器, negative)	1
+restaurant	他们并不是最健谈的人，但每次我去那里，他们都很忙，这可能是缺乏交谈的原因。	(NULL, neutral)	(NULL, negative)	0
+laptop	6 英寸的屏幕足够大，可以轻松阅读，而且产品本身足够轻，可以随身携带到会议上。	(NULL, positive); (产品, positive)	(屏幕, positive); (产品, positive)	0
+hotel	我确实获得了我所期望的经历。	(NULL, positive)	(NULL, positive)	1
+restaurant	等待是值得的，特别是当桌子准备好时他们会给你打电话。	(NULL, positive)	(等待, positive)	0
+hotel	我和丈夫根据其他人的评论选择了酒店，然后住在这里——我们没有失望！！	(酒店, positive)	(酒店, positive)	1
+restaurant	尽管考虑到您投入的金钱，服务还有待改进。	(服务, negative)	(服务, negative)	1
+laptop	我强烈推荐这个！	(NULL, positive)	(NULL, positive)	1
+laptop	空格键并不总是接受输入	(空格键, negative)	(空格键, negative)	1
+restaurant	然而，这个地方是一颗宝石，我不会停止回去的。	(地方, positive)	(地方, negative)	0
+laptop	我于七月购买了此产品笔记本，最初对我的购买感到很满意。	(笔记本, positive)	(笔记本, positive)	1
+restaurant	氛围 是孩子们在迪士尼市中心奔跑时享受的一个宁静而轻松的休息时间。	(氛围, positive)	(氛围, positive)	1
+restaurant	不仅选择可以具有创新性，而且传统寿司也能保持良好的平衡。	(选择, positive); (寿司, positive)	(寿司, positive)	0
+hotel	我们真的很喜欢它！！	(NULL, positive)	(NULL, positive)	1
+laptop	我来自美国以外，我住在哥伦比亚，也许我无法退回这些笔记本电脑。	(笔记本电脑, neutral)	(笔记本电脑, negative)	0
+restaurant	食物 还可以，但是 服务 太差了，以致于 食物 在为我聚会中的每个人服务时都是冷的。	(食物, neutral); (服务, negative)	(食物, neutral); (服务, negative); (食物, negative)	0
+laptop	对于 我们 来说 , 这 是 完美 的 .	(NULL, positive)	(NULL, positive)	1
+hotel	总而言之，我们度过了最美好的时光，强烈推荐去参观。	(NULL, positive)	(NULL, positive)	1
+hotel	推荐这家酒店刚在这家酒店住了 3 晚回来	(酒店, positive)	(酒店, positive)	1
+restaurant	避开地点	(地点, negative)	(地点, positive)	0
+hotel	我们在那里过得很愉快。	(NULL, positive)	(NULL, positive)	1
+laptop	到目前为止，它已经能够处理我交给它的所有任务。	(NULL, positive)	(NULL, positive)	1
+hotel	这家酒店距离餐厅区 1 个街区，距离剧院区 2 个街区，平均每晚房价 159 美元。	(酒店, positive); (酒店, neutral)	(酒店, positive)	0
+restaurant	很棒食物，超棒氛围！	(食物, positive); (氛围, positive)	(食物, positive); (氛围, positive)	1
+restaurant	不过，后来我意识到一件事，那就是这家餐厅在牛排上要么用了味精，要么用了嫩肉粉。	(牛排, negative)	(餐厅, negative)	0
+laptop	在使用过程中，它重新启动了，然后进入了无休止的启动循环，所以我尝试将其重置为出厂默认设置，现在它显示chrome os丢失或损坏。	(chrome os, negative)	(chrome os, negative)	1
+hotel	好地方！	(NULL, positive)	(地方, positive)	0
+hotel	令人惊叹的小细节让您在度假时感觉自己像是一位女王（或国王）。工作人员非常乐于助人，并且知道很多您在旅游指南中找不到的提示。	(NULL, positive); (工作人员, positive)	(工作人员, positive)	0
+restaurant	这是一家很小的地方所以如果你在周末（星期四 - 星期日）晚上 8 点之前到达那里，你会发现更容易在寿司吧找到一张桌子或一个座位。	(地方, neutral)	(寿司, positive)	0
+restaurant	留点空间吃美味的甜点。	(甜点, positive)	(甜点, positive)	1
+laptop	这笔记本电脑的工程和设计十分精良。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	从我们乘坐小电梯抵达酒店的那一刻起，直到我们即将离开酒店，我们都感受到了热情的欢迎。	(NULL, positive)	(酒店, positive)	0
+laptop	轻的 。	(NULL, positive)	(NULL, positive)	1
+hotel	我永远也负担不起在这里住的费用，但是这一次还是很有趣的。	(NULL, negative)	(NULL, positive)	0
+hotel	我计划九月份回到佛罗伦萨，并且肯定会住在同一家酒店，如果运气好的话，还会住同一个房间。	(酒店, positive)	(酒店, positive)	1
+restaurant	食物 很棒，而且他们调制的 血腥玛丽 很美味。	(食物, positive); (血腥玛丽, positive)	(食物, positive); (NULL, positive)	0
+laptop	非常好硬件，然而更新后我遇到了一些严重的问题Windows 10。	(硬件, positive); (Windows 10, positive)	(硬件, positive); (Windows 10, negative)	0
+laptop	华硕客服太差劲了。	(华硕客服, negative)	(华硕客服, negative)	1
+laptop	时尚的设计。	(设计, positive)	(设计, positive)	1
+restaurant	对于曾经是您吃过的最好的餐厅之一来说，这真是太可悲了。	(NULL, negative)	(餐厅, negative)	0
+restaurant	不要去！	(NULL, negative)	(NULL, negative)	1
+laptop	- 低于平均水平屏幕亮度约 200 尼特，平均水平为 250 - 275。	(屏幕, negative)	(屏幕亮度, negative)	0
+hotel	而且，位置很难被超越——距离主广场仅一个街区，靠近酒吧和餐馆，距离地铁站也不远。	(位置, positive)	(位置, positive)	1
+laptop	它是一台干净、高效、精简的机器。	(机器, positive)	(机器, positive)	1
+hotel	我对泡沫枕头和折叠床的要求得到了迅速答复，我的孩子们很喜欢入住时提供的儿童迎宾礼包。	(NULL, positive)	(泡沫枕头和折叠床, positive)	0
+restaurant	很好 披萨，很差 服务	(披萨, positive); (服务, negative)	(披萨, negative); (服务, negative)	0
+hotel	早餐非常棒，有多种欧陆式和英式食物可供选择。	(早餐, positive); (NULL, positive)	(早餐, positive); (欧陆式和英式食物, positive)	0
+restaurant	它 的 尺寸 正好 适合 菜单 .	(NULL, positive)	(尺寸, positive)	0
+hotel	我们遇到的所有（2 名工作人员）都非常友好，并且竭尽全力让我们住得愉快。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	– 这里的食物令人难以置信，尽管午餐的质量不稳定。	(食物, positive); (午餐, negative)	(食物, negative); (午餐, negative)	0
+restaurant	对于这个地方我并没有什么不好的评价。	(地方, positive)	(地方, negative)	0
+restaurant	然而，一个星期天下午，我和我的丈夫去了（尽管我大声抗议），并且感到很惊喜。	(NULL, positive)	(NULL, positive)	1
+restaurant	在周末，您可能需要等待几个小时。	(NULL, neutral)	(NULL, positive)	0
+hotel	房间 内的计算机和照明系统非常棒。	(房间, positive)	(房间, positive); (计算机, positive); (照明系统, positive)	0
+restaurant	当我看到那个时我应该直接要求结账；但是他们的菜单是如此独特所以我继续吃了。	(菜单, positive)	(菜单, positive)	1
+laptop	显示 清晰明亮，设置 只需不到一分钟，速度快、价格便宜、充电快、使用寿命长。	(显示, positive); (设置, positive); (NULL, positive)	(显示, positive); (设置, positive)	0
+laptop	这屏幕比例使其在桌面模式下看起来很棒。	(屏幕比例, positive)	(屏幕比例, positive)	1
+hotel	太棒了 我最近带妻子去维多利亚看了电影《跳出我人生》后，住在了Luna Simone 酒店。	(Luna Simone 酒店, positive)	(Luna Simone 酒店, positive)	1
+hotel	工作人员 非常乐于助人，甚至经理还允许我们将大行李寄存在那里，以便我们去伦敦进行一趟短途旅行。	(工作人员, positive)	(工作人员, positive); (经理, positive)	0
+hotel	非常干净，维护良好。	(NULL, positive)	(NULL, positive)	1
+restaurant	无与伦比寿司！	(寿司, positive)	(寿司, positive)	1
+restaurant	这食物是有罪的。	(食物, positive)	(食物, negative)	0
+laptop	电池寿命 宣称为 10 小时但我发现只有 7 小时。	(电池寿命, negative)	(电池寿命, neutral)	0
+laptop	除了鼠标垫下面的芯片外，mac非常棒。	(mac, positive); (芯片, negative)	(鼠标垫下面的芯片外, positive)	0
+hotel	我们爱上了佛罗伦萨，也爱上了这家酒店，对于我们来说，它以其轻松优雅和温暖的精神囊括了这座美丽城市的中心。	(酒店, positive)	(酒店, positive)	1
+hotel	但总的来说，这是一次很棒的阵亡将士纪念日度假。	(NULL, positive)	(NULL, positive)	1
+laptop	我非常喜欢它的轻便和快速。	(NULL, positive)	(NULL, positive)	1
+laptop	但是，1）这个东西的扬声器太糟糕了。	(扬声器, negative)	(扬声器, negative)	1
+hotel	在严酷的初冬即将笼罩爱尔兰北部的时候，我们无时无刻不在想着在佛罗伦萨这个田园小城度过的“美好时光”，希望有朝一日能够再次回到这里。	(NULL, positive)	(NULL, positive)	1
+hotel	这家酒店虽小但在我们看来却是全新的。	(酒店, negative); (酒店, positive)	(酒店, neutral)	0
+hotel	除非你有必要，否则不要这样做，除非你不得不留在这里。	(NULL, negative)	(NULL, negative)	1
+restaurant	我们要回去了。：D	(NULL, positive)	(NULL, positive)	1
+hotel	非凡有史以来最好的酒店之一。	(酒店, positive)	(酒店, positive)	1
+laptop	快速处理器。	(处理器, positive)	(处理器, positive)	1
+laptop	很棒电脑，设置快速且简单。	(电脑, positive); (设置, positive)	(电脑, positive)	0
+restaurant	我吃过的最好的茹万蒸。	(茹万蒸, positive)	(茹万蒸, positive)	1
+restaurant	我吃了Kafta 盘子，它很完美。	(Kafta 盘子, positive)	(Kafta 盘子, positive)	1
+laptop	触摸屏运行良好，并且Android 应用程序现在就可以运行，如果你使用的是 Chrome OS 的测试频道的话。	(Android 应用程序, positive)	(触摸屏, positive); (Android 应用程序, positive)	0
+restaurant	这个有趣的地方的服务非常棒。	(服务, positive); (地方, positive)	(服务, positive)	0
+laptop	我真的很喜欢这个笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	房间虽小但很干净。	(房间, negative); (房间, positive)	(房间, neutral); (房间, positive)	0
+restaurant	一年中任何时候，这里都是接待外地客人的完美之地。	(地, positive)	(NULL, positive)	0
+hotel	我不会再去 The Clift 了；Redwood Bar很有趣，礼宾部/前门工作人员都很好，但仅此而已。	(Redwood Bar, positive); (concierge/front door staff, positive)	(Redwood Bar, positive); (礼宾部/前门工作人员, positive); (工作人员, positive)	0
+laptop	对于笔记本电脑来说非常有价值。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+laptop	笔记本电脑 到货时很脏 ( 肮脏的 屏幕 并且 通风口 里有宠物毛发) 。	(笔记本电脑, negative); (屏幕, negative); (通风口, negative)	(笔记本电脑, negative); (屏幕, negative); (通风口, negative)	1
+restaurant	很棒早餐	(早餐, positive)	(早餐, positive)	1
+hotel	* 糟糕的电视节目。 * 床 极其坚硬	(床, negative)	(床, negative)	1
+hotel	它很干净、通风，感觉就像一个度假屋而不是酒店房间。	(房间, positive)	(NULL, positive)	0
+laptop	编辑2：8个月过去了，一切都进展顺利。	(NULL, positive)	(NULL, positive)	1
+laptop	os x 在高分辨率 显示器 下的运行看起来非常优雅，这是 windows 计算机无法比拟的。	(os x, positive); (显示器, positive)	(os x, positive)	0
+hotel	不错 位置，非常好 房间。	(位置, positive); (房间, positive)	(位置, positive); (房间, positive)	1
+laptop	由于速度较慢赛扬处理器，浏览网页时感觉不够流畅。	(赛扬处理器, negative)	(赛扬处理器, negative); (网页, negative)	0
+restaurant	我们吃的甜点是芒果姜汁焦糖布丁...噢啦啦，美味极了！！！	(芒果姜汁焦糖布丁, positive)	(芒果姜汁焦糖布丁, positive)	1
+laptop	另一颗星被扣掉的是Android应用程序支持，因为它还没有为黄金时段做好准备。	(Android应用程序支持, negative)	(Android应用程序支持, negative)	1
+restaurant	不推荐！！！	(NULL, negative)	(NULL, negative)	1
+laptop	我喜欢它的尺寸和功能。	(NULL, positive)	(尺寸, positive); (功能, positive)	0
+hotel	不错 酒店 - 很好 位置	(酒店, positive); (位置, positive)	(酒店, positive); (位置, positive)	1
+laptop	由于它的价格便宜，我仍然将其作为备用或附加笔记本电脑。	(笔记本电脑, positive)	(NULL, positive)	0
+restaurant	看看墙上的艺术品，颜色非常丰富多彩！	(墙上的艺术品, positive)	(NULL, positive)	0
+laptop	我买这个是为了上大学，用来做作业和支付账单。	(NULL, neutral)	(NULL, neutral)	1
+hotel	非常满意，价格实惠住宿。	(住宿, positive)	(NULL, positive); (NULL, positive)	0
+laptop	外观非常漂亮笔记本电脑，价格也非常实惠。	(笔记本电脑, positive)	(笔记本电脑, positive); (NULL, positive)	0
+restaurant	此外，虽然鱼无疑是新鲜的，但卷却往往令人费解地寡淡。	(鱼, positive); (卷, negative)	(鱼, positive); (卷, negative)	1
+hotel	物超所值	(NULL, positive)	(NULL, positive)	1
+hotel	我住过拥有体面的员工的酒店，这些员工是最好的。	(员工, positive)	(员工, positive)	1
+hotel	非常实惠的住宿地点，上周末我在这里住了两个晚上，过得非常愉快。	(NULL, positive)	(NULL, positive)	1
+laptop	2 / 28 / 18 — 几天前我更新了chrome os。	(chrome os, neutral)	(chrome os, neutral)	1
+restaurant	喜欢辣酱玉米卷饼和鸡汤——一定要尝尝他们的特色菜。	(辣酱玉米卷饼, positive); (鸡汤, positive); (特色菜, positive)	(辣酱玉米卷饼和鸡汤, positive)	0
+laptop	我对这台笔记本电脑极其失望。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+laptop	背光键盘 在夜间非常棒。	(背光键盘, positive)	(背光键盘, positive)	1
+hotel	希望能够解决这个问题，因为似乎收费过高，如果我们无法解决这个问题，我们就不会再住在这里了。	(NULL, negative)	(NULL, negative)	1
+hotel	不幸的是，无线信号非常弱，我一直失去连接。	(无线信号, negative)	(无线信号, negative)	1
+hotel	非常好酒店	(酒店, positive)	(酒店, positive)	1
+restaurant	我们等了一个小时才有座位。	(NULL, negative)	(座位, positive)	0
+hotel	很棒酒店，很棒员工，很棒位置	(酒店, positive); (员工, positive); (位置, positive)	(酒店, positive); (员工, positive); (位置, positive)	1
+hotel	我住过意大利的许多四星级酒店，但没有一家能与这家酒店相比。	(酒店, positive)	(酒店, positive)	1
+restaurant	我从来没有对那里的食物失望过。	(食物, positive)	(食物, positive)	1
+laptop	这是我的第二台（1 台：chromebook），下次我将购买一台 chromebase 来替换我的家用电脑。	(chromebook, neutral)	(chromebook, neutral)	1
+laptop	总体来说，笔记本电脑既便宜又脆弱。	(笔记本电脑, positive); (笔记本电脑, negative)	(笔记本电脑, negative)	0
+hotel	奇妙的旅行 我们于 2007 年 6 月在 北角海逸酒店 住了四个晚上。	(北角海逸酒店, positive)	(北角海逸酒店, positive)	1
+restaurant	嗯嗯...好！	(NULL, positive)	(NULL, positive)	1
+restaurant	她花了很长时间才为我们点菜，续水的要求太高了，而且唯一一次她速度很快的是当我们要求结账时，我们才引起了她的注意。	(NULL, negative)	(续水, negative)	0
+restaurant	他们对一切都非常细心，从味噌汤到复杂卷。	(味噌汤, positive); (卷, positive)	(NULL, positive)	0
+hotel	l 地点 我在从西海岸回家的途中在纽约停留了几天。	(NULL, positive)	(地点, positive)	0
+hotel	很棒住宿 住宿非常愉快。	(住宿, positive)	(住宿, positive)	1
+laptop	不要买它。	(NULL, negative)	(NULL, negative)	1
+laptop	我会为他们构建质量提供支持。	(构建质量, negative)	(质量, positive)	0
+hotel	很棒早餐，品种丰富。	(早餐, positive)	(早餐, positive)	1
+laptop	华硕 chromebook flip 302ca 运行流畅，速度快，而且设计和制造都非常精良。	(华硕 chromebook flip 302ca, positive)	(华硕 chromebook flip 302ca, positive); (设计, positive); (制造, positive)	0
+hotel	伟大的发现——位于纽约市中心的家庭酒店 偶然发现了这家酒店，真是个伟大的发现……	(酒店, positive); (NULL, positive)	(酒店, positive)	0
+restaurant	非常超值寿司，品质高，而且很漂亮设置。	(寿司, positive); (设置, positive)	(寿司, positive); (设置, positive)	1
+laptop	我永远不会购买其他华硕产品。	(华硕产品, negative)	(华硕产品, negative)	1
+laptop	有的，在键盘的右侧没有数字键盘，而我需要那个。	(键盘, negative)	(键盘, negative)	1
+hotel	工作人员 很棒。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	– 我永远不会忘记在这家餐厅体验到的令人惊叹的饭菜、服务和氛围。	(饭菜, positive); (服务, positive); (氛围, positive)	(饭菜, positive); (服务, positive); (氛围, positive)	1
+laptop	爱它	(NULL, positive)	(NULL, positive)	1
+hotel	我要亲自感谢礼宾员 Kary 和 Carolina 耐心地帮助我们寻找丢失的行李（航空公司的错）。	(NULL, positive)	(礼宾员 Kary 和 Carolina, positive)	0
+laptop	电池看起来相当不错。	(电池, positive)	(电池, positive)	1
+laptop	chromebook 可以满足我大部分需求，除了游戏。	(chromebook, positive)	(chromebook, neutral)	0
+restaurant	美味食物、绝佳位置和友好服务让我们年复一年地光临。	(食物, positive); (位置, positive); (服务, positive)	(食物, positive); (位置, positive); (服务, positive)	1
+restaurant	当我到达那里时，我坐在楼上，那里的气氛很舒适，但服务却很糟糕！	(气氛, positive); (服务, negative)	(气氛, positive); (服务, negative)	1
+laptop	我真的很喜欢这个笔记本电脑，它的 15 号尺寸很不错。	(笔记本电脑, positive)	(笔记本电脑, positive); (尺寸, positive)	0
+restaurant	斯努兹 的摆设非常精美，是那种只要你到那里就会感觉自己更高级的地方；但剥开层层外衣，你就会发现这是一家价格过高的 IHOP，而且菜单高档 菜单。	(斯努兹, positive); (菜单, negative); (斯努兹, negative)	(斯努兹, positive); (菜单, positive); (斯努兹, positive)	0
+hotel	附近还有地铁。	(NULL, positive)	(NULL, positive)	1
+restaurant	事实上，许多游客都想再次来这里。	(NULL, positive)	(NULL, positive)	1
+laptop	效果非常好，而且视网膜显示屏超级华丽。	(视网膜显示屏, positive)	(视网膜显示屏, positive)	1
+laptop	HDMI 输出工作不正常。	(HDMI, negative)	(HDMI 输出, negative)	0
+hotel	所有工作人员都棒极了，尽管酒店已满员，但他们让我们感觉自己是那里唯一的客人！	(工作人员, positive)	(工作人员, positive)	1
+hotel	总体来说，这是一家很棒的酒店，以后还会再入住的。	(酒店, positive)	(酒店, positive)	1
+restaurant	差客户服务/差披萨。	(客户服务, negative); (披萨, negative)	(客户服务/差披萨, negative)	0
+laptop	键按得太紧，按不下去。	(键, negative)	(键, negative)	1
+laptop	我们在低分辨率设置下运行了《坦克世界闪电战》（使用游戏控制器）和 roblocks，体验到了出色的外观和游戏能力。	(NULL, positive)	(游戏, positive); ( roblocks, positive)	0
+restaurant	– 梅赛德斯餐厅味道太好了，服务无疑棒极了！	(服务, positive); (NULL, positive)	(服务, positive)	0
+laptop	尽管它们尺寸较小，但速度、耐用性和能源效率都相当出色。	(NULL, negative); (NULL, positive)	(NULL, negative); (NULL, positive)	1
+hotel	位置很棒；距离塞纳河半个街区，位于卢浮宫和巴黎圣母院中间。	(位置, positive)	(位置, positive)	1
+restaurant	虽然这家餐馆的食物相当不错，但是餐厅工作人员似乎对我们的存在完全漠不关心，这种态度反映在服务的缺乏上。	(食物, positive); (餐厅工作人员, negative)	(食物, positive); (餐厅工作人员, negative)	1
+restaurant	停车场相当不错，他们有自己的停车场，你也可以把车停在附近的公园。	(NULL, positive)	(停车场, positive)	0
+hotel	在炎热的巴黎，装饰漂亮而又现代。	(NULL, positive)	(NULL, positive)	1
+laptop	使用 3 个月后，单位将无法再充电。	(单位, negative)	(单位, negative)	1
+hotel	这家餐厅非常好，价格合理，菜单丰富，非常受欢迎。	(NULL, positive)	(餐厅, positive); (菜单, positive)	0
+restaurant	洛杉矶最佳印度菜	(印度菜, positive)	(印度菜, positive)	1
+laptop	键盘和鼠标垫看起来不错，但总体来说似乎很慢。	(键盘, positive); (鼠标垫, positive); (NULL, negative)	(键盘, neutral); (鼠标垫, negative)	0
+laptop	将这些物品组合在一起，这个物品就变得非常令人沮丧。	(NULL, negative)	(物品, negative)	0
+hotel	不错前台，附近有咖啡馆和小餐馆，步行不远便可到达火车 -	(前台, positive); (NULL, positive)	(前台, positive); (NULL, positive)	1
+restaurant	服务从平庸到令人反感。	(服务, negative)	(服务, negative)	1
+laptop	无背光键盘。	(键盘, negative)	(背光键盘, negative)	0
+hotel	一定会再次住在这里并且会推荐给其他人。	(NULL, positive)	(NULL, positive)	1
+hotel	服务 还不错，但是如果你带着大行李箱的话，爬楼梯（没有电梯）可能会有点吓人。	(服务, positive); (NULL, negative)	(服务, neutral); (行李箱, negative)	0
+restaurant	– 这里的寿司非常好，但是对于 5 美元一份的价格来说，要么鱼片应该更大一些，要么就不应该假装这是一家价格适中的餐厅（即使在纽约）。	(寿司, positive); (餐厅, negative); (寿司, negative)	(寿司, positive); (鱼片, negative)	0
+laptop	在研究了一款价格不贵的高品质笔记本电脑之后，我最终选择了这台。	(笔记本电脑, positive)	(笔记本电脑, negative)	0
+hotel	也很棒（非常喜欢楼下酒吧提供的与饮料一起享用的小吃）。房间很棒，绝对有‘哇’的因素。	(房间, positive)	(房间, positive); (房间, positive)	1
+laptop	实际上更像是 1 小时 45 分钟，这也是在优化电池之后。	(电池, negative)	(电池, neutral)	0
+restaurant	就我们所得到的食物数量而言，价格应该更低一些。	(食物, negative)	(食物, negative)	1
+restaurant	非常值得	(NULL, positive)	(NULL, positive)	1
+laptop	我插入了普通耳机，但音量非常低——用这种方式听音乐非常不愉快。	(耳机, negative)	(音量, negative)	0
+restaurant	有足够的食物，相信我。	(食物, positive)	(食物, positive)	1
+laptop	运行良好，但风扇频繁启动，这是为了保持笔记本电脑凉爽，但声音很烦人。	(风扇, negative); (声音, negative)	(风扇频繁启动, positive); (声音, negative)	0
+laptop	声音丰富且足够响亮，但它不会取代您的音乐系统。	(声音, negative)	(声音, positive); (音乐系统, negative)	0
+hotel	第二天，工作人员非常抱歉，并帮我换到了可以看到海德公园景观的房间。	(房间, positive); (工作人员, positive)	(工作人员, negative)	0
+laptop	我特别高兴的一点是：安静无风扇设备，不会太热！	(无风扇设备, positive)	(无风扇设备, positive)	1
+laptop	屏幕铰链感觉较弱。	(屏幕铰链, negative)	(屏幕铰链, negative)	1
+laptop	触摸板运行良好。	(触摸板, positive)	(触摸板, positive)	1
+laptop	女儿在圣诞节打开了它，但它却无法继续使用。	(NULL, negative)	(NULL, negative)	1
+laptop	如果需要的话我肯定会再次购买这个。	(NULL, positive)	(NULL, neutral)	0
+hotel	事实上，我们在从蒙特雷半岛返回的途中取消了另一个预订，以便再次入住这里。	(NULL, positive)	(NULL, positive)	1
+laptop	然后有一天晚上，我把它插上电源，醒来后发现它死机了chromebook。	(chromebook, negative)	(chromebook, negative)	1
+restaurant	这个地方真的很不错氛围... 美妙音乐，气氛而且看起来很开心人们。	(音乐, positive); (气氛, positive); (氛围, positive); (人们, positive)	(氛围, positive); (音乐, positive); (气氛, positive); (人们, positive)	1
+restaurant	我唯一的负面评论是，我希望件稍微大一些。	(件, negative)	(件, negative)	1
+hotel	高级酒店任何访问巴黎的人都应该住在这家酒店，位置非常完美，酒店一尘不染，迷人，	(位置, positive); (酒店, positive)	(酒店, positive); (位置, positive); (酒店, positive)	1
+hotel	我们在这家酒店里确实感觉有点压抑，我们迫不及待地想离开——所以我们提前一天退房。	(酒店, negative)	(酒店, negative)	1
+restaurant	– 我对这个地方说不完。	(地方, positive)	(地方, negative)	0
+laptop	当我去杂货店或健身中心时，安卓平板电脑需要很长时间才能连接，以至于我在它们上线之前就完成了购物。	(安卓平板电脑, negative)	(安卓平板电脑, negative)	1
+restaurant	不错氛围，但被高估了地点。	(氛围, positive); (地点, negative)	(氛围, positive); (地点, negative)	1
+restaurant	在我的餐中，我不得不退回我的鸡蛋，因为一个简单的要求是在烹饪之前打碎蛋黄，如果我没有完全拒绝餐的话，我就不得不再次将它们送回。	(鸡蛋, negative); (餐, negative)	(鸡蛋, negative)	0
+laptop	- 屏幕对比度高，光滑清晰	(屏幕, positive)	(屏幕, positive)	1
+hotel	间 房间非常漂亮，设施齐全。	(间, positive); (NULL, positive)	(间, positive); (设施, positive)	0
+laptop	并且Google Play 商店充满了精彩的应用程序和游戏。	(Google Play 商店, positive); (应用程序, positive)	(应用程序, positive); (游戏, positive)	0
+laptop	- 触摸屏不像我希望的那样准确，例如轻敲边缘周围的微小物体。	(触摸屏, negative)	(触摸屏, neutral)	0
+laptop	第一次使用 chromebook，这是我最喜欢的笔记本电脑。	(笔记本电脑, positive)	(chromebook, positive)	0
+restaurant	可口的 ... ！	(NULL, positive)	(NULL, positive)	1
+hotel	一定会再来的阿菲尼亚！	(阿菲尼亚, positive)	(阿菲尼亚, positive)	1
+hotel	很棒位置	(位置, positive)	(位置, positive)	1
+hotel	前台的 Mike在餐厅和旅游方面提供了极大的帮助。	(前台的 Mike, positive)	(前台, positive)	0
+restaurant	噢是的... 视图 也很好。	(视图, positive)	(视图, positive)	1
+restaurant	披萨 不是很大而且 饼皮 很薄... 点餐时请记住这一点。	(披萨, neutral); (饼皮, neutral)	(披萨, negative); (饼皮, negative)	0
+laptop	键盘在左侧打字时发出很大的咔哒声。	(键盘, negative)	(键盘, negative)	1
+restaurant	出色的	(NULL, positive)	(NULL, positive)	1
+laptop	我对它的唯一问题（因此给四星评价）是电池寿命。	(电池寿命, negative)	(电池寿命, negative)	1
+laptop	尽管如此，我确实对它有自己吹毛求疵的问题，但考虑到它250美元的售价，它还是值得的。	(NULL, positive)	(NULL, positive)	1
+hotel	屋顶上的餐厅非常棒，值得一去。	(餐厅, positive)	(餐厅, positive)	1
+restaurant	我有一个但是——卫生间里有一名卫生间服务员，这很奇怪。	(卫生间, negative)	(服务员, negative)	0
+laptop	质量太差，在 Play Store 上使用应用程序并不太愉快。	(NULL, negative); (应用程序, negative)	(应用程序, negative)	0
+hotel	我和我的妻子刚刚在Hotel Preciados度过了四个美妙的夜晚！	(Hotel Preciados, positive)	(Hotel Preciados, positive)	1
+restaurant	我来过这里，花了很多钱吃了一顿厨师特别晚餐，结果却令人大失所望。	(厨师特别晚餐, negative)	(厨师特别晚餐, negative)	1
+hotel	一份诚实的预算酒店几乎肯定会超出您的预期。	(酒店, positive)	(酒店, positive)	1
+laptop	它启动，运行没有问题。	(启动, neutral)	(启动, neutral)	1
+restaurant	第二次我们确实遇到了同样的情况服务员，所以也许服务不太好，而且我们的运气不错。	(服务员, positive)	(服务员, negative); (服务, negative)	0
+laptop	我喜欢端口的分散，感觉它有助于日常使用的人体工程学。	(端口, positive)	(端口, positive)	1
+hotel	物有所值 我在酒店住了 5 个晚上，我必须说这是物有所值的。	(酒店, positive)	(酒店, positive)	1
+restaurant	噢，还有奶酪薯条太棒了！	(奶酪薯条, positive)	(奶酪薯条, positive)	1
+hotel	我们的房间很大，景色优美，装饰精美。	(房间, positive)	(房间, positive); (房间, positive)	1
+laptop	屏幕看上去很棒。	(屏幕, positive)	(屏幕, positive)	1
+hotel	一旦空调运行，您就不会听到噪音，而且当您只需要五分钟就可以到达任何地方时，您会忘记前台人员的粗鲁。	(空调, positive); (NULL, positive); (NULL, negative)	(空调运行, negative)	0
+laptop	当你按下按钮时它确实会发出相当响亮的咔嗒声。	(NULL, negative)	(NULL, positive)	0
+restaurant	价格非常合理，尤其是考虑到食物的质量。	(食物, positive)	(NULL, positive); (食物, positive)	0
+hotel	在阅读了关于魔术城堡酒店的热情评论后，我决定预订 2 晚。	(魔术城堡酒店, positive)	(魔术城堡酒店, positive)	1
+restaurant	我们肯定会再来这家餐厅。	(餐厅, positive)	(餐厅, positive)	1
+restaurant	– 如何形容纽约最好的寿司：嗯，美味，惊人，极好，多汁，完美，不，以上皆是。	(寿司, positive)	(寿司, positive)	1
+laptop	这里没有什么抱怨。	(NULL, positive)	(NULL, positive)	1
+hotel	我唯一的抱怨是墙太薄了（即使别人在说话，你也能听到隔壁的谈话声），而且有天晚上邻居们喜欢聚会到很晚。	(NULL, negative)	(墙, negative)	0
+restaurant	我发誓再也不回来吃温热的啤酒和平庸的饭菜了。	(啤酒, negative); (饭菜, negative)	(啤酒和平庸的饭菜, negative)	0
+restaurant	令人上瘾！	(NULL, positive)	(NULL, positive)	1
+hotel	不错酒店但糟糕透顶礼宾服务和前台工作人员	(酒店, positive); (礼宾服务, negative); (前台工作人员, negative)	(酒店, positive); (礼宾服务, negative); (前台工作人员, negative); (前台工作人员, negative)	1
+restaurant	好清酒选择。	(清酒选择, positive)	(清酒选择, positive)	1
+laptop	键盘和触控板推到了左边。	(键盘, negative); (触控板, negative)	(键盘, neutral); (触控板, neutral)	0
+restaurant	甜点 是一顿近乎完美的 晚餐 的完美结局。	(甜点, positive); (晚餐, positive)	(甜点, positive)	0
+hotel	简而言之，这可能是我住过的最好的商务酒店。	(酒店, positive)	(酒店, positive)	1
+restaurant	披萨本身并不是我吃过的最好的，但还是相当不错的。	(披萨, positive)	(披萨, positive)	1
+hotel	按照 欧洲 标准 来说 很大 , 而且 装饰 精美 .	(NULL, positive)	(NULL, positive); (装饰, positive)	0
+restaurant	极好意大利菜！	(意大利菜, positive)	(意大利菜, positive)	1
+hotel	我们没有去餐厅，但发现步行距离内有很多地方可以吃饭。	(NULL, positive)	(NULL, positive)	1
+restaurant	很棒服务。	(服务, positive)	(服务, positive)	1
+laptop	他们的支持页面有很多错误，并且支持人员没有提供任何帮助。	(支持页面, negative); (支持人员, negative)	(支持页面, negative); (支持人员, negative)	1
+laptop	无法取出电池。	(电池, negative)	(电池, negative)	1
+laptop	它非常便携，并且电池正常使用可持续一整天。	(NULL, positive); (电池, positive)	(电池, positive)	0
+hotel	这家餐厅自助餐很美味。	(自助餐, positive)	(餐厅自助餐, positive)	0
+laptop	我信赖的Windows 7 笔记本电脑已经快不行了，所以我选择尝试一些新的东西。	(Windows 7 笔记本电脑, neutral)	(Windows 7 笔记本电脑, negative)	0
+laptop	屏幕显示明亮且具有出色的图形。	(屏幕显示, positive); (图形, positive)	(屏幕显示, positive)	0
+restaurant	充其量，食物很好，但价格肯定过高。	(食物, positive); (食物, negative)	(食物, positive); (NULL, negative)	0
+restaurant	就新鲜度而言，这里与东京的餐厅不相上下。	(NULL, positive)	(餐厅, positive)	0
+hotel	真的很棒。	(NULL, positive)	(NULL, positive)	1
+laptop	功能强大计算机。	(计算机, positive)	(计算机, positive)	1
+restaurant	很棒生啤酒和瓶装啤酒选择而且披萨很棒。	(披萨, positive); (生啤酒和瓶装啤酒选择, positive)	(生啤酒, positive); (瓶装啤酒选择, positive); (披萨, positive)	0
+laptop	这使我相信，虽然我购买了“新产品”，但他们却给我寄来了一个翻新产品。	(产品, negative)	(产品, positive)	0
+hotel	它位于良好的位置并且靠近很多商店和餐馆。	(位置, positive)	(位置, positive)	1
+hotel	总的来说，如果你想要安静，但又想靠近主要中心（5/8 分钟路程），这里是一个很棒的住宿地点	(NULL, positive)	(NULL, positive)	1
+laptop	+ 非常好IPS 磨砂 FHD 面板，零反射，几乎没有漏光，平均亮度。	(IPS 磨砂 FHD 面板, positive)	(IPS 磨砂 FHD 面板, positive); (NULL, positive)	0
+laptop	我曾对此chromebook进行过问答，询问它是否会下载 ms office。	(chromebook, neutral)	(chromebook, negative)	0
+hotel	我们非常享受在这里住的两个晚上。	(NULL, positive)	(NULL, positive)	1
+restaurant	我尝过水母、竹荚鱼、蓝鳍金枪鱼和清酒鱼卷等，味道都很好吃。	(水母, positive); (竹荚鱼, positive); (蓝鳍金枪鱼, positive); (清酒鱼卷, positive)	(水母, positive); (竹荚鱼, positive); (蓝鳍金枪鱼, positive); (清酒鱼卷, positive)	1
+hotel	但没什么特别的。	(NULL, neutral)	(NULL, neutral)	1
+laptop	- 触摸屏对游戏来说反应足够灵敏。	(触摸屏, positive)	(触摸屏, positive)	1
+laptop	- 丰富的选择端口（这是关于较新的型号的参考）	(端口, positive)	(端口, positive)	1
+hotel	管理层显然没有尽到职责，确保员工之间的一致性和沟通。	(NULL, negative)	(管理层, negative)	0
+restaurant	还有很棒的玛格丽塔酒！	(玛格丽塔酒, positive)	(玛格丽塔酒, positive)	1
+hotel	西雅图最佳保密！	(保密, positive)	(西雅图, positive)	0
+laptop	在与技术支持和 Windows 支持人员通了总共 10 个小时的电话后，我被告知硬件有缺陷，必须更换。	(硬件, negative)	(硬件, negative)	1
+laptop	正在考虑购买苹果产品，但我对这个更满意！	(NULL, positive)	(苹果产品, positive)	0
+restaurant	– Ray's（令人惊讶地）拥有这座城市最好、最丰富多彩的酒单。	(酒单, positive)	(酒单, positive)	1
+restaurant	这真是太神奇了。	(NULL, positive)	(NULL, positive)	1
+hotel	食物 很棒，房间 很好，员工 非常棒。	(食物, positive); (房间, positive); (员工, positive)	(食物, positive); (房间, positive); (员工, positive)	1
+restaurant	非常失望。	(NULL, negative)	(NULL, negative)	1
+restaurant	气氛很棒。	(气氛, positive)	(气氛, positive)	1
+hotel	非常适合在巴黎短暂休息	(NULL, positive)	(NULL, positive)	1
+restaurant	非常令人失望	(NULL, negative)	(NULL, negative)	1
+hotel	他们帮我找到了另一家酒店过夜（那天晚上许多酒店都住满了）但我认为下次我在巴塞罗那住宿时不会再预订这家酒店。	(NULL, positive); (酒店, negative)	(酒店, positive)	0
+restaurant	凯撒沙拉非常棒。	(凯撒沙拉, positive)	(凯撒沙拉, positive)	1
+laptop	笔记本电脑即使充电 24 小时后也无法开机。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+laptop	我已经对这件垃圾进行了四次恢复出厂设置，而我只拥有它四个月。	(NULL, negative)	(件垃圾, negative)	0
+restaurant	这个机构在 Guy Fieri 主持的美食电视节目“DINERS , DRIVE-INS , AND DIVES”播出后（这是反复出现的故事），确实明显衰落了，其中 Schooner or Later 是该节目的主题。	(机构, negative)	(机构, negative); (Sofner or Later, negative)	0
+restaurant	但她对某些人却很友好，这让事情变得更加烦人。	(NULL, negative)	(NULL, negative)	1
+laptop	从该卖家处订购了一台macbook pro13 英寸 256gb，除了电源按钮之外，键盘和触控板都无法使用。	(macbook pro, negative); (电源按钮, neutral); (键盘, negative); (触控板, negative)	(macbook pro13 英寸 256gb, negative); (触控板, negative)	0
+laptop	当我将这个型号与其他制造商/型号进行比较时，唯一让我停下来的是缺少读卡器/写卡器。	(读卡器/写卡器, negative)	(型号, negative)	0
+hotel	如果我和我的丈夫回去的话，我们会再次住在卡特赖特！！	(卡特赖特, positive)	(卡特赖特, positive)	1
+laptop	对于一台售价 500 美元的 chromebook，我有点犹豫是否要购买，但目前我对 购买 非常满意，我相信它物有所值。	(购买, positive); (chromebook, positive)	(chromebook, positive)	0
+hotel	位置 优越，服务 卓越。	(位置, positive); (服务, positive)	(位置, positive); (服务, positive)	1
+hotel	喜欢它！	(NULL, positive)	(NULL, positive)	1
+laptop	* 非常好电池寿命	(电池寿命, positive)	(电池寿命, positive)	1
+restaurant	我对这家餐厅的赞美之词真是说不完，我已经迫不及待地想下次再来。	(餐厅, positive)	(餐厅, negative)	0
+hotel	我对酒店的位置、从我们 21 楼的房间看到的崭新景观以及在旅行开始前的清晨享用的免费早餐感到非常惊喜。	(位置, positive); (早餐, positive)	(位置, positive); (房间, positive)	0
+restaurant	我很高兴我家附近有一家很棒的意大利餐厅。	(意大利餐厅, positive)	(意大利餐厅, positive)	1
+hotel	这家酒店绝对物有所值。	(酒店, positive)	(酒店, positive)	1
+laptop	这是我所拥有过的所有电脑中我最喜欢的电脑。	(电脑, positive)	(电脑, positive)	1
+restaurant	最重要的是，看到这个非常有创意的菜单后，我们对食物感到非常兴奋。	(菜单, positive)	(菜单, positive)	1
+hotel	极好的 ！	(NULL, positive)	(NULL, positive)	1
+laptop	它不支持硬线连接。	(NULL, neutral)	(硬线连接, negative)	0
+laptop	它仍然是一台主要功能齐全的计算机，但是使用它并不是最好的。	(计算机, neutral)	(计算机, positive)	0
+hotel	早餐很一般，餐饮是由外部承包商负责的！	(早餐, negative)	(早餐, neutral); (餐饮, neutral)	0
+hotel	这家酒店地理位置极佳位置，靠近巴塞罗那的所有旅游景点，从您进入酒店直到离开，工作人员都非常乐于助人。	(位置, positive); (NULL, positive)	(位置, positive); (工作人员, positive)	0
+laptop	根据顾客评论，我对此平板电脑/电脑寄予厚望。	(平板电脑/电脑, positive)	(平板电脑/电脑, positive)	1
+hotel	一切都是五星级的，房间、食物、服务等等。	(房间, positive); (食物, positive); (服务, positive)	(房间, positive); (食物, positive); (服务, positive)	1
+hotel	>出卖了我。	(NULL, negative)	(NULL, negative)	1
+hotel	我很喜欢它……	(NULL, positive)	(NULL, positive)	1
+hotel	总体来说，价格很实惠，而且地理位置非常值得。	(NULL, positive); (地理位置, positive)	(NULL, positive); (地理位置, positive)	1
+hotel	酒吧 很吸引人，餐厅 也很棒。	(酒吧, positive); (餐厅, positive)	(酒吧, positive); (餐厅, positive)	1
+restaurant	生鱼片 是我尝过的最好吃、最鲜嫩的。	(生鱼片, positive)	(生鱼片, positive)	1
+restaurant	– 隐藏在比弗利中心附近。	(NULL, neutral)	(比弗利中心, positive)	0
+laptop	尺寸合适键盘，作为平板电脑使用效果很好（甚至在平板电脑模式下关闭键盘。	(键盘, positive); (平板电脑, positive)	(键盘, positive); (键盘, positive)	0
+hotel	很棒位置	(位置, positive)	(位置, positive)	1
+hotel	如果您正在寻找旧金山的酒店，那么这家酒店是您的不二之选。	(酒店, positive)	(酒店, positive)	1
+hotel	沃特敦酒店——太棒了！	(沃特敦酒店, positive)	(沃特敦酒店, positive)	1
+hotel	工作人员 细心且高效。	(工作人员, positive)	(工作人员, positive)	1
+laptop	电池寿命 看起来不错。	(电池寿命, positive)	(电池寿命, positive)	1
+restaurant	工作人员非常友好。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	遗憾的是，没有多少人经常去这些看起来价格昂贵的餐厅就餐，因为它们位于酒店内......但它们绝对是你不想错过的，特别是如果你在圣何塞市中心。	(NULL, positive)	(餐厅, positive)	0
+laptop	- 漂亮，明亮屏幕（触摸屏幕，也！）	(屏幕, positive); (触摸屏幕, positive)	(屏幕, positive); (触摸屏幕, positive)	1
+laptop	不要浪费时间打电话给 苹果 看看他们一年后还能做些什么（当然，除非你愿意为“ 苹果 服务 ”支付更多的钱）。	(苹果, negative)	(苹果, negative)	1
+laptop	我喜欢这个chromebook。	(chromebook, positive)	(chromebook, positive)	1
+restaurant	我回到家并再次在网上查找，发现有一个赠品链接无效，于是给餐厅发了一封电子邮件，告知他们不存在的服务和欺骗性链接。	(餐厅, negative)	(服务, negative); (NULL, negative)	0
+hotel	位置非常完美，步行即可到达所有地方。	(位置, positive)	(位置, positive)	1
+hotel	其中一间卧室的套房非常棒，而且物有所值。	(卧室的套房, positive)	(套房, positive)	0
+restaurant	一点儿也不耐嚼。	(NULL, positive)	(NULL, negative)	0
+restaurant	嗯，我想，当一个人对工作人员来说是看不见的，那么就座是很难的。	(工作人员, negative)	(就座, negative)	0
+hotel	等等，但距离足够远，可以保持相当安静。	(NULL, positive)	(NULL, positive)	1
+restaurant	我会独自回去体验葡萄酒。	(葡萄酒, positive)	(葡萄酒, positive)	1
+hotel	下次我去波多黎各时一定会再次住在这里。	(NULL, positive)	(波多黎各, positive)	0
+laptop	一切都很好，我出去了一个小时。	(NULL, positive)	(NULL, positive)	1
+laptop	它速度很快，电池可以使用很长时间，并且确实能满足我的需要（即同时浏览多个网页并且打开几个 MS 文档）。	(NULL, positive); (电池, positive)	(电池, positive)	0
+restaurant	在撰写本文时，我刚刚再次尝试了他们提供的链接，但仍然不起作用。	(NULL, negative)	(NULL, negative)	1
+restaurant	在最近的一次旅行中，我们的服务员极其不屑一顾，而至少三名工作人员却对坐在附近的一对日本女孩百般伺候。	(服务员, negative)	(服务员, negative)	1
+restaurant	服务员有点不友好，感觉餐厅很拥挤。	(服务员, negative); (感觉, negative)	(服务员, negative); (餐厅, negative)	0
+restaurant	没有比这更好的了。	(NULL, positive)	(NULL, negative)	0
+laptop	太糟糕了笔记本电脑！	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+restaurant	你还能说什么 很棒 人 很棒 食物 哇哦	(食物, positive); (人, positive)	(食物, positive)	0
+hotel	我们喜欢圣弗朗西斯	(圣弗朗西斯, positive)	(圣弗朗西斯, positive)	1
+restaurant	菜单上的所有菜品都令人赞叹不已。	(菜单, positive)	(菜单, positive)	1
+hotel	可通往主要州际公路、美国音乐会中心和市中心。	(NULL, positive)	(NULL, positive)	1
+restaurant	唯一的缺点是这个地方真的很贵，而且份量有点小。	(地方, negative); (份量, negative)	(地方, negative); (份量, negative)	1
+laptop	电池寿命可以在使用多个标签的互联网情况下持续大约 5 或 6 个小时。	(电池, neutral)	(电池寿命, neutral)	0
+hotel	漂亮住宿 我们于 2006 年 9 月入住 The Legacy 酒店，发现住宿非常干净，而且装饰得很漂亮。	(住宿, positive)	(NULL, positive); (NULL, positive)	0
+restaurant	不过 份量 很大，所以不要点太多。	(份量, neutral)	(份量, neutral)	1
+restaurant	很棒啤酒	(啤酒, positive)	(啤酒, positive)	1
+laptop	华硕客户服务人员 很粗鲁，没有任何答案。	(华硕客户服务人员, negative)	(华硕客户服务人员, negative)	1
+restaurant	也喜欢他们的凯撒沙拉。	(凯撒沙拉, positive)	(凯撒沙拉, positive)	1
+laptop	它很快。	(NULL, positive)	(NULL, positive)	1
+restaurant	服务非常好寿司。	(寿司, positive)	(寿司, positive)	1
+laptop	这款笔记本电脑唯一的弱点就是它所配备的硬盘，但幸运的是这款笔记本电脑是可扩展的 - 有 2 个 RAM 插槽和 1 个 M 插槽。	(NULL, positive)	(硬盘, negative); (笔记本电脑, negative)	0
+hotel	强烈推荐这个！！	(NULL, positive)	(NULL, positive)	1
+restaurant	想象一下，当我发现观点仅仅是Ray 的的第三好东西时，我有多么惊喜！	(观点, positive); (Ray 的, positive)	(Ray, positive)	0
+restaurant	周五可能会很忙，但是一旦入座，服务非常高效，您可以快速进出。	(服务, positive)	(服务, positive)	1
+restaurant	开胃菜：牡蛎、龙虾、螃蟹（小份）对我的妻子来说是一道完美的主菜。	(开胃菜：牡蛎、龙虾、螃蟹（小份, positive)	(开胃菜, positive); (牡蛎, positive); (龙虾, positive); (螃蟹(小份, positive)	0
+restaurant	新鲜原料而且超级美味。	(原料, positive); (NULL, positive)	(原料, positive)	0
+laptop	我是一名图形设计师/游戏玩家，我的创意软件运行起来没有任何问题，我能够在非常高的设置下玩模拟人生4和魔兽世界，没有任何问题。	(图形, positive)	(图形设计师/游戏玩家, positive)	0
+hotel	电视 信号不太好，淋浴 的水一会儿烫一会儿冷，房间里 有一根大管子像茶壶一样不停地发出呼呼声。	(电视, negative); (淋浴, negative); (房间里, negative)	(电视, negative); (淋浴, negative); (淋浴, negative); (淋浴, negative)	0
+restaurant	海鲜 加	(海鲜, positive)	(海鲜, positive)	1
+restaurant	Ray's 是西雅图的一家老店，但考虑到它的美丽海峡景观，我曾怀疑它的荣誉更多是归功于它的风景，而不是它的食物和服务。	(海峡景观, positive)	(NULL, positive); (食物, positive); (服务, negative)	0
+restaurant	平庸食物	(食物, neutral)	(食物, negative)	0
+restaurant	一定要尝尝牡蛎卷。	(牡蛎卷, positive)	(牡蛎卷, positive)	1
+hotel	并且它将被纠正，早餐很棒，有很多选择。	(早餐, positive)	(早餐, positive)	1
+hotel	这个房间一尘不染。	(房间, positive)	(房间, positive)	1
+laptop	有一半的时间它不想打开而只是闪烁。	(NULL, negative)	(NULL, negative)	1
+laptop	这一直困扰着笔记本电脑，因为更多的问题不断堆积，包括各种 bsod 错误，主要涉及硬件。	(硬件, negative); (笔记本电脑, negative)	(笔记本电脑, negative); (硬件, negative)	1
+laptop	如果您正在寻找一台笔记本电脑来查看电子邮件、看电影、购物、处理基本文档，那么这是理想的选择。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+restaurant	干得好！	(NULL, positive)	(NULL, positive)	1
+hotel	房间 非常漂亮而且 床 非常舒适。	(房间, positive); (床, positive)	(房间, positive); (床, positive)	1
+laptop	我爱我的chromebook。	(chromebook, positive)	(chromebook, positive)	1
+laptop	图片质量 非常好并且 书 本身反应灵敏且速度快。	(图片质量, positive); (书, positive)	(图片质量, positive); (书, positive)	1
+laptop	对于昂贵的高级产品来说，这太疯狂了。	(产品, negative)	(产品, negative)	1
+hotel	对于同类酒店来说绰绰有余。12 月初，我们在这家酒店蒙娜丽莎酒店住了 4 晚，获得了愉快的体验。	(蒙娜丽莎酒店, positive)	(蒙娜丽莎酒店, positive)	1
+laptop	这台计算机速度非常快。	(计算机, positive)	(计算机速度, positive)	0
+hotel	这家酒店在网上看起来很棒。	(酒店, positive)	(酒店, positive)	1
+laptop	尽管我很喜欢电脑并向我所有的朋友吹捧macbook，但对于我来说，一切到此为止了。	(电脑, positive); (macbook, positive)	(macbook, positive)	0
+restaurant	如果您要去看丹尼·甘斯 (Danny Gans) 或者只是在 Mirage 酒店住宿，千万不要错过这个。	(NULL, positive)	(丹尼·甘斯 (Danny Gans)	0
+laptop	我将其发送至华硕保修，现在一周后他们将其退回，说没有发现问题。	(华硕保修, negative)	(华硕保修, negative)	1
+restaurant	说实话，我吃过更好的冷冻食品披萨。	(披萨, negative)	(冷冻食品披萨, positive)	0
+restaurant	该餐厅提供丰富的酒单和您难忘的氛围！	(酒单, positive); (氛围, positive)	(酒单, positive); (氛围, positive)	1
+hotel	很棒地点、友好员工、很棒价格。	(地点, positive); (员工, positive); (价格, positive)	(地点, positive); (员工, positive); (NULL, positive)	0
+laptop	很棒chromebook，但 3 个月后就停止充电了。	(chromebook, positive); (chromebook, negative)	(chromebook, positive); (chromebook, negative)	1
+restaurant	向这些人致敬。	(NULL, positive)	(NULL, positive)	1
+laptop	买来后就用了，还可以笔记本电脑，但不是很好（可能值3星级）。	(笔记本电脑, neutral)	(笔记本电脑, neutral)	1
+hotel	非常中心位置很好房间，床很好，浴室不错房间，很棒早餐。	(位置, positive); (房间, positive); (早餐, positive)	(房间, positive); (床, positive); (浴室, positive); (早餐, positive)	0
+laptop	触摸屏运行良好。	(触摸屏, positive)	(触摸屏, positive)	1
+hotel	工作人员 讨厌美国人！	(工作人员, negative)	(工作人员, negative)	1
+restaurant	镇上最好的寿司店之一。	(寿司店, positive)	(寿司店, positive)	1
+hotel	这家酒店 工作人员 很有礼貌。	(工作人员, positive)	(工作人员, positive)	1
+laptop	即使所有新的竞争对手都以更高的价格进入市场，c302仍然以合理的价格提供了最佳的高级chrome os体验。	(c302, positive); (chrome os, positive)	(c302, positive); (chrome os, positive)	1
+laptop	更新：这是迄今为止我买过的最差的电脑。	(电脑, negative)	(电脑, negative)	1
+restaurant	– 这是我“必须带外地客人去”的餐厅，他们总是很喜欢它并对其赞不绝口。	(餐厅, positive)	(餐厅, positive)	1
+restaurant	饮料非常棒，当我走进门时，我感觉自己仿佛身处第三世界国家。	(饮料, positive); (NULL, positive)	(饮料, positive)	0
+hotel	我们发现它非常舒适并且当地交通便利。	(NULL, positive)	(NULL, positive)	1
+hotel	不错的住宿地点我们需要一个靠近街区且比较便宜的住处，于是找到了庭院。	(庭院, positive)	(NULL, positive)	0
+hotel	位于一个非常漂亮的公园旁边。	(NULL, positive)	(NULL, positive)	1
+laptop	我明白这是为了将所有内容存储在云中，所以这应该没什么大不了的，但是当您试图在无法访问互联网的地方完成工作时（因为谷歌文档可以离线工作），在打开后立即重置为出厂设置实际上是没用的。	(NULL, negative)	(谷歌文档, negative)	0
+laptop	鼠标垫使用起来感觉很舒服。	(鼠标垫, positive)	(鼠标垫, positive)	1
+restaurant	对于挑剔的寿司爱好者和品尝过纽约最佳美食的人来说，鱼是最新鲜的，服务也是一流的。	(鱼, positive); (服务, positive)	(鱼, positive); (服务, positive)	1
+restaurant	西兰花非常新鲜，味道也很好。	(西兰花, positive)	(西兰花, positive)	1
+laptop	我的最终结论是 - 经过 6 个月的更新和延迟，它现在作为设备来说还是比较可靠的。	(设备, negative)	(设备, positive)	0
+laptop	这是不值得的。	(NULL, negative)	(NULL, negative)	1
+restaurant	另一个优点是餐厅四周都是玻璃墙，给人一种开放感觉的感觉。	(感觉, positive)	(玻璃墙, positive)	0
+restaurant	我也非常喜欢小餐馆的简洁装饰和亲密感觉。	(装饰, positive); (感觉, positive)	(小餐馆, positive); (装饰, positive); (NULL, positive)	0
+laptop	背光即使手很大的人也可以在任何光线下舒适地使用它键盘。	(背光, positive); (键盘, positive)	(键盘, positive)	0
+hotel	真的很不错酒店，如果需要的话，还有很棒的设施。	(酒店, positive); (设施, positive)	(酒店, positive); (设施, positive)	1
+laptop	但是，它附带 100 GB 的免费空间Google Drive 在线存储。	(Google Drive 在线存储, positive)	(Google Drive 在线存储, positive)	1
+restaurant	根本不值得去那里并在那里花钱！！！	(NULL, negative)	(NULL, negative)	1
+hotel	码头区有很多餐馆和景点。	(码头区, positive)	(NULL, positive)	0
+laptop	这 引出 了 我 的 下 一个 观点 , 即 无处不在 的 评论 “ 这 感觉 就像 一 台 价值 1000 美元 的 电脑 ! ”	(NULL, positive)	(电脑, negative)	0
+hotel	USS Constallation步行可达	(USS Constallation, positive)	(USS Constallation, positive)	1
+hotel	服务 非常棒，在您办理入住手续时使用您的名字，给您提供管家等等。	(服务, positive)	(服务, positive)	1
+restaurant	– 很棒饮料、玉米牛肉丁、咖啡、B 快餐卷饼、无麸质菜单。	(饮料, positive); (玉米牛肉丁, positive); (咖啡, positive); (B 快餐卷饼, positive); (菜单, positive)	(饮料, positive); (玉米牛肉丁, positive); (咖啡, positive); (B 快餐卷饼, positive); (菜单, positive)	1
+restaurant	隐藏的小杰姆	(NULL, positive)	(杰姆, positive)	0
+laptop	我喜欢背光，它不会太亮以至于在晚上让你眼花缭乱。	(背光, positive)	(背光, positive)	1
+hotel	劣质酒店中的避难所 在经历了街上拉斐特酒店 (LaFayette hotel) 的恐怖经历后，我和我的同事回到了熟悉而舒适的万豪酒店。	(the Marriott., positive)	(万豪酒店, negative)	0
+laptop	我给我的孙子买了它让他上大学，他很喜欢它。	(NULL, positive)	(NULL, positive)	1
+laptop	到处都是华硕笔记本电脑，其功能均不起作用触摸板。	(华硕笔记本电脑, negative); (触摸板, negative)	(华硕笔记本电脑, negative); (触摸板, negative)	1
+restaurant	饮料 很好。	(饮料, positive)	(饮料, positive)	1
+laptop	我相信如果你碰巧按照完全正确的顺序卸载/安装驱动程序和/或自己进行干净的 win 10 安装，那么这台笔记本电脑的性能应该会很好。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+restaurant	– 我决定在 Stack 吃饭，因为他们的演出前晚餐有固定价格。	(演出前晚餐有固定价格, neutral)	(NULL, negative)	0
+restaurant	你亲自去那儿看看吧。	(NULL, positive)	(NULL, positive)	1
+hotel	酒店 比我预期的要好，我完全放松了。	(酒店, positive)	(酒店, positive)	1
+hotel	位置好位于米特区（前东柏林），靠近地铁和电车线路。	(位于, positive)	(位置, positive)	0
+restaurant	煎饼 确实很有创意，但是煎饼套餐（ 3 种不同的 煎饼 样品）中 3-6 英寸 煎饼（其中一个更像是 5 英寸）的价格为 8.50 美元，这确实太贵了。	(煎饼, positive); (煎饼, negative)	(煎饼, positive); (煎饼套餐, negative); (煎饼套餐, negative); (煎饼, negative); (煎饼, negative); (煎饼, negative); (煎饼, negative); (煎饼, negative); (煎饼,	0
+restaurant	唯一的缺点是拥挤座位和缓慢服务。	(座位, negative); (服务, negative)	(座位, negative); (服务, negative)	1
+restaurant	被高估太多了！！！	(NULL, negative)	(NULL, negative)	1
+laptop	- 价格实惠触摸屏 chromebook	(触摸屏 chromebook, positive)	(触摸屏 chromebook chromebook, positive)	0
+restaurant	– 在餐厅不断削减成本的时代，很高兴看到有一家餐厅能够逆势而上，提供高品质食物和优质服务的服务，仅此而已。	(食物, positive); (服务, positive)	(食物, positive); (服务, positive)	1
+laptop	DVD 播放器 也确实很不错，我以前以为我不会用它，但是将来我肯定会用它的！	(DVD 播放器, positive)	( DVD 播放器, positive)	1
+hotel	他们太棒了！	(NULL, positive)	(NULL, positive)	1
+hotel	卓越 一家可爱的小酒店，拥有出色的室内设计，一流的服务和美妙的位置。	(酒店, positive); (服务, positive); (位置, positive)	(酒店, positive); (室内设计, positive); (服务, positive); (位置, positive)	0
+restaurant	我已经去过这家餐厅十几次了，到目前为止还没有什么抱怨。	(餐厅, positive)	(餐厅, positive)	1
+hotel	早餐和下午奶酪和葡萄酒真的很享受。	(早餐, positive); (奶酪和葡萄酒, positive)	(早餐, positive); (下午奶酪, positive); (葡萄酒, positive)	0
+restaurant	换句话说，如果他们没有从您身上赚钱，那么您在他们的“服务等级”上的评分就不会很高。	(服务, negative)	(服务等级, negative)	0
+restaurant	– 我带父母来这里庆祝他们的结婚纪念日——非常非常失望！！！	(NULL, negative)	(NULL, negative)	1
+laptop	除此之外，它还很棒。	(NULL, positive)	(NULL, positive)	1
+restaurant	气氛很好。	(气氛, positive)	(气氛, positive)	1
+restaurant	扇贝 显然是用黑橄榄黄油烹制的，这确实使它们独一无二（更不用说美味了）。	(扇贝, positive)	(扇贝, positive)	1
+restaurant	– 这是一次很棒的用餐体验。	(NULL, positive)	(NULL, positive)	1
+hotel	工作人员 很友好，乐于助人。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	那里真的很忙，所以要早点到那里，这样你就可以占到座位，如果你确实需要等待，那也没关系，因为服务很快！	(服务, positive)	(服务, positive)	1
+hotel	工作人员 非常乐于助人，早餐 也很棒。	(工作人员, positive); (早餐, positive)	(工作人员, positive); (早餐, positive)	1
+restaurant	傲慢态度	(NULL, negative)	(NULL, negative)	1
+restaurant	我端着空杯子坐在那里二十多分钟后就离开了。	(NULL, negative)	(空杯子, negative)	0
+hotel	抵达后，我们必须先支付现金才能进入房间，然后我们发现一张床上的床单很脏，需要更换。	(房间, negative); (NULL, negative)	(NULL, negative)	0
+restaurant	这食物简直让人难忘！	(食物, positive)	(食物, positive)	1
+restaurant	工作人员 很友好，装饰 很有道德且色彩缤纷。	(工作人员, positive); (装饰, positive)	(工作人员, positive); (装饰, positive)	1
+hotel	在墨西哥之旅中，我们在墨西哥城 NH 酒店住了三个晚上。	(墨西哥城 NH 酒店, positive)	(NH 酒店, positive)	0
+laptop	扬声器 还可以，但不是很棒，我确实喜欢它们安装在侧面，这样它们在笔记本电脑或平板电脑模式下都能同样好地工作。	(扬声器, positive)	(扬声器, neutral); (笔记本电脑, positive); (平板电脑模式, positive)	0
+hotel	酒店 非常好，房间 大小合适而且 早餐 非常棒。	(酒店, positive); (房间, positive); (早餐, positive)	(酒店, positive); (房间, positive); (早餐, positive)	1
+laptop	我发现显示清晰且触摸响应非常出色。	(显示, positive); (触摸, positive)	(显示, positive); (触摸响应, positive)	0
+hotel	我会再来这家酒店。	(酒店, positive)	(酒店, positive)	1
+laptop	图形 很棒。	(图形, positive)	(图形, positive)	1
+hotel	很棒位置 中城，时尚地点 曼哈顿中城很棒的住宿地点。	(位置, positive)	(位置, positive); (位置, positive)	1
+hotel	我们在康达多圣胡安万豪度假村度过了两个美妙的夜晚。	(圣胡安万豪度假村, positive)	(康达多圣胡安万豪度假村, positive)	0
+restaurant	馕 是我吃过的最好的食物之一，我真的很喜欢 巴达，番茄味不太重。	(馕, positive); (巴达, positive)	(馕, positive); (巴达, positive); (番茄味, positive)	0
+hotel	无论如何都要避免这个地方怎么能称自己为一家 4 。 5 / 5 星级酒店真是让人无法理解 -	(NULL, negative)	(酒店, negative)	0
+hotel	这绝对是您在阿姆斯特丹短暂度假的最佳下榻之地！	(NULL, positive)	(阿姆斯特丹, positive)	0
+laptop	价格为 300 美元，这是一笔很划算的购买。	(NULL, positive)	(NULL, positive)	1
+laptop	鼠标和触控板设置非常简约，没有办法修改快捷键，并且电源管理选项也相当简约。	(鼠标, negative); (触控板设置, negative); (电源管理选项, negative)	(鼠标和触控板设置, positive); (电源管理选项, positive)	0
+hotel	工作人员 很乐于助人，他们对旧金山的了解非常丰富。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	我们离开时甚至没有得到服务。	(服务, negative)	(服务, negative)	1
+laptop	至于软件，chromeos是一款不错的瘦客户端操作系统，它的功能比大多数人想象的要多。	(chromeos, positive)	(chromeos, positive); (chromeos, positive)	1
+hotel	强烈推荐	(NULL, positive)	(NULL, positive)	1
+restaurant	蓝丝带不负其盛名。	(蓝丝带, positive)	(蓝丝带, positive)	1
+restaurant	寒冷的日子里非常适合。	(NULL, positive)	(NULL, positive)	1
+hotel	这家酒店气氛温馨，非常英国化。	(酒店, positive)	(酒店, positive)	1
+laptop	我的第一台电脑chromebook给我留下了深刻的印象。	(chromebook, positive)	(chromebook, positive)	1
+hotel	而且道路噪音很大，所以我们用了耳塞。	(NULL, negative)	(道路噪音, negative); (耳塞, negative)	0
+laptop	键盘 的感觉也很棒。	(键盘, positive)	(键盘, positive)	1
+restaurant	米饭太干，金枪鱼也不太新鲜。	(米饭, negative); (金枪鱼, negative)	(米饭, negative); (金枪鱼, negative)	1
+restaurant	但是服务员非常细心，非常友好。	(服务员, positive)	(服务员, positive)	1
+hotel	物有所值且位置优越 2005 年 12 月在Ilima住了 3 晚（每晚 110 美元）。	(Ilima, positive); (位置优越, positive)	(Ilima, positive)	0
+hotel	非常棒，2008 年 2 月的一个周末在这里住过。	(NULL, positive)	(NULL, positive)	1
+laptop	据说漂亮的屏幕在尺寸、长宽比和分辨率上与像素书相同。	(屏幕, positive)	(屏幕, positive); (分辨率, positive)	0
+laptop	华丽屏幕、小巧外形、轻便、内置触控笔，我可以不停地讲述这个东西有多么棒。	(屏幕, positive); (外形, positive); (触控笔, positive)	(屏幕, positive); (外形, positive); (触控笔, positive)	1
+restaurant	好 食物 , 很好 服务 , 平均价格 ( 拉斯维加斯大道 )	(食物, positive); (服务, positive); (NULL, neutral)	(食物, positive); (服务, positive); (拉斯维加斯大道, positive)	0
+laptop	*电池* - 电池寿命很长。	(电池, positive); (电池寿命, positive)	(电池, positive); (电池寿命, positive)	1
+restaurant	各位朋友，我去过这个地方，那里很糟糕。	(地方, negative)	(地方, negative)	1
+hotel	伦敦最佳	(NULL, positive)	(伦敦, positive)	0
+restaurant	我点的凯撒沙拉柠檬太多了，我吃不下去。	(凯撒沙拉, negative)	(凯撒沙拉柠檬, negative)	0
+restaurant	无可比性	(NULL, positive)	(NULL, negative)	0
+hotel	这个大厅足够容纳一百人。	(大厅, positive)	(大厅, positive)	1
+restaurant	您经常会看到印度家人和朋友在那里用餐，这始终是一个好兆头。	(NULL, positive)	(印度, positive)	0
+hotel	所供应的食物自助早餐新鲜美味而且价格实惠。	(自助早餐, positive)	(自助早餐, positive)	1
+laptop	他们投入了大量的心思和精力来确保硬件和软件能够很好地协同工作。	(NULL, positive); (硬件, positive); (软件, positive)	(硬件, positive); (软件, positive)	0
+hotel	中城酒店正是如此。	(中城酒店, positive)	(中城酒店, positive)	1
+restaurant	用餐结束后与经理的简短交谈让我们感到非常失望——说我们“被冷落”也是一种轻描淡写。	(经理, negative)	(经理, negative)	1
+restaurant	气氛令人向往，装饰喜庆而令人惊叹……	(气氛, positive); (装饰, positive)	(气氛, positive); (装饰, positive)	1
+laptop	另外，我讨厌键盘——它感觉真的很廉价。	(键盘, negative)	(键盘, negative)	1
+laptop	它远远没有达到我的期望。	(NULL, negative)	(NULL, positive)	0
+laptop	我收到的机器显示面板变形了。	(显示面板, negative)	(机器显示面板, negative)	0
+laptop	电池寿命很短，但插上电源就可以使用。	(电池寿命, negative)	(电池寿命, negative); (插上电源, negative)	0
+hotel	我们下午 2:30 办理入住手续，但房间尚未准备好。	(房间, negative)	(房间, negative)	1
+hotel	然而，我们似乎很幸运，获得了一个比我们之前住过的更优越房间的房间（或者他们只是装饰了一下！），并且工作人员非常友好和乐于助人。	(NULL, negative); (房间, positive)	(房间, positive); (工作人员, positive)	0
+hotel	而且它位于机场旁边，交通便利。	(NULL, positive)	(NULL, positive)	1
+hotel	非常好早餐，物有所值——提前从酒店网站预订	(早餐, positive)	(早餐, positive); (酒店, positive)	0
+restaurant	服务员推荐了一杯完美的清酒！！	(清酒, positive)	(服务员, positive)	0
+restaurant	事实证明，老板就坐在我们旁边，当他过来检查我们的问题时，却不屑一顾，只给我们的账单象征性地提供了 20% 的折扣。	(老板, negative)	(老板, negative)	1
+hotel	游览洛杉矶的绝佳基地	(NULL, positive)	(NULL, positive)	1
+hotel	酒店的（2）工作人员总是非常乐于助人且友好。	(工作人员, positive)	(工作人员, positive)	1
+hotel	非常好，完美位置！！！	(NULL, positive); (位置, positive)	(位置, positive)	0
+restaurant	侍酒师 非常棒，很踏实，而且知识渊博。	(侍酒师, positive)	(侍酒师, positive)	1
+restaurant	披萨 皮很薄，菜单 提供非常有创意的组合和配料。	(菜单, positive); (披萨, positive)	(披萨 皮, negative); (菜单, positive)	0
+hotel	非常非常令人愉快的接待员工。	(员工, positive)	(接待员工, positive)	0
+restaurant	有很多菜，但最好的是三种龙虾。	(三种龙虾, positive)	(菜, positive); (龙虾, positive)	0
+hotel	位于旧金山市中心位置的 、 精致的酒店	(酒店, positive); (位置, positive)	(酒店, positive)	0
+laptop	键盘 非常好，反应灵敏。	(键盘, positive)	(键盘, positive)	1
+restaurant	首先，食物上得很快，而且很齐整：）我喜欢这一点...我讨厌食物一件接一件上来的浮夸。	(NULL, positive)	(食物, positive); (NULL, positive)	0
+hotel	该酒店位置优越，位于市中心。	(酒店, positive)	(酒店, positive)	1
+restaurant	芝麻开门拼盘给出的一大堆食物很划算。	(芝麻开门拼盘, positive)	(芝麻开门拼盘, positive)	1
+laptop	我不知道 chromeos 通常是不是这样，或者可能是 硬件 出了问题，但这非常烦人。	(硬件, negative)	(chromeos, negative)	0
+restaurant	大厚意大利辣香肠	(意大利辣香肠, positive)	(意大利辣香肠, positive)	1
+hotel	绝对会推荐！	(NULL, positive)	(NULL, positive)	1
+hotel	我对之前在Parkcity的住宿印象深刻，七月初我还会再来。	(Parkcity, positive)	(Parkcity, positive)	1
+hotel	唯一的缺点是，一些工作人员可以更加细心和友好。	(工作人员, neutral)	(工作人员, negative)	0
+laptop	我非常喜欢这个机器。	(机器, positive)	(机器, positive)	1
+laptop	我一直很喜欢msi，因为它们的性能和相当合理的价格。	(msi, positive)	(msi, positive); (NULL, positive)	0
+hotel	非常好的酒店，很赞的位置，我刚从巴黎的一个长周末回来，我住在 Agora 酒店。	(酒店, positive); (位置, positive)	(酒店, positive); (位置, positive)	1
+hotel	游泳池 和 热水浴缸区域 非常棒，虽然我们忙着游览洛杉矶，几乎没有时间放松。	(游泳池, positive); (热水浴缸区域, positive)	(游泳池, positive); (热水浴缸区域, positive)	1
+hotel	唯一的小缺点是房间太小（大床使情况变得更糟）。	(房间, negative)	(房间, negative); (大床, negative)	0
+restaurant	– 我最近有幸在第二大街这家令人愉快的餐厅用餐，哇，我们度过了一个多么美好的夜晚。	(餐厅, positive)	(餐厅, positive)	1
+restaurant	这里的常规菜单略高于平均水平，不值得您受到如此傲慢的态度。	(常规菜单, neutral); (NULL, negative)	(常规菜单, negative)	0
+hotel	他们在大厅免费提供大量报纸。	(NULL, positive)	(大厅, positive)	0
+laptop	我现在在大学里学习信息技术，它能够满足我的所有需求。	(NULL, positive)	(NULL, positive)	1
+hotel	员工 非常棒 — 尤其是 Gwendalyn。	(员工, positive)	(员工, positive)	1
+laptop	这款产品平板电脑并没有什么“优点”。	(平板电脑, negative)	(平板电脑, neutral)	0
+restaurant	食物 都很好，但是味道太淡了。	(食物, positive); (食物, negative)	(食物, positive); (食物, negative)	1
+restaurant	他们已经登上了美食网络，这是他们应得的。	(NULL, positive)	(美食网络, positive)	0
+laptop	喜欢锋利的显示屏和触控板。	(显示屏, positive); (触控板, positive)	(显示屏, positive); (触控板, positive)	1
+laptop	谷歌及其合作伙伴在 chromebook 方面做得非常出色，并且拥有许多功能可供适应。	(谷歌及其合作伙伴, positive)	(谷歌, positive); (chromebook, positive)	0
+laptop	我们已经拥有这台电脑 5 周了，总共使用时间不到 20 小时，现在，它已经 3 周没有使用了。	(电脑, neutral); (NULL, negative)	(电脑, negative)	0
+hotel	房间 非常舒适，我们晚上睡得很好，没有在酒店吃饭，因为对我们来说有点贵，他们确实推荐了附近非常好的餐厅，完全符合我们的要求。	(房间, positive); (NULL, negative)	(房间, positive); (房间, positive)	0
+hotel	酒店 以北非为主题，效果非常好，友好细心的 工作人员 似乎真的关心您的健康，让您感觉自己不像是一个公司职员。	(酒店, positive); (工作人员, positive)	(酒店, positive); (工作人员, positive)	1
+laptop	我最初有点紧张，因为系统在最初几周有点出问题，似乎是chrome os的问题，因为）下次更新会修复它。	(系统, neutral); (chrome os, negative)	(系统, negative); (chrome os, negative)	0
+hotel	如果您想要超值的住宿，就住在这里。	(NULL, positive)	(NULL, positive)	1
+laptop	平板电脑模式与操作系统和应用程序的集成非常糟糕。	(平板电脑模式, negative); (操作系统, negative); (应用程序, negative)	(平板电脑模式, negative); (操作系统, negative); (应用程序, negative)	1
+hotel	位置 很棒，但是 酒店 令人失望。	(位置, positive); (酒店, negative)	(位置, positive); (酒店, negative)	1
+restaurant	这家餐厅的氛围很好，适合享用精致的菜肴。	(氛围, positive)	(氛围, positive)	1
+laptop	它足够轻，几乎可以随处携带。	(NULL, positive)	(NULL, positive)	1
+restaurant	开胃菜 很有趣，但是 焦糖布丁 非常美味可口。	(开胃菜, positive); (焦糖布丁, positive)	(开胃菜, positive); (焦糖布丁, positive)	1
+hotel	我最喜欢的家外之家，我曾在这家迷人的酒店七桥酒店住过几次，并向任何喜欢体验阿姆斯特丹古老运河房屋的人推荐这家酒店。	(七桥酒店, positive)	(七桥酒店, positive)	1
+hotel	我最后去了隔壁的Green Isle inn，那里好多了，而且只便宜了几块钱	(Green Isle inn, positive)	(Green Isle inn, positive)	1
+laptop	更新：显然卖给我的笔记本电脑内部缺少 5 个螺丝，而这 5 个螺丝实际上是将所有东西固定在一起的。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+restaurant	我也很欣赏他们的送货。	(送货, positive)	(送货, positive)	1
+hotel	最棒的是工作人员的友好，这在某些酒店很难找到。	(工作人员, positive)	(工作人员, positive)	1
+hotel	也很友好和乐于助人前台。	(前台, positive)	(前台, positive)	1
+restaurant	全体 工作人员 都非常热情周到，照顾到我的每一个需要。	(工作人员, positive)	(工作人员, positive)	1
+laptop	显然苹果不再尝试了。	(苹果, negative)	(苹果, negative)	1
+restaurant	份量不是最大 份量 但是足够了。	(份量, neutral)	(份量, neutral)	1
+hotel	我肯定会再次住在这里，但是我提醒大家：一定要在 24 小时内将车从车库开出，否则他们会向你收取额外一天的费用，即使你只迟到了一两分钟！	(NULL, positive)	(NULL, negative)	0
+laptop	它非常适合学校、上网和观看视频。	(NULL, positive)	(NULL, positive)	1
+laptop	例如，Android YouTube 应用程序根本不能很好地工作，因为将视频转换为全屏模式非常不方便。	(Android YouTube 应用程序, negative)	(Android YouTube 应用程序, negative)	1
+laptop	开关 非常棒。	(开关, positive)	(开关, positive)	1
+restaurant	我强烈推荐这个地方给所有第一次想尝试印度美食的人。	(印度美食, positive)	(印度美食, positive)	1
+hotel	房间 很好，但是有点小。	(房间, positive); (房间, negative)	(房间, neutral); (房间, neutral)	0
+hotel	会毫不犹豫地推荐给任何人	(NULL, positive)	(NULL, positive)	1
+laptop	它更薄，更轻。	(NULL, positive)	(NULL, positive)	1
+hotel	床很舒服，房间很漂亮。	(房间, positive)	(床, positive); (房间, positive)	0
+restaurant	我保证你不会失望，这里还有代客停车服务。	(NULL, positive)	(代客停车服务, positive)	0
+laptop	- 全新内置扬声器。	(扬声器, positive)	(扬声器, positive)	1
+laptop	华硕，声誉很差。	(华硕, negative)	(华硕, negative)	1
+laptop	我喜欢这个模型的处理速度。	(模型, positive)	(模型, positive)	1
+restaurant	接下来是9 盎司牛排，味道很棒，至少一开始是这样的。	(9 盎司牛排, positive)	(NULL, positive)	0
+laptop	不再购买任何华硕产品	(华硕产品, negative)	(华硕产品, negative)	1
+hotel	朗豪坊 是我今后在香港的新业务 酒店。没有时间探索周边环境，但我可以对 酒店 及其 设施 做出更好的总结。	(朗豪坊, positive); (酒店, positive); (设施, positive)	(朗豪坊, positive)	0
+laptop	雷电端口 在 mbp 上是一个很好的东西。	(雷电端口, positive)	(雷电端口, positive)	1
+hotel	优秀服务、友好员工、良好食物。	(服务, positive); (食物, positive); (员工, positive)	(服务, positive); (员工, positive); (食物, positive)	1
+hotel	搭乘地铁即可轻松抵达所有景点。	(NULL, positive)	(NULL, positive)	1
+laptop	那些抱怨 Chromebook 没有互联网接入就毫无用处的人显然是心胸狭窄，缺乏创新思维。	(互联网接入, positive)	(Chromebook, negative)	0
+laptop	其余一切都很好，我很满意	(NULL, positive)	(NULL, positive)	1
+hotel	这是一家非常好的酒店，但是价格相当昂贵。	(酒店, positive); (酒店, negative)	(酒店, positive); (酒店, negative)	1
+restaurant	灿烂	(NULL, positive)	(NULL, positive)	1
+restaurant	– 意大利辣香肠 切得很厚——好吃。	(意大利辣香肠, positive)	(意大利辣香肠, positive)	1
+restaurant	我们的服务员非常专业且友好。	(服务员, positive)	(服务员, positive)	1
+laptop	我喜欢这个chromebook！	(chromebook, positive)	(chromebook, positive)	1
+restaurant	开放而酷炫地点，最佳披萨和咖啡	(地点, positive); (披萨, positive); (咖啡, positive)	(地点, positive); (披萨, positive); (咖啡, positive)	1
+hotel	他们非常友好。	(NULL, positive)	(NULL, positive)	1
+restaurant	价格过高	(NULL, negative)	(NULL, negative)	1
+hotel	我确实计划再次入住该酒店Le Cirque...仅仅是为了感谢工作人员对我们的服务。	(Le Cirque, positive)	(工作人员, positive)	0
+hotel	这里是我们乘船游览之前过夜的完美选择。	(NULL, positive)	(NULL, positive)	1
+hotel	有点太过偏僻，无法离开度假村。	(度假村, negative)	(度假村, negative)	1
+laptop	ss 硬盘 与传统硬盘相比几乎没有任何延迟。	(ss 硬盘, positive)	(ss 硬盘, positive)	1
+laptop	其次，触控板感觉有点脆弱。	(触控板, negative)	(触控板, negative)	1
+hotel	当我因为飞机问题而在最后一刻不得不更改日期时，酒店非常乐于助人。	(酒店, positive)	(酒店, positive)	1
+hotel	会推荐这家酒店。	(酒店, positive)	(酒店, positive)	1
+restaurant	这里的寿司很美味！	(寿司, positive)	(寿司, positive)	1
+restaurant	很棒的发现	(NULL, positive)	(NULL, positive)	1
+hotel	精简且优质地理位置但针对的是同性恋群体。	(地理位置, positive)	(地理位置, positive); (NULL, positive)	0
+hotel	该地区靠近市中心，一切设施都很方便。	(NULL, positive)	(设施, positive)	0
+restaurant	尽管我可以没有和我们一起度过这个夜晚的年轻人，但我们出色的服务员和食物使这次体验非常愉快。	(服务员, positive); (食物, positive); (NULL, positive)	(服务员, positive); (食物, positive)	0
+hotel	非常实惠的住宿——会向任何人推荐！	(NULL, positive)	(NULL, positive)	1
+laptop	电池寿命 很棒，而且我喜欢触摸屏/翻转功能。	(电池寿命, positive); (NULL, positive)	(电池寿命, positive); (触摸屏/翻转功能, positive)	0
+hotel	但是，可以考虑不吃早餐 -	(早餐, negative)	(早餐, negative)	1
+laptop	连接 cat5 后，机器开始高速运转，这正是我所希望的。	(机器, positive)	(机器, positive)	1
+hotel	床很舒服，非常适合中途停留	(NULL, positive)	(床, positive)	0
+laptop	它们键盘反应灵敏，尺寸合适。	(键盘, positive)	(键盘, positive)	1
+restaurant	东海岸只有一个地方拥有这一切，甚至更多。	(地方, positive)	(东海岸, positive)	0
+hotel	选择非常多，种类繁多自助早餐，还有我们用过的最好的泳池/桑拿/健身俱乐部。	(自助早餐, positive); (泳池/桑拿/健身俱乐部, positive)	(自助早餐, positive); (泳池/桑拿/健身俱乐部, positive)	1
+hotel	我们在那里呆了一个星期，度过了一段愉快的时光。	(NULL, positive)	(NULL, positive)	1
+hotel	另外，可以免费获得电脑站互联网也很不错。	(电脑站, positive); (互联网, positive)	(电脑, positive)	0
+laptop	这不是一个强大的产品，我从来没有用过它，它可能无法处理我在 Chrome 桌面上习惯的多个窗口 / 桌面上的 20 多个选项卡，但对于 99％ 的“普通人”来说，这是一台非常好的笔记本电脑。	(它, positive)	(笔记本电脑, positive)	0
+restaurant	很棒时令鱼和海鲜，而且很优雅海滨环境。	(时令鱼, positive); (海鲜, positive); (海滨环境, positive)	(鱼, positive); (海滨环境, positive)	0
+hotel	幸福的撤退	(NULL, positive)	(NULL, positive)	1
+hotel	这张床是我和我丈夫睡过的最舒服的床之一。	(NULL, positive)	(床, positive)	0
+restaurant	如果服务不是那么没有人情味和企业化的话，这是一个很棒的地方，有很大的潜力成为社区酒吧。	(地方, positive); (服务, negative)	(服务, positive); (社区酒吧, positive)	0
+restaurant	我和一位外地的朋友一起去了那里...我们都非常感动！	(NULL, positive)	(NULL, positive)	1
+restaurant	即使如此，订单仍然不正确，我们仍在等待几件物品。	(NULL, negative)	(NULL, negative)	1
+laptop	它确实有一个漂亮的屏幕，非常明亮，视角合适，对比度也不错。	(屏幕, positive)	(屏幕, positive); (视角, positive)	0
+hotel	友好且乐于助人。	(NULL, positive)	(NULL, positive)	1
+laptop	几乎不可能听到音频。	(音频, negative)	(音频, negative)	1
+hotel	豪华客房非常宽敞、装修豪华、舒适。	(豪华客房, positive)	(酒店, positive)	0
+hotel	这家价格合理的酒店是我们旅行中的惊喜。	(酒店, positive)	(酒店, positive)	1
+restaurant	适合 2 人居住的舒适点	(点, positive)	(NULL, positive)	0
+hotel	包含的早餐对于欧陆式早餐来说已经足够令人满意了。	(早餐, positive)	(早餐, positive)	1
+restaurant	绝对棒极了！	(NULL, positive)	(NULL, positive)	1
+restaurant	我不会回去。	(NULL, negative)	(NULL, negative)	1
+restaurant	自家特制卷 真的好好吃啊。	(自家特制卷, positive)	(自家特制卷, positive)	1
+restaurant	竖起两个大拇指！	(NULL, positive)	(NULL, positive)	1
+laptop	键盘需要完全重新设计。	(键盘, negative)	(键盘, neutral)	0
+hotel	晚上！！希望有机会再次住在这里！！	(NULL, positive)	(NULL, positive)	1
+laptop	这件垃圾无法承载 WiFi 信号，或者信号真的很弱。	(垃圾, negative)	(wifi 信号, negative); (信号, negative)	0
+laptop	我的意思是，如果你想要一个真正的平板电脑，那就买一个真正的平板电脑——这确实让我没有像我计划的那样投资购买 Kindle。	(NULL, negative)	(平板电脑, neutral)	0
+hotel	优秀位置——步行 2 分钟即可到达兰布拉大街。	(位置, positive)	(位置, positive)	1
+laptop	瞧，别买。	(NULL, negative)	(NULL, negative)	1
+restaurant	食物很棒！	(食物, positive)	(食物, positive)	1
+restaurant	它很浪漫——甚至和我的姐姐在一起也很愉快，让我想起了意大利，并且有艺术品和音乐让我保持着在地中海别墅中的感觉。	(NULL, positive); (艺术品, positive); (音乐, positive)	(NULL, positive); (意大利, positive); (音乐, positive)	0
+restaurant	如果某个地方在开放期间，每周的每一天都有人排队，那你就知道它很棒了。	(地方, positive)	(NULL, positive)	0
+hotel	风格比内容更重要	(NULL, negative)	(风格, positive)	0
+restaurant	食物 很棒，调酒师 也尽心尽力。	(食物, positive); (调酒师, positive)	(食物, positive); (调酒师, positive)	1
+restaurant	酒单令人难以置信，种类繁多，食物全都令人难以置信，工作人员都非常友好，工作出色，有文化。	(酒单, positive); (食物, positive); (工作人员, positive)	(酒单, negative); (食物, negative); (工作人员, positive)	0
+hotel	房间 需要一些爱！	(房间, negative)	(房间, positive)	0
+laptop	然后我注意到屏幕上有一个坏点。	(屏幕, negative)	(屏幕, negative)	1
+hotel	我特别喜欢 Polo Lounge 友好的 工作人员。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	镇上最好的蟹饼	(蟹饼, positive)	(蟹饼, positive)	1
+hotel	我们在餐厅吃饭并订了客房服务，两者都很棒。	(餐厅, positive); (客房服务, positive)	(餐厅, positive); (客房服务, positive)	1
+hotel	实际位置 因为要去曼哈顿出差，我们公司为我们预订了这家酒店。	(酒店, positive)	(位置, positive)	0
+hotel	早餐选择丰富（2），工作人员服务也很棒（1）。	(服务, positive); (早餐, positive)	(早餐选择, positive); (工作人员服务, positive)	0
+laptop	电池的使用寿命远没有广告中说的那么长。	(电池, negative)	(电池的使用寿命, negative)	0
+hotel	这是一家很棒的酒店，位置极佳，紧邻查理检查站。	(酒店, positive)	(酒店, positive); (位置, positive)	0
+hotel	除此之外，我对这家非常舒适的酒店只有赞美！	(酒店, positive)	(酒店, positive)	1
+restaurant	通常情况下，餐馆会询问你想要多辣的辣度，但他们没有。	(NULL, negative)	(餐馆, negative)	0
+hotel	这家酒店非常干净，早餐很棒早餐，服务优良服务，并且靠近缆车线路。	(酒店, positive); (早餐, positive); (服务, positive)	(酒店, positive); (早餐, positive); (服务, positive); (缆车线路, positive)	0
+hotel	这确实是我们住过的最好的酒店希尔顿酒店之一。	(希尔顿酒店, positive)	(希尔顿酒店, positive)	1
+hotel	房间 很棒，位置 也很棒。	(房间, positive); (位置, positive)	(房间, positive); (位置, positive)	1
+laptop	即使一开始能用，最后也会坏掉。	(NULL, negative)	(NULL, negative)	1
+hotel	工作人员 很友好，乐于助人。	(工作人员, positive)	(工作人员, positive)	1
+hotel	真的非常好，让我们感觉很受欢迎。	(NULL, positive)	(NULL, positive)	1
+laptop	amd a12 处理器从 SSD 加载所有内容时速度非常快。	(amd a12 处理器, positive)	(amd a12 处理器, positive)	1
+restaurant	我们对于他们的美味佳肴披萨赞不绝口！	(披萨, positive)	(披萨, positive)	1
+laptop	屏幕按 2017 年的标准来看属于平均水平。	(屏幕, neutral)	(屏幕, neutral)	1
+laptop	花了大约一周的时间去适应，但现在很喜欢它。	(NULL, positive)	(NULL, positive)	1
+laptop	非常清晰屏幕并且视角良好。	(屏幕, positive)	(屏幕, positive); (视角良好, positive)	0
+laptop	当我向华硕索要替换密钥时，他们说我必须将其寄回给他们，这样我就有两个星期没有电脑了。	(华硕, neutral)	(电脑, negative)	0
+restaurant	和往常一样，主厨搭配在新鲜度上没有让人失望，尽管在创造力和选择性方面得分较低。	(主厨搭配, positive); (主厨搭配, negative)	(主厨, positive)	0
+restaurant	它们一点也不油腻。	(NULL, positive)	(NULL, positive)	1
+laptop	喜欢键盘。	(键盘, positive)	(键盘, positive)	1
+restaurant	我本该想到要提起这件事，但没想到食物会那么清淡。	(食物, negative)	(食物, negative)	1
+laptop	我不得不买一只鼠标，因为触摸板非常粘。	(触摸板, negative)	(触摸板, negative)	1
+hotel	而当我看到送到我房间的一碗玉米片要价 27 美元时，我不禁哈哈大笑。	(NULL, negative)	(玉米片, negative)	0
+laptop	我已经使用这台笔记本电脑一年了，交付和计算机都没有问题。	(计算机, positive)	(笔记本电脑, neutral)	0
+laptop	- 正如其他人提到的那样，键盘背光在几秒钟不打字后就会关闭，这可能很烦人，而且似乎没有办法改变这种情况。	(键盘背光, negative)	(键盘背光, negative)	1
+laptop	与 (4: os 一样，(4: os 非常精致和优雅。	((4: os, positive); (os, positive)	((4: os, positive)	0
+hotel	位于旅游海滨中心地带。	(NULL, positive)	(NULL, positive)	1
+restaurant	星期天下午有乐队演奏，非常有趣。	(乐队, positive)	(乐队演奏, positive)	0
+laptop	这笔记本电脑不值得花时间，当然也不值得花钱。	(笔记本电脑, negative)	(笔记本电脑, negative)	1
+restaurant	一定会回来的。	(NULL, positive)	(NULL, positive)	1
+restaurant	服务 确实周到、迷人。	(服务, positive)	(服务, positive)	1
+hotel	我们在这家上东区的瑰宝酒店住了四个晚上。	(NULL, positive)	(瑰宝酒店, positive)	0
+hotel	位置 也不错，位于市中心，我们住在 酒店 不同地方的 3 个房间，没有一个人感受到之前评论中提到的噪音。	(位置, positive); (酒店, positive)	(位置, positive)	0
+hotel	露西非常乐于助人，房间一尘不染——刚刚装修过。	(NULL, positive); (房间, positive)	(露西, positive); (房间, positive)	0
+restaurant	业主 对有投诉的客人很挑衅。	(业主, negative)	(业主, negative)	1
+restaurant	他们的特色卷令人印象深刻，尽管我不记得我们吃了什么。	(特色卷, positive)	(特色卷, positive)	1
+laptop	就这样，我意识到我可以随时随地使用我的工作室桌面。	(工作室桌面, neutral)	(NULL, positive)	0
+restaurant	我们等了 30 多分钟才等到饮料，等了一个半小时才等到食物。	(NULL, negative)	(饮料, positive)	0
+laptop	我购买了这款翻新产品，没有遇到任何问题。	(NULL, positive)	(翻新产品, positive)	0
+laptop	运行完美，电池寿命长。	(电池, positive); (NULL, positive)	(电池寿命, positive)	0
+restaurant	但你可以很容易地听到他的声音，所以那是一种令人愉快的声音，而不是霸道的。	(NULL, positive)	(声音, positive)	0
+laptop	而且它不是真正的 ssd 驱动器，而是 emmc，这有所不同。	(ssd 驱动器, negative)	(ssd 驱动器, neutral); (emmc, negative)	0
+hotel	美妙的住宿体验，在结束漫长、寒冷、潮湿的旅程之前，在这里住了一晚。	(NULL, positive)	(NULL, positive)	1
+hotel	免费早餐。	(早餐, positive)	(早餐, positive)	1
+laptop	无论你最终如何使用这台出色的小机器都不会令你失望，而这种多功能性才是让这台机器如此有趣和有价值的计算机的真正原因。	(机器, positive); (NULL, positive); (计算机, positive)	(机器, positive)	0
+laptop	他对它及其功能非常满意	(NULL, positive)	(NULL, positive)	1
+laptop	我还必须非常用力地按下触控板才能进行左键单击（尽管没有第一个设备那么糟糕），并且在我使用该设备航行两天后，我失去了触控板上的右键单击功能。	(触控板, negative)	(触控板, neutral)	0
+laptop	它没有背光键盘：（在弱光下打字太痛苦了。	(背光键盘, negative)	(背光键盘, negative)	1
+hotel	位置 就位置而言，酒店附近有很多咖啡馆和餐馆，还有一些很棒的糕点店。	(位置, positive)	(位置, positive)	1
+hotel	我们的房间可以看到金门大桥的美景，非常好。	(房间, positive)	(房间, positive)	1
+restaurant	我一直觉得服务员和厨师（如果你坐在吧台）都非常友好。	(厨师, positive)	(服务员, positive); (厨师, positive)	0
+restaurant	我在这里吃过三次，发现鱼的品质和种类都非常棒。	(鱼, positive)	(鱼, positive); (种类, positive)	0
+laptop	甚至扬声器也比我预期的这个价位的二合一产品要好得多。	(扬声器, positive)	(扬声器, positive)	1
+restaurant	如果您想挥霍一晚，我推荐您来这里！（有点贵）	(NULL, positive); (NULL, negative)	(NULL, positive)	0
+laptop	这是我从 cellelectronics 购买的一台令人惊奇的电脑。	(电脑, positive)	(电脑, positive)	1
+restaurant	好吧...——也许我去的时候正好是某人心情不好的时候......	(NULL, negative)	(NULL, positive)	0
+restaurant	– 在市中心坐下来吃墨西哥菜相当便宜。	(NULL, positive)	(NULL, positive)	1
+laptop	我发现显示屏非常生动，具有极好的像素密度。	(显示屏, positive)	(显示屏, positive)	1
+restaurant	– 食物 不太好 & 服务员 很粗鲁。	(食物, negative); (服务员, negative)	(食物, negative); (服务员, negative)	1
+hotel	>“海景房”注意事项	(海景房, negative)	(海景房, positive)	0
+hotel	这是我第二次入住布伦特伍德的Angeleno 酒店。	(Angeleno 酒店, positive)	(Angeleno 酒店, positive)	1
+restaurant	薯片和莎莎酱 非常美味，而且价格非常实惠。	(薯片和莎莎酱, positive); (NULL, positive)	(薯片和莎莎酱, positive)	0
+hotel	比我们预期的更好！	(NULL, positive)	(NULL, positive)	1
+restaurant	当我走进去时，我被他们令人难以置信的木质装饰震惊了。	(木质装饰, positive)	(木质装饰, negative)	0
+restaurant	如果您对美味（没有鱼的味道或气味）、大份份量和有创意寿司菜肴感兴趣，那么这里就是您的最佳选择……	(NULL, positive); (份量, positive); (寿司菜肴, positive)	(NULL, positive); (鱼, positive); (大份份量, positive); (寿司菜肴, positive)	0
+restaurant	他们的应用程序都很美味。	(应用程序, positive)	(应用程序, positive)	1
+restaurant	牛排 做得完全符合我的口味 (半熟)，而且美味多汁。	(牛排, positive)	(牛排, positive)	1
+restaurant	服务 非常出色——有时感觉我们受到了一群友好的 服务员 的服务。	(服务, positive); (服务员, positive)	(服务, positive); (服务员, positive); (服务, positive)	1
+restaurant	糟糕服务，食物还行，价格昂贵	(服务, negative); (食物, neutral); (NULL, negative)	(服务, negative); (食物, negative); (NULL, negative)	0
+laptop	这是电脑你在 400 美元以下能买到的最好的东西。	(电脑, positive)	(电脑, positive)	1
+hotel	工作人员非常友好且乐于助人。	(工作人员, positive)	(工作人员, positive)	1
+laptop	- 出色的键盘和触摸板手感	(键盘, positive); (触摸板, positive)	(键盘, positive); (触摸板, positive)	1
+hotel	离活动地点很近，但下次我会多花几块钱找个地方住	(NULL, positive)	(NULL, positive)	1
+laptop	电池良好。	(电池, positive)	(电池, positive)	1
+restaurant	无尽的乐趣，令人敬畏音乐，很棒员工！！！	(音乐, positive); (员工, positive); (NULL, positive)	(音乐, positive); (员工, positive)	0
+restaurant	如果你在那里度过一天并且不想开车去吃饭，那就太好了。	(NULL, positive)	(NULL, positive)	1
+laptop	这是chromebook我用过的最好的电脑之一。	(chromebook, positive); (电脑, positive)	(chromebook, positive)	0
+restaurant	她没有让你感到受欢迎并且把你当成一个讨厌的人。	(NULL, negative)	(NULL, negative)	1
+restaurant	每次叫“0-sixtynine”的时候调酒师都会给大家买酒！	(调酒师, positive)	(调酒师, positive)	1
+restaurant	您想要的一切，甚至更多，非常新鲜。	(NULL, positive)	(NULL, positive)	1
+hotel	真的很一般服务 真的很普通服务。	(服务, negative)	(服务, neutral); (服务, neutral)	0
+laptop	价格实惠的好书书，适合大学生整天携带	(书, positive)	(书书, positive)	0
+hotel	又一次很棒的经历 五月初在这里住了三个晚上。	(NULL, positive)	(NULL, positive)	1
+restaurant	绝对是我很长时间以来见过的最好的点唱机之一。	(点唱机, positive)	(点唱机, positive)	1
+hotel	你可以看出这家酒店很新而且很好	(酒店, positive)	(酒店, positive)	1
+laptop	总体不错笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	房间 足够宽敞且装修精美，干净且现代 浴室。	(房间, positive); (浴室, positive)	(房间, positive); (浴室, positive)	1
+laptop	2 而且这笔记本电脑是一款售价低于 700 美元的史诗级强大产品。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	这里曾经是一家针对商务和精英旅行者的每晚 400 美元的酒店，现在变成了每晚 49 至 79 美元的廉价四星级酒店；查看任何 Experien 或 Yahoo 或 Priceline，这是所有酒店中最便宜的，原来的 Dupuy 业主会非常失望。	(NULL, negative)	(酒店, positive); (Dupuy 业主, negative)	0
+hotel	接待处有一位始终不苟言笑、不愿提供帮助的工作人员，因此无法给出出色的评价。	(NULL, negative)	(工作人员, negative)	0
+hotel	酒店太多了，我建议你还是另找一家吧	(NULL, negative)	(酒店, negative)	0
+restaurant	柠檬鸡 尝起来像粘稠的甜甜圈，而 蜂蜜核桃虾，他们实际上给你的那几只……并不好吃。	(柠檬鸡, negative); (蜂蜜核桃虾, negative)	(柠檬鸡, positive); (蜂蜜核桃虾, negative)	0
+hotel	您可以步行观看所有热门演出，而且我们在街上感到很安全。	(NULL, positive)	(NULL, positive)	1
+hotel	庭院很古雅，房间一尘不染，工作人员非常热情好客。	(房间, positive); (工作人员, positive); (NULL, positive)	(庭院, positive); (房间, positive); (工作人员, positive)	0
+laptop	多点触摸输入效果很好。	(多点触摸输入, positive)	(触摸输入, positive)	0
+hotel	服务 无可挑剔，而且 房间 非常漂亮。	(服务, positive); (房间, positive)	(服务, positive); (房间, positive)	1
+laptop	回应非常好。	(回应, positive)	(NULL, positive)	0
+hotel	位置 到 DART 很方便。	(位置, positive)	(位置, positive); (DART, positive)	0
+restaurant	很棒午餐地点	(午餐地点, positive)	(午餐地点, positive)	1
+restaurant	说实话，当我看到这些负面评论时我感到很震惊——这个地方太棒了；它没有让我们失望，我们已经在这里吃过 10 多次了。	(地方, positive)	(地方, positive)	1
+laptop	一切都很完美。	(NULL, positive)	(NULL, positive)	1
+laptop	我对这个系统印象非常深刻。	(系统, positive)	(系统, positive)	1
+restaurant	他们的所有菜单项都很受欢迎，而且还提供含羞草鸡尾酒。	(菜单项, positive)	(菜单项, positive); (含羞草鸡尾酒, positive)	0
+laptop	硬盘 可升级	(硬盘, positive)	(硬盘, neutral)	0
+restaurant	我的朋友很喜欢烤阿拉斯加帝王鲑鱼搭配美味的奶油华盛顿褐皮土豆和酥脆的青豆。	(烤阿拉斯加帝王鲑鱼, positive); (奶油华盛顿褐皮土豆, positive); (青豆, positive)	(烤阿拉斯加帝王鲑鱼, positive); (奶油华盛顿褐皮土豆和酥脆的青豆, positive)	0
+laptop	麦克风无法与常规扬声器配合使用。	(麦克风, negative); (扬声器, negative)	(麦克风, negative)	0
+laptop	良好耐用性、出色的性能和便携性。	(耐用性, positive); (NULL, positive); (便携性, positive)	(NULL, positive)	0
+hotel	附近有不错的餐厅（	(NULL, positive)	(餐厅, positive)	0
+hotel	该酒店位置便利，距波旁街仅半个街区，但非常安静。	(酒店, positive)	(酒店, positive)	1
+restaurant	哇 ！ ！ ！ ！ ！ ！ ！ ！	(NULL, positive)	(NULL, positive)	1
+hotel	早餐是一流的，屋顶酒吧也很可爱。	(早餐, positive); (屋顶酒吧, positive)	(早餐, positive); (屋顶酒吧, positive)	1
+restaurant	你和一个热辣的约会对象在一起，他/她很想吃寿司...那么这里可能就是你要找的地方。	(寿司, positive)	(寿司, positive)	1
+laptop	但是，您仍然可以给它 5 星评价，因为您得到的物有所值：便宜、相当坚固、重量轻笔记本，可以随便玩弄。	(笔记本, positive)	(笔记本, positive); (笔记本, positive)	1
+restaurant	一天晚上，我和一些朋友去那里玩宾果游戏并观看红袜队的比赛，真是太棒了！	(NULL, positive)	(宾果游戏, positive)	0
+restaurant	食物 的呈现是额外的奖励，它看起来和尝起来一样棒！	(食物, positive)	(食物, positive)	1
+laptop	屏幕分辨率 很棒。	(屏幕分辨率, positive)	(屏幕分辨率, positive)	1
+restaurant	这里的特色菜是颓废菜煎饼，但我已经回来过四次了，每次都让我惊叹不已。	(煎饼, positive)	(特色菜, negative)	0
+restaurant	我更喜欢自己点餐然后自己去取，因为我不喜欢那个服务员，尤其是那个年轻女子。	(服务员, negative); (年轻女子, negative)	(服务员, positive)	0
+restaurant	我希望有一天纵帆船或更高版本能恢复到以前的样子。	(纵帆船或更高版本, negative)	(纵帆船, neutral)	0
+laptop	但是，它确实有效并且很方便。	(NULL, positive)	(NULL, positive)	1
+laptop	这是一台非常壮观的chromebook。	(chromebook, positive)	(chromebook, positive)	1
+restaurant	我向经理投诉，但他甚至没有道歉。	(经理, negative)	(经理, negative)	1
+restaurant	餐饮 令人难以置信，而且 Raouls 鸡肉蔬菜汤 震撼了我的世界！！！	(Raouls 鸡肉蔬菜汤, positive); (餐饮, positive)	(餐饮, negative); (Raouls 鸡肉菜汤, positive)	0
+laptop	这chromebook立即连接到互联网。	(chromebook, positive)	(chromebook, positive)	1
+laptop	技术支持是没有帮助的，除非你愿意把你的电脑丢在几个月里而得不到退货保证。	(技术支持, negative)	(技术支持, negative)	1
+restaurant	我再也不会回来了。	(NULL, negative)	(NULL, negative)	1
+restaurant	非常差客户服务。	(客户服务, negative)	(客户服务, negative)	1
+restaurant	然后他们向我们收取了最贵的清酒费（每份 20 美元以上），但实际上我们喝的清酒价格还不到这个价格的一半。	(NULL, negative)	(清酒, negative)	0
+hotel	非常豪华酒店。	(酒店, positive)	(酒店, positive)	1
+restaurant	最令人惊喜的是，支票没有超出我的预期，就像在大多数地方一样。	(NULL, positive)	(支票, positive)	0
+laptop	最新第八代酷睿i5 CPU	(第八代酷睿i5 CPU, positive)	(酷睿i5 CPU, positive)	0
+laptop	但我现在开始接触摄影，而它对于加载、存储和编辑图片来说非常糟糕。	(NULL, negative)	(NULL, negative)	1
+restaurant	浴室 本身很小，有两个马桶和一个水槽，女孩一直待在那儿从分配器里取出纸巾。	(浴室, negative)	(浴室, negative); (马桶, negative); (水槽, negative); (NULL, negative)	0
+restaurant	享受食物	(食物, positive)	(食物, positive)	1
+restaurant	妈妈咪呀——我就住在这个附近，很幸运能住在这么棒的披萨店附近。	(披萨店, positive)	(披萨店, positive)	1
+hotel	我发现位于杂志街的 乡村客栈 套房价格合理，干净整洁，而且 位置 很方便前往我的会议地点和法国区。	(乡村客栈, positive); (位置, positive)	(套房, positive); (位置, positive)	0
+hotel	绝对推荐Residence Foch，区域很完美，距离凯旋门最多步行十分钟，非常安全区域。	(区域, positive); (Residence Foch, positive)	(Residence Foch, positive); (区域, positive)	1
+restaurant	在这儿你不会出错。	(NULL, positive)	(NULL, positive)	1
+restaurant	– Mioposto 有非常有创意又美味的披萨菜单。	(披萨菜单, positive)	(披萨菜单, positive)	1
+hotel	最好的酒店之一希尔顿酒店	(希尔顿酒店, positive)	(希尔顿酒店, positive)	1
+laptop	这电脑太神奇了！	(电脑, positive)	(电脑, positive)	1
+restaurant	– 金融区最适合吃午餐的墨西哥餐厅。	(墨西哥餐厅, positive)	(NULL, positive)	0
+hotel	早上的早餐很差，当我要求给我的孩子提供巧克力时，他们没有。	(NULL, negative)	(早餐, negative)	0
+hotel	他们把我们转移到了两间一楼对面的单卧室套房 - 床	(NULL, neutral)	(NULL, positive)	0
+restaurant	服务员 提出了几项 清酒 建议，非常好。	(清酒, positive); (服务员, positive)	(服务员, positive)	0
+laptop	优良的品质计算机。	(计算机, positive)	(计算机, positive)	1
+hotel	房间 非常棒。	(房间, positive)	(房间, positive)	1
+laptop	在使用 3：2 的宽高比后，就 chromebook 而言，我更喜欢它而不是普通的 16：9。	(NULL, neutral)	(chromebook, positive)	0
+laptop	这东西又快又有效。	(NULL, positive)	(NULL, positive)	1
+laptop	我收到的第一个（1 个单元）在使用几个小时后就坏了。	(单元, negative)	(单元, negative)	1
+hotel	我们的房间（2）非常大，甚至有一个与起居区分开的床（2）房间。	(房间, positive)	(房间, positive); (房间, positive)	1
+laptop	图形对于这款笔记本电脑的水平来说很好。	(图形, positive)	(图形, positive)	1
+restaurant	我是根据推荐来这里的，并且肯定会一次又一次地再来。	(NULL, positive)	(NULL, positive)	1
+restaurant	– 大金融区墨西哥城。	(墨西哥城, positive)	(大金融区墨西哥城, positive)	0
+laptop	这是去年七月买的。	(NULL, neutral)	(NULL, neutral)	1
+hotel	位于大苹果城中心的一家漂亮小酒店	(酒店, positive); (酒店, negative); (NULL, positive)	(小酒店, positive)	0
+hotel	相对于我们所付的钱，这间酒店比我们预期的要好；房间漂亮、宽敞房间，浴室里有瓷砖和加热灯房间，很棒位置，非常干净，前台乐于助人的员工告诉我们哪里可以去，哪里不能去。	(NULL, positive); (房间, positive); (位置, positive)	(房间, positive); (浴室, positive); (浴室, positive); (位置, positive); (前台, positive); (位置, positive); (位置, positive); (位置, positive); (位置, positive); (位置, positive); (位置, positive); (前台, positive); (	0
+laptop	在观看电影或者浏览照片的时候，屏幕分辨率也非常好。	(屏幕分辨率, positive)	(屏幕分辨率, positive)	1
+laptop	无论我重新插入充电适配器多少次，我仍然收到此消息。	(充电适配器, negative)	(充电适配器, negative)	1
+restaurant	最后我们花了 27 美元，吃了 4 小份（2 份煎饼）、一份（3 份早餐卷饼）、一份（4 份橙汁）和一份（5 份冰茶）（我喝了水）。	(煎饼, negative); (早餐卷饼, negative); (橙汁, negative); (冰茶, negative)	(煎饼, positive); (早餐卷饼, positive); (NULL, positive)	0
+restaurant	绿茶焦糖布丁我每次吃都觉得味道更好。	(绿茶焦糖布丁, positive)	(绿茶焦糖布丁, positive)	1
+hotel	对细节的关注很棒，工作人员没有给我们带来任何麻烦，包括短时间内延迟退房并且不收取额外费用 - 但这家酒店最重要的是位置！	(NULL, positive); (位置, positive)	(工作人员, positive); (位置, positive)	0
+laptop	很棒电脑，尤其是价格方面。	(电脑, positive)	(电脑, positive); (NULL, positive)	0
+hotel	在阅读评论并知道这家酒店在多伦多排名第 5 酒店 后，我预订了这家 酒店	(酒店, positive)	(酒店, positive)	1
+hotel	由于对可供与我们同住的第三位客人使用的床位存在误解，我们最初分配的房间被升级了（免费）。	(房间, positive)	(床位, negative)	0
+restaurant	纽约剩下的吸烟场所不多了，但我在城里找到了我最喜欢的吸烟场所阳台。	(阳台, positive)	(阳台, positive)	1
+hotel	这基本上是一个骗局，酒店声称他们是一家豪华酒店，但事实并非如此。	(酒店, negative)	(酒店, negative)	1
+laptop	mastercam 本身运行得很好。	(mastercam, positive)	( mastercam, positive)	1
+laptop	使用整整一年后，这台计算机完全停止了工作。	(计算机, negative)	(计算机, negative)	1
+restaurant	我很久以来尝过的最好的中国菜	(中国菜, positive)	(中国菜, positive)	1
+hotel	景色真的很棒！位置极佳（1）：位于阿姆斯特丹的正中心。	(位置, positive); (NULL, positive)	(位置, positive)	0
+laptop	没有从亚马逊购买过，但我不敢相信这些笔记本电脑有 5 星评价。	(亚马逊, negative); (笔记本电脑, negative)	(笔记本电脑, negative)	0
+laptop	显示屏2个月内停止工作。	(显示屏, negative)	(显示屏, negative)	1
+laptop	第三个还可以，但是有一个坏点。	(NULL, neutral)	(NULL, negative)	0
+hotel	金伯利 A - 好的 我们于四月的最后一周住在金伯利酒店。	(金伯利, positive)	(金伯利 A, positive)	0
+restaurant	镇上最好的寿司。	(寿司, positive)	(寿司, positive)	1
+hotel	然而，这家酒店已经开始显露出年头了，标准价格是实际价格的几倍。	(酒店, positive); (酒店, negative)	(酒店, negative)	0
+hotel	非常棒酒店，非常棒的国家，非常棒人优秀的酒店！	(酒店, positive); (人, positive)	(酒店, positive); (酒店, positive)	0
+restaurant	等了 35 分钟才等到一张 8 人桌，对于这么大一群人来说还算可以。	(NULL, neutral)	(NULL, positive)	0
+restaurant	当我点这类食物时，我通常吃不完西兰花，但第一次吃到时，每一块都和第一块一样丰富多彩……扇贝和虾非常新鲜，烹饪得非常好。	(扇贝, positive); (虾, positive); (西兰花, positive)	(食物, positive); (扇贝和虾, positive)	0
+hotel	我们在这里度过了非常愉快的五天——距离城市最好的部分和主要景点都很近！	(NULL, positive)	(NULL, positive)	1
+laptop	当我把一本教科书放在我的屏幕上时，它就坏了。	(屏幕, negative)	(屏幕, negative)	1
+restaurant	我仍然会推荐这个地方。	(地方, positive)	(地方, positive)	1
+restaurant	从那时起我去过那里很多次，每次都过得很愉快。	(NULL, positive)	(NULL, positive)	1
+restaurant	我和我的女朋友都认为食物非常平庸，尤其是考虑到价格。	(食物, negative)	(食物, negative)	1
+laptop	我确实相信宏碁，但首先我在设置电脑时遇到了很多问题，经过几个小时的客户服务帮助后，触摸板甚至无法工作。	(触摸板, negative)	(宏碁, negative); (触摸板, negative)	0
+laptop	相对于其尺寸来说，它很轻，机身没有太多的弯曲。	(NULL, positive)	(NULL, positive); (机身, positive)	0
+hotel	东京市中心的美丽酒店（1）	(酒店, positive)	(酒店, positive)	1
+restaurant	很棒餐点——御厨拼盘上的鱼绝对美味——没有普通寿司有时会出现的纤维质——这条鱼太完美了！！！！！！	(餐点, positive); (御厨拼盘上的鱼, positive)	(餐点, positive); (御厨拼盘上的鱼, positive); (寿司, positive); (鱼, positive)	0
+laptop	模拟人生4在常规图形下运行非常流畅。	(图形, positive)	(模拟人生 4, positive)	0
+hotel	这个地方的一切都十分独特。	(NULL, positive)	(地方, positive)	0
+restaurant	它们装在自己精致的外卖盒中，上面涂着一些自制的糖霜；非常清淡而且不太甜。	(NULL, positive)	(NULL, negative)	0
+restaurant	我非常喜欢氛围，但是食物不值这个价。	(氛围, positive); (食物, negative)	(氛围, positive); (食物, negative)	1
+restaurant	但是空间小巧可爱，而且服务很有帮助。	(空间, positive); (服务, positive)	(空间, positive); (服务, positive)	1
+restaurant	如果我愿意在周日排队一个小时去吃一份普通的早午餐食物，那么我会把 Murphy’s 放在首位。	(早午餐, neutral); (NULL, negative)	(NULL, positive)	0
+laptop	说实话，这确实能节省时间。	(NULL, positive)	(NULL, positive)	1
+laptop	我喜欢optane 内存的快速启动时间，这是昂贵的 SSD 的不错替代品。	(启动, positive); (optane 内存, positive)	(optane 内存, positive); ( SSD, positive)	0
+restaurant	气氛很棒。	(气氛, positive)	(气氛, positive)	1
+hotel	我绝对会向我们的朋友推荐这家酒店！	(酒店, positive)	(酒店, positive)	1
+restaurant	黎巴嫩食物！好吃！	(黎巴嫩食物, positive)	(食物, positive)	0
+restaurant	Groovy音乐让晚餐变得轻松随意。	(音乐, positive)	(音乐, positive)	1
+laptop	而刚才，电脑显示已插入电源，但未充电。	(电脑, negative)	(电脑显示, negative)	0
+restaurant	被高估了	(NULL, negative)	(NULL, negative)	1
+restaurant	带上您的手机，因为您可能需要等待才能进入世界上最好的寿司餐厅：蓝带寿司。	(蓝带寿司, positive)	(蓝带寿司, positive)	1
+hotel	工作人员 对所有旅行、餐厅和河流巡游预订都非常有帮助 - 正如所说的 位置 理想，房间非常干净，将来肯定会推荐给朋友/家人。	(工作人员, positive); (位置, positive); (NULL, positive)	(工作人员, positive); (位置, positive)	0
+laptop	我并不是在责怪卖家，而是在责怪mac 的操作系统及其故障服务。	(卖家, neutral); (mac 的操作系统, negative); (服务, negative)	(mac 的操作系统, negative); (服务, negative)	0
+restaurant	可口的	(NULL, positive)	(NULL, positive)	1
+hotel	商务或休闲的好选择	(NULL, positive)	(选择, positive)	0
+hotel	真是令人惊奇 6 月 12 日再次回来——真是太棒了。	(NULL, positive)	(NULL, positive)	1
+hotel	这是一家管理得非常好的酒店，有着可爱的个人风格，我们很快一定会再次光临。	(酒店, positive)	(酒店, positive)	1
+laptop	这是一台非常好的笔记本电脑。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+laptop	电池寿命 令人难以置信，使用时大约一个半小时即可从 0% 充电至 100%。	(电池寿命, positive)	(电池寿命, negative)	0
+restaurant	我在第二大道找到了新家！！！！！！！！！！！！！！！	(NULL, positive)	(NULL, positive)	1
+laptop	售价 4500nz 的笔记本电脑上有 2 个（1 个 USB 端口）和 2 个（2 个雷电端口）？	(USB 端口, negative); (雷电端口, negative)	(笔记本电脑, neutral)	0
+laptop	• 很棒电池寿命。	(电池寿命, positive)	(电池寿命, positive)	1
+hotel	我和我的朋友提前几个月在网上预订后，于 7 月份入住了Cruz Sol。	(Cruz Sol, positive)	(Cruz Sol, positive)	1
+restaurant	我会立刻再回去那里。	(NULL, positive)	(NULL, positive)	1
+hotel	非常好房间，干净安静，友好员工，服务良好。	(房间, positive); (员工, positive)	(房间, positive); (员工, positive); (服务, positive)	0
+restaurant	- 不错 。	(NULL, neutral)	(NULL, positive)	0
+laptop	但我想，它为那个处理器提供了很大的电力，所以你不可能拥有一切。	(处理器, neutral)	(处理器, positive)	0
+laptop	我已经非常习惯在 Chrome 上导航时使用触摸板上的多个手指快捷键。	(触摸板, positive)	(触摸板上的多个手指快捷键, positive)	0
+restaurant	而且楼上是一个很棒的闲逛地点。	(楼上, positive)	(地点, positive)	0
+hotel	美丽而安静	(NULL, positive)	(NULL, positive)	1
+laptop	虽然采用了廉价的塑料，但是对于一款售价 500 美元的笔记本来说，其性能还是非常值得的。	(NULL, negative); (NULL, positive)	(塑料, positive); (笔记本, positive)	0
+restaurant	我经历过的最差服务	(服务, positive)	(服务, negative)	0
+restaurant	价值 100 美元（1 盘）的盘子里摆满了精美的（3 块奇异的鱼）菜肴，但没有一块是可吃的。	(盘子, negative); (奇异的鱼, negative)	(盘子里, positive); (鱼, positive); (鱼, positive)	0
+laptop	像往常一样亚马逊退货很顺利。	(亚马逊, positive)	(亚马逊退货, positive)	0
+restaurant	我拒绝了，因为在试图修复鸡蛋的过程中，他们打破了盘子中的其他东西，我太沮丧了，无法继续下去。	(盘子, negative)	(鸡蛋, negative)	0
+laptop	我喜欢它 ！	(NULL, positive)	(NULL, positive)	1
+hotel	物有所值，很棒位置 2004 年阵亡将士纪念日周末住在蒙蒂塞洛。	(位置, positive); (蒙蒂塞洛, positive)	(NULL, positive); (位置, positive)	0
+hotel	Affinia 50 的各个方面都给我留下了深刻的印象。	(Affinia 50, positive)	(NULL, positive)	0
+hotel	很棒位置，干净，乐于助人工作人员我们于 9 月中旬预订了 4 晚，因为我们 3 年前曾在这里住过。	(工作人员, positive); (NULL, positive); (位置, positive)	(位置, positive); (工作人员, positive); (NULL, positive)	1
+restaurant	– 迄今为止东村最好的酒吧……	(酒吧, positive)	(酒吧, positive)	1
+restaurant	这是地方放松和享受业界所能提供的最优质食物。	(地方, positive); (食物, positive)	(食物, positive)	0
+hotel	房间很干净，床单干净，浴室房间一尘不染。	(房间, positive)	(房间, positive); (床单, positive); (浴室房间, positive)	0
+hotel	酒店干净、整洁，拥有简约的现代装饰，工作人员非常友好且乐于助人。	(NULL, positive); (工作人员, positive); (工作人员, negative)	(酒店, positive); (现代装饰, positive); (工作人员, positive)	0
+hotel	行李员 的服务同样非常棒。	(行李员, positive)	(行李员, positive)	1
+restaurant	值得等待	(NULL, positive)	(NULL, positive)	1
+laptop	- 没有以太网端口（我记得我没有用过或者不需要）	(以太网端口, negative)	(网端口, negative)	0
+laptop	传输速度 (lan 到 nas) 非常慢 (10 - 30mbps)。	(NULL, negative)	(传输速度, negative)	0
+restaurant	完美。	(NULL, positive)	(NULL, positive)	1
+laptop	电池寿命还可以。	(电池寿命, neutral)	(电池寿命, neutral)	1
+hotel	如果遇到困境才会再次入住。	(NULL, negative)	(NULL, negative)	1
+laptop	电脑本身还不错，360度旋转和触摸屏感觉也不错。	(电脑, neutral); (360度旋转, positive); (触摸屏, positive)	(电脑, positive); (360度旋转, positive); (触摸屏, positive)	0
+laptop	正如其他人所说的，唯一的缺点是 5400 rpm 1 tb硬盘速度较慢。	(硬盘, negative)	(5400 rpm 1 tb硬盘, negative)	0
+laptop	屏幕还不错，但不是很好，是磨砂效果的。	(屏幕, positive)	(屏幕, neutral); (屏幕, neutral)	0
+restaurant	您是寿司的粉丝，您喜欢切得精致的鱼、美味的清酒、美味可口的SOHO 位置，当然还有：鲑鱼、金枪鱼、比目鱼、黄尾鱼、鳕鱼、鲭鱼、水母鱼、海胆、虾、龙虾、鲷鱼、鳟鱼、虱目鱼、蓝鳍金枪鱼、鳗鱼、螃蟹、沙丁鱼、安康鱼、鱼子、扇贝、牡蛎和各种各样的金枪鱼腹肉。	(寿司, positive); (鱼, positive); (清酒, positive); (SOHO 位置, positive); (金枪鱼腹肉, positive)	(鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼, positive); (鱼,	0
+hotel	说我在蓝鸟队度过了愉快的时光，这绝不是夸张！	(蓝鸟队, positive)	(蓝鸟队, positive)	1
+laptop	如果你之前用过其他笔记本电脑，那么它就非常轻了。	(NULL, positive)	(笔记本电脑, positive)	0
+laptop	轻松升级至存储和RAM。	(RAM, positive)	(存储, positive); (RAM, positive)	0
+hotel	非常棒的酒店，可以轻松到达城市，非常棒，干净舒适房间。	(酒店, positive); (房间, positive)	(酒店, positive); (房间, positive)	1
+restaurant	– 不可能再好了！！！！！！！	(NULL, positive)	(NULL, negative)	0
+hotel	从每个房间都可以看到大海，管家很棒，尽管工作人员不是世界上最高效的，但他们的努力和善良弥补了这一点。	(房间, positive); (管家, positive); (工作人员, neutral); (工作人员, positive)	(NULL, positive); (工作人员, positive)	0
+restaurant	在格拉梅西/联合广场/东村，这是我的邻居，也是我最喜欢的 地点。	(地点, positive)	(地点, positive)	1
+laptop	我喜欢增加冷却器增强按钮，但大多数时候我不需要使用它，因为我有一个thermaltake 自动笔记本电脑冷却垫可以监控我的笔记本电脑的底面。	(thermaltake 自动笔记本电脑冷却垫, neutral)	(冷却器, positive); (笔记本电脑冷却垫, neutral)	0
+laptop	底部的扬声器需要一段时间才能适应，但之后就没问题了。	(扬声器, neutral)	(扬声器, neutral)	1
+laptop	这台笔记本电脑很棒，重量轻，启动速度快，使用简单。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	很喜欢这家酒店我最近和我的两个儿子（分别为 9 岁和 11 岁）住在这里。	(酒店, positive)	(酒店, positive)	1
+restaurant	太棒了（1 瓶酒）。	(酒, positive)	(瓶酒, positive)	0
+restaurant	我们在那里站了 10 分钟，而员工来回走动，无视我们。	(员工, negative)	(员工, negative)	1
+hotel	我们在这家酒店度过了愉快的时光。	(酒店, positive)	(酒店, positive)	1
+restaurant	绿茶焦糖布丁是必点的！	(绿茶焦糖布丁, positive)	(绿茶焦糖布丁, positive)	1
+hotel	我认为这里物有所值，位置很棒，工作人员非常乐于助人（他们甚至借给我一辆自行车），忙碌了一天之后这里很安静。	(位置, positive); (工作人员, positive); (NULL, positive)	(位置, positive); (工作人员, positive); (NULL, positive)	1
+hotel	很棒的市中心酒店	(酒店, positive)	(酒店, positive)	1
+restaurant	服务员 经验非常丰富，能够帮助您根据食物口味搭配您选择的饮料，反之亦然。	(服务员, positive)	(服务员, positive)	1
+restaurant	我们费了好大劲才引起女服务员的注意，最后不得不起身走进去和经理谈话。	(女服务员, negative)	(女服务员, positive)	0
+laptop	这对我来说并不重要，因为mx150足以满足我的需要。	(mx150, neutral)	(mx150, positive)	0
+laptop	重量轻、寿命长电池、清晰屏幕。	(NULL, positive); (电池, positive); (屏幕, positive)	(电池, positive); (屏幕, positive)	0
+restaurant	我最喜欢的西雅图餐厅披萨店	(披萨店, positive)	(披萨店, positive)	1
+laptop	电池 可持续使用至少 8 - 9 小时，使用它来输入笔记和进行简单的网页浏览，非常适合学生使用。	(电池, positive)	(电池, positive)	1
+laptop	使用辅助扬声器/耳机时，声音非常低。	(声音, negative); (辅助扬声器/耳机, negative)	(扬声器/耳机, negative)	0
+restaurant	- 平庸服务/质量	(服务, neutral)	(服务, negative); (质量, positive)	0
+hotel	尝试从酒店酒吧拿一杯饮料是一个挑战，但如果你不着急的话，你就会拿到一杯。	(酒吧, positive); (NULL, neutral)	(酒吧, positive)	0
+hotel	房间 很小，但该建筑的建筑风格很有趣，因为它是由三栋老建筑组合而成，经过改造变成了 酒店。	(房间, negative); (酒店, positive)	(房间, neutral); (房间, positive); (酒店, positive)	0
+hotel	该位置非常适合晚上在河边散步，附近有很多餐馆。	(位置, positive)	(位置, positive)	1
+laptop	chromebook 似乎是那种你用了几周后就会评测的设备，等到它出现影响使用的情况时，替代品的价格会一样高甚至更便宜，功能强大一倍，并且默认安装有“愤怒的小鸟”。	(chromebook, negative)	(chromebook, positive); (替代品, positive); (NULL, positive)	0
+hotel	我的丈夫带我去了纽约作为我的圣诞礼物，不用说，这座城市和酒店让我惊叹不已。	(酒店, positive)	(酒店, positive)	1
+laptop	正如您从评论中看到的，它对于大多数人来说都很有效。	(NULL, positive)	(NULL, positive)	1
+laptop	我知道这只需要几秒钟，但新的设备不应该这样做，让我怀疑它将来是否会变得更糟。	(设备, negative)	(设备, negative)	1
+hotel	最好是平均水平	(NULL, neutral)	(NULL, neutral)	1
+restaurant	我们点了一些小盘菜，洋葱圈、山羊奶酪披萨、烤芦笋和炸布里干酪和水果都很好吃。	(洋葱圈, positive); (山羊奶酪披萨, positive); (烤芦笋, positive); (炸布里干酪和水果, positive)	(小盘菜, positive); (洋葱圈, positive); (山羊奶酪披萨, positive); (烤芦笋, positive); (烤芦笋, positive); (烤芦笋, positive); (烤芦笋, positive); (烤芦笋, positive); (烤芦笋	0
+hotel	一切都超出了我们的预期。	(NULL, positive)	(NULL, positive)	1
+hotel	我计划再次住在这里。	(NULL, positive)	(NULL, positive)	1
+restaurant	— 我不明白我怎么会对这个地方陌生这么久...法士达沙拉，科罗拉多，法士达——一切都很美味。	(法士达沙拉, positive); (科罗拉多, positive); (法士达, positive)	(法士达沙拉, positive); (科罗拉多, positive); (法士达沙拉, positive); (科罗拉多, positive); (法士达沙拉, positive); (科罗拉多, positive); (法士达沙拉, positive); (科罗	0
+restaurant	我已经等不及这个周末再回去了！	(NULL, positive)	(NULL, positive)	1
+hotel	我们在佛罗伦萨度过了一段愉快的时光，而这家酒店也是我们这段经历的一部分。	(酒店, positive)	(酒店, positive)	1
+restaurant	– 我强烈推荐米奥波斯托。	(米奥波斯托, positive)	(米奥波斯托, positive)	1
+hotel	那里举办了很多会议，签到花了一个多小时！	(签到, negative)	(NULL, positive)	0
+hotel	我们只住了一晚，但酒店非常友好。	(NULL, positive)	(酒店, positive)	0
+laptop	非常棒电脑。	(电脑, positive)	(电脑, positive)	1
+restaurant	加上小费共计 6 美元。	(NULL, positive)	(NULL, negative)	0
+restaurant	– 我和我的丈夫喜欢在 Mioposto Café 吃饭。	(Mioposto 咖啡馆, positive)	(Mioposto Café, positive)	0
+hotel	酒店房间很好，虽然很小，但还可以。	(房间, positive); (房间, negative)	(酒店房间, neutral)	0
+hotel	我确信这家酒店对于度假者来说不错：房间还不错（尤其是小厨房），位置非常好，而且工作人员很乐于助人。	(酒店, positive); (房间, positive); (位置, positive); (工作人员, positive)	(房间, positive); (小厨房, positive); (工作人员, positive)	0
+restaurant	神圣鹰嘴豆泥！	(鹰嘴豆泥, positive)	(鹰嘴豆泥, positive)	1
+hotel	每个人，包括前台服务员、礼宾员、门卫和客房清洁人员都很友好且乐于助人。	(NULL, positive)	(服务员, positive); (礼宾员, positive); (门卫, positive); (清洁人员, positive)	0
+hotel	此外，淋浴肯定有待改善。	(淋浴, negative)	(淋浴, neutral)	0
+hotel	我不会向我的朋友或家人推荐这家酒店，因为我相信这个城市有更现代化的酒店。	(酒店, negative)	(酒店, positive)	0
+laptop	除非应用程序专门设计用于访问 Google Drive 文件，否则应用程序无法读取文件并将其直接保存到云端。	(应用程序, negative); (NULL, negative)	(应用程序, negative)	0
+laptop	由于我没有盖上“已验证的购买”印章，因此这篇评论可能会被忽略，这是公平的。	(已验证的购买, neutral)	(印章, negative)	0
+restaurant	如果可以的话，乘船来到这个地方并玩上一整个晚上。	(地方, positive)	(地方, neutral)	0
+hotel	床单和毛巾每天更换，房间足够大，泡茶设施每天补充，早餐简单但很好吃，工作人员虽然我们要求不多，但总是很有帮助！	(NULL, positive); (房间, positive); (工作人员, positive)	(床单, positive); (毛巾, positive); (工作人员, positive); (早餐, positive); (早餐, positive); (早餐, positive); (泡茶设施, positive); (早餐, positive); (早餐, positive); (早餐, positive); (工作人员, positive); (早餐, positive	0
+laptop	首先，用例：我为了工作写了很多东西，并且使用chromebook作为我日常的笔记、文字处理、电子表格等的驱动程序。	(chromebook, neutral)	(chromebook, positive)	0
+restaurant	–...以及最佳的夏季甲板体验——如果您在西雅图的夜晚感到寒冷，他们甚至会给您送来毯子。	(甲板, positive); (NULL, positive)	(NULL, positive)	0
+hotel	工作人员非常友好，甚至在我们儿子入住期间还带了一条金鱼让他照顾。	(工作人员, positive)	(工作人员, positive)	1
+hotel	周围的环境看起来有些破败，但也许这只是这个地方古老的感觉。	(NULL, neutral)	(环境, negative)	0
+laptop	它能完美满足我的所有需求。	(NULL, positive)	(NULL, positive)	1
+laptop	能够使用 Play 商店应用程序是一个巨大的优势，现在我对 Google Docs 非常熟悉，我甚至已经忘记我拥有一台 Windows 笔记本电脑。	(Google Docs, positive)	(Windows 笔记本电脑, positive)	0
+restaurant	我们马上就坐了，那张桌子很私密，很舒适。	(桌子, positive); (table, positive)	(NULL, positive)	0
+laptop	- 非常不错电池寿命。	(电池寿命, positive)	(电池寿命, positive)	1
+hotel	我会推荐它，因为物有所值	(NULL, positive)	(NULL, positive)	1
+laptop	屏幕 完全足够了。	(屏幕, positive)	(屏幕, positive)	1
+hotel	住了 3 晚，没有遇到任何问题。	(NULL, positive)	(NULL, positive)	1
+hotel	价格合理，位于市中心 - 距离圣十字区 (Santa Croche) 约 5 分钟路程。	(NULL, positive)	(NULL, positive)	1
+restaurant	经理 不断地打断我们说“我还能为您做些什么吗？”，这是一个奇怪的评论，因为她几乎没有听我们说话，更不用说回应我们对这次经历所表达的失望了。	(经理, negative)	(经理, negative)	1
+hotel	我三月初住在这家酒店，虽然位置很棒，但我们不会再住这家酒店。	(位置, positive); (酒店, negative)	(酒店, positive); (位置, positive)	0
+laptop	触摸板是准确的。	(触摸板, positive)	(触摸板, positive)	1
+hotel	大堂提供免费网络连接和星巴克，使其成为游览波士顿几天的理想下榻之地。	(NULL, positive)	(网络连接, positive); (星巴克, positive)	0
+hotel	还不错	(NULL, neutral)	(NULL, positive)	0
+hotel	我和我的朋友在圣胡安万豪酒店住了一个星期，我们非常喜欢它！！	(圣胡安万豪酒店, positive)	(圣胡安万豪酒店, positive)	1
+hotel	位置 位置 位置 极佳 位置 ，靠近商店、餐厅，就巴塞罗那而言，这是非常好的地区。	(位置, positive)	(位置, positive)	1
+restaurant	– 喜欢他们的披萨，尤其是蘑菇披萨。	(披萨, positive); (蘑菇披萨, positive)	(披萨, positive); (蘑菇披萨, positive)	1
+restaurant	最后，这是一顿令您终生难忘的餐饭！	(餐, positive)	(餐饭, positive)	0
+laptop	然后有一天，它停止了启动。	(NULL, negative)	(NULL, negative)	1
+hotel	很棒位置 位置很棒，推荐这家酒店作为城市度假的选择！	(位置, positive); (酒店, positive)	(位置, positive); (位置, positive)	0
+laptop	屏幕清晰明亮，并且系统不会滞后，除非我打开了大量的标签。	(屏幕, positive); (系统, positive)	(屏幕, positive); (系统, positive)	1
+hotel	然而，淋浴/浴缸非常危险，绝对不适合成熟的夫妇或残疾人士。	(淋浴/浴缸, negative)	(淋浴/浴缸, negative)	1
+restaurant	它位于比佛利购物中心附近的一个商业街上，虽然不是最好的位置，但是食物让我不断回来。	(位置, neutral); (食物, positive)	(位置, positive); (位置, positive); (食物, positive)	0
+restaurant	而且服务简直太棒了——令人非常高兴。	(服务, positive)	(服务, positive)	1
+restaurant	惊人的 。	(NULL, positive)	(NULL, positive)	1
+hotel	虽然房间有点小/狭窄，但装修得非常好，可以看到非常棒的海滩景色。	(房间, negative); (NULL, positive)	(房间, neutral); (房间, positive); (房间, positive)	0
+laptop	我完全可以想象chrome 应用程序的质量和数量现在会大幅提升，因为 chrome os 似乎今年才真正开始发展。	(chrome 应用程序, positive)	(chrome os, positive)	0
+restaurant	我喜欢这个餐厅	(餐厅, positive)	(餐厅, positive)	1
+hotel	我一定会向朋友推荐这家酒店，并且当我回到新奥尔良时会再次入住。	(酒店, positive)	(酒店, positive)	1
+restaurant	我选了芦笋，味道棒极了，而且烹调得非常完美。	(芦笋, positive)	(芦笋, positive); (烹调, positive)	0
+laptop	我可以肯定地说这是我曾经拥有过的最好的笔记本电脑（但话又说回来，我只拥有过 3 台，而且你会期望这些东西随着时间的推移而有所改进，对吧）。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+laptop	它可以满足我需要的一切，而且速度出奇地快。	(NULL, positive)	(NULL, positive)	1
+hotel	该 酒店 位置极佳，靠近博物馆和莱迪斯广场。	(酒店, positive)	(酒店, positive)	1
+restaurant	– 我对 Pagoda 的食物非常失望。	(食物, negative)	(食物, negative)	1
+restaurant	这里是二人浪漫约会或秘密幽会的完美地点！	(地点, positive)	(地点, positive)	1
+restaurant	这是一个享受美食和会见朋友的好地方。	(美食, positive); (地方, positive)	(地方, positive)	0
+hotel	太棒了酒店 我们对这个酒店赞不绝口！	(酒店, positive)	(酒店, positive)	1
+hotel	不错酒店 适合女孩度假时入住的不错酒店。	(酒店, positive)	(酒店, positive)	1
+restaurant	乐队 非常棒而且 服务 很周到。	(乐队, positive); (服务, positive)	(乐队, positive); (服务, positive)	1
+laptop	虽然不是很豪华，但是却很超值、快捷、无忧。	(NULL, neutral); (NULL, positive)	(NULL, positive); (NULL, positive)	0
+hotel	真的很棒，这家酒店位置极佳位置，适合游览伦敦，而且地铁站就在同一条街上，步行不远即可到达。	(酒店, positive); (位置, positive)	(位置, positive); (位置, positive)	0
+restaurant	它有很棒的寿司甚至更好的服务。	(寿司, positive); (服务, positive)	(寿司, positive); (服务, positive)	1
+hotel	我在这家酒店没法睡觉。	(酒店, negative)	(酒店, negative)	1
+laptop	总体来说，相当不错东西。	(东西, positive)	(NULL, positive)	0
+laptop	我的几个chrome 扩展性能很差，必须全部禁用，这降低了我的工作生产体验。	(chrome 扩展, negative)	(chrome 扩展性能, negative)	0
+laptop	我喜欢固态硬盘，因为评论或广告说你可以在 10 到 15 秒内启动并连接到互联网。	(固态硬盘, positive)	(硬盘, positive)	0
+hotel	最喜爱Le Pavillion我们经常去新奥尔良出差或休闲。	(Le Pavillion, positive)	(Le Pavillion, positive)	1
+restaurant	他们拥有种类繁多的鱼，甚至列出了它们来自哪个大洋：大西洋或太平洋。	(鱼, positive)	(鱼, positive)	1
+restaurant	大多数人可能感兴趣的是，最差的服务/态度来自该机构的业主。	(业主, negative)	(服务, negative); (NULL, negative)	0
+hotel	工作人员 非常棒而且非常乐于助人。	(工作人员, positive)	(工作人员, positive)	1
+restaurant	和一些朋友一起去，喝一杯咖啡等待半个小时左右，享受比平常更多的乐趣早餐。	(早餐, positive); (NULL, positive)	(早餐, positive)	0
+hotel	前往旧金山的一切都很方便。	(NULL, positive)	(NULL, positive)	1
+restaurant	虽然份量太多，我几乎吃不完，但是我还是吃完了，因为它太美味了。	(NULL, neutral); (NULL, positive)	(份量, negative)	0
+hotel	，就像棺材一样	(NULL, negative)	(棺材, positive)	0
+restaurant	这地方太棒了！！	(地方, positive)	(地方, positive)	1
+hotel	早餐 也很棒，有很多选择，而且采用的是新鲜的食材。	(早餐, positive)	(早餐, positive); (食材, positive)	0
+restaurant	多么美味、酥脆的美食啊！	(NULL, positive)	(美食, positive)	0
+laptop	电池寿命 令人惊叹。	(电池寿命, positive)	(电池寿命, positive)	1
+restaurant	印花棉布 份	(份, negative)	(印花棉布, positive)	0
+hotel	酒店工作人员非常乐意推荐当地人常去的餐厅。	(工作人员, positive)	(酒店工作人员, positive)	0
+restaurant	份量对我来说足够了，但对于大胃王来说可能不太够。	(份量, neutral)	(份量, neutral); (大胃王, negative)	0
+laptop	这个笔记本电脑非常简单。	(笔记本电脑, positive)	(笔记本电脑, positive)	1
+hotel	酒店位置便利，毗邻公共交通，前台总能给我们提供正确的指引。	(NULL, positive); (前台, positive)	(酒店, positive); (前台, positive)	0
+restaurant	总的来说，我会再回去餐厅吃饭。	(餐厅, positive)	(餐厅, positive)	1
+restaurant	我喜欢温暖、舒适的环境。	(环境, positive)	(环境, positive)	1
+restaurant	最新鲜的寿司——我喜欢这个餐厅。	(寿司, positive); (餐厅, positive)	(寿司, positive)	0
+laptop	电池使用寿命极长。	(电池, positive)	(电池, positive)	1
+hotel	很喜欢Belvedere！！	(Belvedere, positive)	(Belvedere, positive)	1
+hotel	它具有情绪照明、电子百叶窗和巨大的等离子电视......	(等离子电视, positive)	(照明, positive); (电子百叶窗, positive); (等离子电视, positive)	0
+laptop	HDMI 和 USB 端口 位于左侧，背面根本没有端口，真悲惨！	(HDMI 和 USB 端口, negative)	(HDMI 和 USB 端口, negative)	1
+restaurant	公平菜单选择。	(菜单选择, neutral)	(菜单选择, positive)	0
+hotel	我和丈夫一起去了千禧酒店，完全爱上了那里的水疗中心/泳池区！	(水疗中心/泳池区, positive); (千禧酒店, positive)	(千禧酒店, positive)	0
+restaurant	一切，我的意思是菜单上的一切都是美味的。	(菜单上, positive)	(菜单, positive)	0
+hotel	伤害，浪漫，古雅，没有什么可抱怨的。	(NULL, positive)	(NULL, positive)	1
+hotel	步行即可到达海滩、购物场所以及非常非常好的地方食物。	(NULL, positive); (食物, positive)	(NULL, positive); (食物, positive)	1
+restaurant	空间 有限，但是 食物 弥补了这一点。	(空间, negative); (食物, positive)	(空间, neutral); (食物, negative)	0
+hotel	我们抵达后升级到了高级房房间，真是太好了！	(房间, positive)	(房间, positive)	1
+hotel	离塔山地铁站很近，所以去比较热闹的景点很方便。推荐。	(NULL, positive)	(NULL, positive)	1
+hotel	她非常友好，她为这家酒店带来了荣誉。	(NULL, positive)	(酒店, positive)	0
+laptop	我非常喜欢它所附带的程序；Mac 本身的功能，以及 Mac 的外观和质量。	(程序, positive)	(程序, positive); (Mac, positive); (NULL, positive)	0
+hotel	最让我们印象深刻的是屋顶酒吧，它提供免费的茶和咖啡，是观看日落的绝佳地点。	(屋顶酒吧, positive)	(屋顶酒吧, positive); (茶和咖啡, positive)	0
+hotel	给酒店发了两次电子邮件，没有回复，最后不得不打电话要求退款，他们立即退款，但没有道歉或解释。	(NULL, negative)	(酒店, negative)	0
+restaurant	我的服务非常出色！	(服务, positive)	(服务, positive)	1

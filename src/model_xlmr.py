@@ -11,7 +11,8 @@ import json
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from transformers import AutoModel, AutoConfig
+from transformers.models.auto.modeling_auto import AutoModel
+from transformers.models.auto.configuration_auto import AutoConfig
 
 
 class XLMRMultiTaskABSA(nn.Module):
