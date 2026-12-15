@@ -158,29 +158,52 @@ def decode_xlmr_prediction(sentence, offsets, attention_mask, bio_preds, sent_lo
     """
     Giải mã đầu ra 2-Head (+ NULL head) thành chuỗi UABSA chuẩn: '(aspect, polarity); ...'
     để chấm điểm bằng chính src/metrics.py (so sánh công bằng 100% với mT5).
+
+    Tích hợp 3 quy tắc hậu xử lý BIO thông minh (thay thế nhẹ cho ràng buộc chuyển trạng thái CRF):
+      1. Nối cầu 1-token bị gãy (B/I -> O -> I thành B/I -> I -> I) giúp khôi phục cụm danh từ ghép
+         như 'Phòng khách sạn'.
+      2. Tuân thủ BIO chặt: chỉ bắt đầu span mới từ B-ASP (loại bỏ hoàn toàn I-ASP đứng lẻ).
+      3. Hoàn thiện subword bị cắt dở trong cùng một từ Latin/Việt (không gộp ký tự CJK).
     """
+    bio = [int(x) for x in bio_preds]
+    seq_len = len(bio)
+
+    # 1. Nối cầu 1-token O nằm giữa B/I và I trong cùng cụm từ
+    for k in range(seq_len - 2):
+        if bio[k] in (BIO2ID["B-ASP"], BIO2ID["I-ASP"]) and bio[k + 1] == BIO2ID["O"] and bio[k + 2] == BIO2ID["I-ASP"]:
+            if int(attention_mask[k + 1]) == 1 and int(offsets[k + 1][1]) > int(offsets[k + 1][0]):
+                bio[k + 1] = BIO2ID["I-ASP"]
+
     pairs = []
     seen = set()
-    seq_len = len(bio_preds)
     i = 0
 
     while i < seq_len:
         cs, ce = int(offsets[i][0]), int(offsets[i][1])
-        if attention_mask[i] == 0 or ce <= cs:
+        if int(attention_mask[i]) == 0 or ce <= cs:
             i += 1
             continue
-        if bio_preds[i] in (BIO2ID["B-ASP"], BIO2ID["I-ASP"]):
+        # 2. Chỉ bắt đầu span từ B-ASP (loại bỏ I-ASP đứng lẻ sau O)
+        if bio[i] == BIO2ID["B-ASP"]:
             start_char = cs
             end_char = ce
             span_logits = [sent_logits[i]]
             j = i + 1
             while j < seq_len:
                 jcs, jce = int(offsets[j][0]), int(offsets[j][1])
-                if attention_mask[j] == 0 or jce <= jcs or bio_preds[j] != BIO2ID["I-ASP"]:
+                if int(attention_mask[j]) == 0 or jce <= jcs:
                     break
-                end_char = jce
-                span_logits.append(sent_logits[j])
-                j += 1
+                if bio[j] == BIO2ID["I-ASP"]:
+                    end_char = jce
+                    span_logits.append(sent_logits[j])
+                    j += 1
+                elif jcs == end_char and jcs < len(sentence) and ord(sentence[jcs]) < 0x4E00 and sentence[jcs].isalnum():
+                    # 3. Hoàn thiện subword bị cắt dở trong cùng 1 từ Latin/Việt
+                    end_char = jce
+                    span_logits.append(sent_logits[j])
+                    j += 1
+                else:
+                    break
             aspect_text = sentence[start_char:end_char].strip()
             if aspect_text:
                 avg_logits = torch.stack(span_logits, dim=0).mean(dim=0)

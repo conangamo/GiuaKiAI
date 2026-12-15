@@ -1,0 +1,596 @@
+{
+  "en": {
+    "train": {
+      "sentences": 3783,
+      "triplets": 5377,
+      "pairs": 4582,
+      "polarity_triplets": {
+        "positive": 3812,
+        "negative": 1350,
+        "neutral": 215
+      },
+      "polarity_pairs": {
+        "positive": 3145,
+        "negative": 1229,
+        "neutral": 208
+      },
+      "null_triplets": 1219,
+      "null_pct_triplets": 22.67,
+      "null_pairs": 1049,
+      "null_pct_pairs": 22.89,
+      "sentences_without_label": 298,
+      "avg_chars": 74.3,
+      "unique_aspects": 1156,
+      "by_domain": {
+        "laptop": 1264,
+        "hotel": 1255,
+        "restaurant": 1264
+      },
+      "by_lang": null,
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 1335,
+          "negative": 253,
+          "neutral": 42
+        },
+        "laptop": {
+          "positive": 1108,
+          "negative": 539,
+          "neutral": 111
+        },
+        "restaurant": {
+          "positive": 1369,
+          "negative": 558,
+          "neutral": 62
+        }
+      }
+    },
+    "dev": {
+      "sentences": 950,
+      "triplets": 1301,
+      "pairs": 1115,
+      "polarity_triplets": {
+        "negative": 347,
+        "positive": 891,
+        "neutral": 63
+      },
+      "polarity_pairs": {
+        "negative": 310,
+        "positive": 743,
+        "neutral": 62
+      },
+      "null_triplets": 266,
+      "null_pct_triplets": 20.45,
+      "null_pairs": 222,
+      "null_pct_pairs": 19.91,
+      "sentences_without_label": 120,
+      "avg_chars": 74.4,
+      "unique_aspects": 404,
+      "by_domain": {
+        "hotel": 308,
+        "laptop": 326,
+        "restaurant": 316
+      },
+      "by_lang": null,
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 271,
+          "negative": 67,
+          "neutral": 16
+        },
+        "laptop": {
+          "negative": 137,
+          "positive": 279,
+          "neutral": 24
+        },
+        "restaurant": {
+          "positive": 341,
+          "neutral": 23,
+          "negative": 143
+        }
+      },
+      "exact_duplicate_with_train": 3
+    },
+    "test": {
+      "sentences": 1660,
+      "triplets": 2531,
+      "pairs": 2185,
+      "polarity_triplets": {
+        "positive": 1877,
+        "negative": 553,
+        "neutral": 101
+      },
+      "polarity_pairs": {
+        "positive": 1579,
+        "negative": 511,
+        "neutral": 95
+      },
+      "null_triplets": 587,
+      "null_pct_triplets": 23.19,
+      "null_pairs": 514,
+      "null_pct_pairs": 23.52,
+      "sentences_without_label": 0,
+      "avg_chars": 73.6,
+      "unique_aspects": 614,
+      "by_domain": {
+        "laptop": 532,
+        "restaurant": 544,
+        "hotel": 584
+      },
+      "by_lang": null,
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 824,
+          "negative": 132,
+          "neutral": 19
+        },
+        "laptop": {
+          "positive": 470,
+          "negative": 245,
+          "neutral": 42
+        },
+        "restaurant": {
+          "positive": 583,
+          "negative": 176,
+          "neutral": 40
+        }
+      },
+      "exact_duplicate_with_train": 6
+    }
+  },
+  "vi": {
+    "train": {
+      "sentences": 3778,
+      "triplets": 5362,
+      "pairs": 4514,
+      "polarity_triplets": {
+        "positive": 3797,
+        "negative": 1350,
+        "neutral": 215
+      },
+      "polarity_pairs": {
+        "positive": 3084,
+        "negative": 1222,
+        "neutral": 208
+      },
+      "null_triplets": 1380,
+      "null_pct_triplets": 25.74,
+      "null_pairs": 1187,
+      "null_pct_pairs": 26.3,
+      "sentences_without_label": 298,
+      "avg_chars": 77.1,
+      "unique_aspects": 1101,
+      "by_domain": {
+        "restaurant": 1262,
+        "hotel": 1253,
+        "laptop": 1263
+      },
+      "by_lang": {
+        "vi": 3778
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 1323,
+          "neutral": 42,
+          "negative": 253
+        },
+        "laptop": {
+          "negative": 539,
+          "positive": 1107,
+          "neutral": 111
+        },
+        "restaurant": {
+          "positive": 1367,
+          "negative": 558,
+          "neutral": 62
+        }
+      }
+    },
+    "dev": {
+      "sentences": 950,
+      "triplets": 1301,
+      "pairs": 1084,
+      "polarity_triplets": {
+        "negative": 347,
+        "positive": 891,
+        "neutral": 63
+      },
+      "polarity_pairs": {
+        "negative": 308,
+        "positive": 714,
+        "neutral": 62
+      },
+      "null_triplets": 305,
+      "null_pct_triplets": 23.44,
+      "null_pairs": 258,
+      "null_pct_pairs": 23.8,
+      "sentences_without_label": 120,
+      "avg_chars": 77.8,
+      "unique_aspects": 382,
+      "by_domain": {
+        "hotel": 308,
+        "restaurant": 316,
+        "laptop": 326
+      },
+      "by_lang": {
+        "vi": 950
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "negative": 67,
+          "positive": 271,
+          "neutral": 16
+        },
+        "laptop": {
+          "positive": 279,
+          "negative": 137,
+          "neutral": 24
+        },
+        "restaurant": {
+          "positive": 341,
+          "negative": 143,
+          "neutral": 23
+        }
+      },
+      "exact_duplicate_with_train": 13
+    },
+    "test": {
+      "sentences": 1656,
+      "triplets": 2526,
+      "pairs": 2176,
+      "polarity_triplets": {
+        "negative": 553,
+        "positive": 1872,
+        "neutral": 101
+      },
+      "polarity_pairs": {
+        "negative": 510,
+        "positive": 1571,
+        "neutral": 95
+      },
+      "null_triplets": 680,
+      "null_pct_triplets": 26.92,
+      "null_pairs": 583,
+      "null_pct_pairs": 26.79,
+      "sentences_without_label": 0,
+      "avg_chars": 76.1,
+      "unique_aspects": 586,
+      "by_domain": {
+        "hotel": 583,
+        "restaurant": 541,
+        "laptop": 532
+      },
+      "by_lang": {
+        "vi": 1656
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "negative": 132,
+          "positive": 822,
+          "neutral": 19
+        },
+        "laptop": {
+          "negative": 245,
+          "positive": 470,
+          "neutral": 42
+        },
+        "restaurant": {
+          "negative": 176,
+          "positive": 580,
+          "neutral": 40
+        }
+      },
+      "exact_duplicate_with_train": 15
+    }
+  },
+  "zh": {
+    "train": {
+      "sentences": 3778,
+      "triplets": 5366,
+      "pairs": 4576,
+      "polarity_triplets": {
+        "neutral": 215,
+        "positive": 3803,
+        "negative": 1348
+      },
+      "polarity_pairs": {
+        "positive": 3142,
+        "neutral": 208,
+        "negative": 1226
+      },
+      "null_triplets": 1227,
+      "null_pct_triplets": 22.87,
+      "null_pairs": 1053,
+      "null_pct_pairs": 23.01,
+      "sentences_without_label": 298,
+      "avg_chars": 25.1,
+      "unique_aspects": 1097,
+      "by_domain": {
+        "restaurant": 1260,
+        "hotel": 1255,
+        "laptop": 1263
+      },
+      "by_lang": {
+        "zh": 3778
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "negative": 252,
+          "positive": 1332,
+          "neutral": 42
+        },
+        "laptop": {
+          "negative": 539,
+          "positive": 1107,
+          "neutral": 111
+        },
+        "restaurant": {
+          "neutral": 62,
+          "positive": 1364,
+          "negative": 557
+        }
+      }
+    },
+    "dev": {
+      "sentences": 947,
+      "triplets": 1297,
+      "pairs": 1113,
+      "polarity_triplets": {
+        "positive": 887,
+        "negative": 347,
+        "neutral": 63
+      },
+      "polarity_pairs": {
+        "positive": 741,
+        "negative": 310,
+        "neutral": 62
+      },
+      "null_triplets": 268,
+      "null_pct_triplets": 20.66,
+      "null_pairs": 223,
+      "null_pct_pairs": 20.04,
+      "sentences_without_label": 120,
+      "avg_chars": 25.4,
+      "unique_aspects": 400,
+      "by_domain": {
+        "laptop": 326,
+        "restaurant": 313,
+        "hotel": 308
+      },
+      "by_lang": {
+        "zh": 947
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 271,
+          "neutral": 16,
+          "negative": 67
+        },
+        "laptop": {
+          "positive": 279,
+          "negative": 137,
+          "neutral": 24
+        },
+        "restaurant": {
+          "positive": 337,
+          "negative": 143,
+          "neutral": 23
+        }
+      },
+      "exact_duplicate_with_train": 16
+    },
+    "test": {
+      "sentences": 1656,
+      "triplets": 2526,
+      "pairs": 2181,
+      "polarity_triplets": {
+        "negative": 553,
+        "neutral": 100,
+        "positive": 1873
+      },
+      "polarity_pairs": {
+        "negative": 511,
+        "positive": 1576,
+        "neutral": 94
+      },
+      "null_triplets": 587,
+      "null_pct_triplets": 23.24,
+      "null_pairs": 514,
+      "null_pct_pairs": 23.57,
+      "sentences_without_label": 0,
+      "avg_chars": 24.8,
+      "unique_aspects": 585,
+      "by_domain": {
+        "hotel": 584,
+        "restaurant": 540,
+        "laptop": 532
+      },
+      "by_lang": {
+        "zh": 1656
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "negative": 132,
+          "positive": 824,
+          "neutral": 19
+        },
+        "laptop": {
+          "positive": 470,
+          "negative": 245,
+          "neutral": 42
+        },
+        "restaurant": {
+          "neutral": 39,
+          "positive": 579,
+          "negative": 176
+        }
+      },
+      "exact_duplicate_with_train": 17
+    }
+  },
+  "multi": {
+    "train": {
+      "sentences": 11339,
+      "triplets": 16105,
+      "pairs": 13672,
+      "polarity_triplets": {
+        "negative": 4048,
+        "positive": 11412,
+        "neutral": 645
+      },
+      "polarity_pairs": {
+        "positive": 9371,
+        "negative": 3677,
+        "neutral": 624
+      },
+      "null_triplets": 3826,
+      "null_pct_triplets": 23.76,
+      "null_pairs": 3289,
+      "null_pct_pairs": 24.06,
+      "sentences_without_label": 894,
+      "avg_chars": 58.8,
+      "unique_aspects": 2952,
+      "by_domain": {
+        "restaurant": 3786,
+        "laptop": 3790,
+        "hotel": 3763
+      },
+      "by_lang": {
+        "en": 3783,
+        "vi": 3778,
+        "zh": 3778
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 3990,
+          "negative": 758,
+          "neutral": 126
+        },
+        "laptop": {
+          "positive": 3322,
+          "negative": 1617,
+          "neutral": 333
+        },
+        "restaurant": {
+          "negative": 1673,
+          "positive": 4100,
+          "neutral": 186
+        }
+      }
+    },
+    "dev": {
+      "sentences": 2847,
+      "triplets": 3899,
+      "pairs": 3312,
+      "polarity_triplets": {
+        "positive": 2669,
+        "negative": 1041,
+        "neutral": 189
+      },
+      "polarity_pairs": {
+        "positive": 2198,
+        "negative": 928,
+        "neutral": 186
+      },
+      "null_triplets": 839,
+      "null_pct_triplets": 21.52,
+      "null_pairs": 703,
+      "null_pct_pairs": 21.23,
+      "sentences_without_label": 360,
+      "avg_chars": 59.2,
+      "unique_aspects": 1088,
+      "by_domain": {
+        "hotel": 924,
+        "restaurant": 945,
+        "laptop": 978
+      },
+      "by_lang": {
+        "vi": 950,
+        "zh": 947,
+        "en": 950
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 813,
+          "negative": 201,
+          "neutral": 48
+        },
+        "laptop": {
+          "positive": 837,
+          "negative": 411,
+          "neutral": 72
+        },
+        "restaurant": {
+          "negative": 429,
+          "positive": 1019,
+          "neutral": 69
+        }
+      },
+      "exact_duplicate_with_train": 32
+    },
+    "test": {
+      "sentences": 4972,
+      "triplets": 7583,
+      "pairs": 6542,
+      "polarity_triplets": {
+        "negative": 1659,
+        "positive": 5622,
+        "neutral": 302
+      },
+      "polarity_pairs": {
+        "negative": 1532,
+        "positive": 4726,
+        "neutral": 284
+      },
+      "null_triplets": 1854,
+      "null_pct_triplets": 24.45,
+      "null_pairs": 1611,
+      "null_pct_pairs": 24.63,
+      "sentences_without_label": 0,
+      "avg_chars": 58.2,
+      "unique_aspects": 1602,
+      "by_domain": {
+        "laptop": 1596,
+        "hotel": 1751,
+        "restaurant": 1625
+      },
+      "by_lang": {
+        "en": 1660,
+        "zh": 1656,
+        "vi": 1656
+      },
+      "polarity_by_domain": {
+        "hotel": {
+          "positive": 2470,
+          "negative": 396,
+          "neutral": 57
+        },
+        "laptop": {
+          "negative": 735,
+          "positive": 1410,
+          "neutral": 126
+        },
+        "restaurant": {
+          "positive": 1742,
+          "negative": 528,
+          "neutral": 119
+        }
+      },
+      "exact_duplicate_with_train": 38
+    }
+  },
+  "raw_malformed": {
+    "en": {
+      "raw_lines": 6393,
+      "malformed_dropped": 0
+    },
+    "vi": {
+      "raw_lines": 6393,
+      "malformed_dropped": 9
+    },
+    "zh": {
+      "raw_lines": 6393,
+      "malformed_dropped": 12
+    }
+  }
+}

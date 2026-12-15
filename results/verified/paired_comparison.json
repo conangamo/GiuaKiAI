@@ -1,0 +1,128 @@
+{
+  "xlmr_en - bart_wl8": {
+    "diff_micro": 0.14,
+    "diff_micro_ci": [
+      -1.61,
+      1.85
+    ],
+    "diff_macro": -1.98,
+    "diff_macro_ci": [
+      -5.65,
+      1.7
+    ],
+    "significant_micro": false,
+    "significant_macro": false
+  },
+  "bart_wl8 - flan_wl8": {
+    "diff_micro": 3.86,
+    "diff_micro_ci": [
+      2.11,
+      5.44
+    ],
+    "diff_macro": 4.36,
+    "diff_macro_ci": [
+      1.24,
+      7.54
+    ],
+    "significant_micro": true,
+    "significant_macro": true
+  },
+  "flan_wl8 - mt5_wl8": {
+    "diff_micro": 3.64,
+    "diff_micro_ci": [
+      1.96,
+      5.39
+    ],
+    "diff_macro": 4.0,
+    "diff_macro_ci": [
+      0.56,
+      7.59
+    ],
+    "significant_micro": true,
+    "significant_macro": true
+  },
+  "mt5_wl8 - mt5_ce8": {
+    "diff_micro": 0.06,
+    "diff_micro_ci": [
+      -1.09,
+      1.13
+    ],
+    "diff_macro": 5.8,
+    "diff_macro_ci": [
+      2.57,
+      9.01
+    ],
+    "significant_micro": false,
+    "significant_macro": true
+  },
+  "xlmr_en - mt5multi_en": {
+    "diff_micro": 6.26,
+    "diff_micro_ci": [
+      4.39,
+      8.01
+    ],
+    "diff_macro": 7.95,
+    "diff_macro_ci": [
+      3.95,
+      11.64
+    ],
+    "significant_micro": true,
+    "significant_macro": true
+  },
+  "xlmr_vi - mt5multi_vi": {
+    "diff_micro": 5.83,
+    "diff_micro_ci": [
+      3.75,
+      7.87
+    ],
+    "diff_macro": 9.31,
+    "diff_macro_ci": [
+      5.67,
+      13.21
+    ],
+    "significant_micro": true,
+    "significant_macro": true
+  },
+  "xlmr_zh - mt5multi_zh": {
+    "diff_micro": 3.72,
+    "diff_micro_ci": [
+      1.78,
+      5.61
+    ],
+    "diff_macro": 5.01,
+    "diff_macro_ci": [
+      1.85,
+      8.05
+    ],
+    "significant_micro": true,
+    "significant_macro": true
+  },
+  "mt5multi_en - mt5_wl8": {
+    "diff_micro": 1.38,
+    "diff_micro_ci": [
+      -0.01,
+      2.86
+    ],
+    "diff_macro": -1.57,
+    "diff_macro_ci": [
+      -4.2,
+      1.0
+    ],
+    "significant_micro": false,
+    "significant_macro": false
+  },
+  "mt5multi_vi - mt5_vi_mono": {
+    "diff_micro": 1.57,
+    "diff_micro_ci": [
+      -0.05,
+      3.22
+    ],
+    "diff_macro": 1.26,
+    "diff_macro_ci": [
+      -0.95,
+      3.47
+    ],
+    "significant_micro": false,
+    "significant_macro": false
+  }
+}

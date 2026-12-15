@@ -1,0 +1,1042 @@
+{
+  "mt5_ce3": {
+    "file": "legacy_baseline_test",
+    "n_sentences": 1660,
+    "micro_f1": 60.93,
+    "micro_ci": [
+      58.9,
+      63.06
+    ],
+    "macro_f1": 39.09,
+    "macro_ci": [
+      37.44,
+      40.74
+    ],
+    "neutral_f1": 0.0,
+    "neutral_ci": [
+      0.0,
+      0.0
+    ],
+    "precision": 66.33,
+    "recall": 56.34,
+    "pos_f1": 65.91,
+    "neg_f1": 51.36,
+    "aspect_f1": 70.77,
+    "polarity_acc": 84.96,
+    "explicit_f1": 61.76,
+    "null_f1": 57.92,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 63.02,
+        "macro_f1": 36.26,
+        "neutral_f1": 0.0,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 62.99,
+        "macro_f1": 42.28,
+        "neutral_f1": 0.0,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 56.76,
+        "macro_f1": 37.01,
+        "neutral_f1": 0.0,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 986,
+        "negative": 63,
+        "neutral": 0
+      },
+      "negative": {
+        "positive": 87,
+        "negative": 245,
+        "neutral": 0
+      },
+      "neutral": {
+        "positive": 39,
+        "negative": 29,
+        "neutral": 0
+      }
+    }
+  },
+  "mt5_ce8": {
+    "file": "baseline_e8_s42_test",
+    "n_sentences": 1660,
+    "micro_f1": 64.55,
+    "micro_ci": [
+      62.47,
+      66.56
+    ],
+    "macro_f1": 46.43,
+    "macro_ci": [
+      43.22,
+      49.78
+    ],
+    "neutral_f1": 12.84,
+    "neutral_ci": [
+      4.92,
+      21.31
+    ],
+    "precision": 66.46,
+    "recall": 62.75,
+    "pos_f1": 68.48,
+    "neg_f1": 57.96,
+    "aspect_f1": 73.07,
+    "polarity_acc": 87.55,
+    "explicit_f1": 66.49,
+    "null_f1": 57.11,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 65.4,
+        "macro_f1": 43.29,
+        "neutral_f1": 10.53,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 66.0,
+        "macro_f1": 50.27,
+        "neutral_f1": 16.0,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 62.31,
+        "macro_f1": 43.48,
+        "neutral_f1": 10.0,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1071,
+        "negative": 61,
+        "neutral": 3
+      },
+      "negative": {
+        "positive": 63,
+        "negative": 293,
+        "neutral": 2
+      },
+      "neutral": {
+        "positive": 38,
+        "negative": 28,
+        "neutral": 7
+      }
+    }
+  },
+  "mt5_wl3": {
+    "file": "weighted_loss_s42_test",
+    "n_sentences": 1660,
+    "micro_f1": 55.41,
+    "micro_ci": [
+      53.28,
+      57.51
+    ],
+    "macro_f1": 40.02,
+    "macro_ci": [
+      37.13,
+      42.95
+    ],
+    "neutral_f1": 16.83,
+    "neutral_ci": [
+      9.9,
+      23.84
+    ],
+    "precision": 61.54,
+    "recall": 50.39,
+    "pos_f1": 61.97,
+    "neg_f1": 41.27,
+    "aspect_f1": 67.89,
+    "polarity_acc": 80.54,
+    "explicit_f1": 54.98,
+    "null_f1": 56.95,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 60.01,
+        "macro_f1": 38.82,
+        "neutral_f1": 17.65,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 53.9,
+        "macro_f1": 41.95,
+        "neutral_f1": 15.24,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 51.73,
+        "macro_f1": 37.94,
+        "neutral_f1": 19.05,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 915,
+        "negative": 43,
+        "neutral": 26
+      },
+      "negative": {
+        "positive": 112,
+        "negative": 169,
+        "neutral": 40
+      },
+      "neutral": {
+        "positive": 30,
+        "negative": 15,
+        "neutral": 17
+      }
+    }
+  },
+  "mt5_wl8": {
+    "file": "wl_p03_e8_s42_test",
+    "n_sentences": 1660,
+    "micro_f1": 64.61,
+    "micro_ci": [
+      62.53,
+      66.51
+    ],
+    "macro_f1": 52.23,
+    "macro_ci": [
+      48.56,
+      55.6
+    ],
+    "neutral_f1": 30.51,
+    "neutral_ci": [
+      20.86,
+      39.29
+    ],
+    "precision": 66.54,
+    "recall": 62.79,
+    "pos_f1": 68.84,
+    "neg_f1": 57.35,
+    "aspect_f1": 73.05,
+    "polarity_acc": 87.72,
+    "explicit_f1": 66.45,
+    "null_f1": 57.63,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 65.14,
+        "macro_f1": 47.24,
+        "neutral_f1": 23.53,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 65.12,
+        "macro_f1": 55.01,
+        "neutral_f1": 31.46,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 63.57,
+        "macro_f1": 51.84,
+        "neutral_f1": 33.33,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1066,
+        "negative": 57,
+        "neutral": 15
+      },
+      "negative": {
+        "positive": 53,
+        "negative": 279,
+        "neutral": 21
+      },
+      "neutral": {
+        "positive": 31,
+        "negative": 15,
+        "neutral": 27
+      }
+    }
+  },
+  "flan_wl8": {
+    "file": "flan_t5_small_wl_e8_s42_test",
+    "n_sentences": 1660,
+    "micro_f1": 68.25,
+    "micro_ci": [
+      66.35,
+      70.22
+    ],
+    "macro_f1": 56.23,
+    "macro_ci": [
+      52.72,
+      59.65
+    ],
+    "neutral_f1": 34.73,
+    "neutral_ci": [
+      25.15,
+      43.48
+    ],
+    "precision": 69.55,
+    "recall": 67.0,
+    "pos_f1": 72.16,
+    "neg_f1": 61.81,
+    "aspect_f1": 75.32,
+    "polarity_acc": 89.71,
+    "explicit_f1": 68.97,
+    "null_f1": 65.76,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 68.18,
+        "macro_f1": 53.53,
+        "neutral_f1": 37.04,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 69.71,
+        "macro_f1": 58.05,
+        "neutral_f1": 31.17,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 67.03,
+        "macro_f1": 56.2,
+        "neutral_f1": 38.1,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1121,
+        "negative": 46,
+        "neutral": 22
+      },
+      "negative": {
+        "positive": 45,
+        "negative": 314,
+        "neutral": 13
+      },
+      "neutral": {
+        "positive": 20,
+        "negative": 22,
+        "neutral": 29
+      }
+    }
+  },
+  "bart_wl8": {
+    "file": "bart_base_wl_e8_s42_test",
+    "n_sentences": 1660,
+    "micro_f1": 72.11,
+    "micro_ci": [
+      70.07,
+      73.96
+    ],
+    "macro_f1": 60.59,
+    "macro_ci": [
+      56.94,
+      63.92
+    ],
+    "neutral_f1": 39.53,
+    "neutral_ci": [
+      29.63,
+      47.9
+    ],
+    "precision": 72.7,
+    "recall": 71.53,
+    "pos_f1": 75.77,
+    "neg_f1": 66.47,
+    "aspect_f1": 77.99,
+    "polarity_acc": 91.89,
+    "explicit_f1": 72.33,
+    "null_f1": 71.35,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 71.88,
+        "macro_f1": 55.7,
+        "neutral_f1": 33.33,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 72.31,
+        "macro_f1": 61.09,
+        "neutral_f1": 35.62,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 72.18,
+        "macro_f1": 62.95,
+        "neutral_f1": 47.62,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1185,
+        "negative": 36,
+        "neutral": 16
+      },
+      "negative": {
+        "positive": 37,
+        "negative": 344,
+        "neutral": 12
+      },
+      "neutral": {
+        "positive": 16,
+        "negative": 21,
+        "neutral": 34
+      }
+    }
+  },
+  "xlmr_en": {
+    "file": "xlmr_multi_on_en_test",
+    "n_sentences": 1660,
+    "micro_f1": 72.25,
+    "micro_ci": [
+      70.43,
+      74.01
+    ],
+    "macro_f1": 58.61,
+    "macro_ci": [
+      54.99,
+      62.1
+    ],
+    "neutral_f1": 35.09,
+    "neutral_ci": [
+      25.45,
+      44.3
+    ],
+    "precision": 73.41,
+    "recall": 71.12,
+    "pos_f1": 76.96,
+    "neg_f1": 63.79,
+    "aspect_f1": 78.02,
+    "polarity_acc": 91.63,
+    "explicit_f1": 73.03,
+    "null_f1": 69.56,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 70.94,
+        "macro_f1": 52.31,
+        "neutral_f1": 31.25,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 71.74,
+        "macro_f1": 59.3,
+        "neutral_f1": 31.88,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 74.06,
+        "macro_f1": 61.22,
+        "neutral_f1": 40.0,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1206,
+        "negative": 36,
+        "neutral": 12
+      },
+      "negative": {
+        "positive": 36,
+        "negative": 318,
+        "neutral": 20
+      },
+      "neutral": {
+        "positive": 14,
+        "negative": 24,
+        "neutral": 30
+      }
+    }
+  },
+  "xlmr_vi": {
+    "file": "xlmr_multi_on_vi_test",
+    "n_sentences": 1656,
+    "micro_f1": 66.57,
+    "micro_ci": [
+      64.75,
+      68.56
+    ],
+    "macro_f1": 53.59,
+    "macro_ci": [
+      50.01,
+      57.23
+    ],
+    "neutral_f1": 32.0,
+    "neutral_ci": [
+      23.08,
+      41.25
+    ],
+    "precision": 70.11,
+    "recall": 63.37,
+    "pos_f1": 71.53,
+    "neg_f1": 57.23,
+    "aspect_f1": 72.86,
+    "polarity_acc": 90.25,
+    "explicit_f1": 66.3,
+    "null_f1": 67.34,
+    "null_gold": 583,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 65.13,
+        "macro_f1": 47.28,
+        "neutral_f1": 29.41,
+        "n": 583
+      },
+      "laptop": {
+        "micro_f1": 63.61,
+        "macro_f1": 52.45,
+        "neutral_f1": 27.5,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 70.75,
+        "macro_f1": 58.93,
+        "neutral_f1": 39.34,
+        "n": 541
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1078,
+        "negative": 33,
+        "neutral": 21
+      },
+      "negative": {
+        "positive": 40,
+        "negative": 273,
+        "neutral": 21
+      },
+      "neutral": {
+        "positive": 16,
+        "negative": 18,
+        "neutral": 28
+      }
+    }
+  },
+  "xlmr_zh": {
+    "file": "xlmr_multi_on_zh_test",
+    "n_sentences": 1656,
+    "micro_f1": 69.28,
+    "micro_ci": [
+      67.42,
+      71.09
+    ],
+    "macro_f1": 54.04,
+    "macro_ci": [
+      50.6,
+      57.28
+    ],
+    "neutral_f1": 27.71,
+    "neutral_ci": [
+      19.05,
+      35.62
+    ],
+    "precision": 71.02,
+    "recall": 67.63,
+    "pos_f1": 74.42,
+    "neg_f1": 60.0,
+    "aspect_f1": 75.29,
+    "polarity_acc": 91.05,
+    "explicit_f1": 69.6,
+    "null_f1": 68.18,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 68.55,
+        "macro_f1": 46.42,
+        "neutral_f1": 21.62,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 68.56,
+        "macro_f1": 55.09,
+        "neutral_f1": 25.71,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 70.71,
+        "macro_f1": 57.4,
+        "neutral_f1": 33.9,
+        "n": 540
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1158,
+        "negative": 30,
+        "neutral": 23
+      },
+      "negative": {
+        "positive": 37,
+        "negative": 294,
+        "neutral": 13
+      },
+      "neutral": {
+        "positive": 17,
+        "negative": 25,
+        "neutral": 23
+      }
+    }
+  },
+  "mt5multi_en": {
+    "file": "mt5_multi_on_en_test",
+    "n_sentences": 1660,
+    "micro_f1": 65.99,
+    "micro_ci": [
+      64.03,
+      68.0
+    ],
+    "macro_f1": 50.66,
+    "macro_ci": [
+      47.47,
+      53.97
+    ],
+    "neutral_f1": 23.12,
+    "neutral_ci": [
+      14.76,
+      31.35
+    ],
+    "precision": 66.18,
+    "recall": 65.81,
+    "pos_f1": 70.95,
+    "neg_f1": 57.93,
+    "aspect_f1": 74.99,
+    "polarity_acc": 87.2,
+    "explicit_f1": 66.74,
+    "null_f1": 63.29,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 67.67,
+        "macro_f1": 46.41,
+        "neutral_f1": 18.75,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 65.18,
+        "macro_f1": 53.65,
+        "neutral_f1": 27.27,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 64.89,
+        "macro_f1": 48.92,
+        "neutral_f1": 18.87,
+        "n": 544
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1122,
+        "negative": 54,
+        "neutral": 19
+      },
+      "negative": {
+        "positive": 57,
+        "negative": 296,
+        "neutral": 27
+      },
+      "neutral": {
+        "positive": 33,
+        "negative": 21,
+        "neutral": 20
+      }
+    }
+  },
+  "mt5multi_vi": {
+    "file": "mt5_multi_on_vi_test",
+    "n_sentences": 1656,
+    "micro_f1": 60.74,
+    "micro_ci": [
+      58.74,
+      62.82
+    ],
+    "macro_f1": 44.28,
+    "macro_ci": [
+      41.2,
+      47.56
+    ],
+    "neutral_f1": 16.87,
+    "neutral_ci": [
+      8.92,
+      25.27
+    ],
+    "precision": 61.49,
+    "recall": 60.02,
+    "pos_f1": 66.62,
+    "neg_f1": 49.34,
+    "aspect_f1": 70.5,
+    "polarity_acc": 85.19,
+    "explicit_f1": 61.02,
+    "null_f1": 59.87,
+    "null_gold": 583,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 64.54,
+        "macro_f1": 42.7,
+        "neutral_f1": 18.18,
+        "n": 583
+      },
+      "laptop": {
+        "micro_f1": 55.61,
+        "macro_f1": 44.42,
+        "neutral_f1": 21.33,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 61.19,
+        "macro_f1": 43.74,
+        "neutral_f1": 10.34,
+        "n": 541
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1049,
+        "negative": 64,
+        "neutral": 19
+      },
+      "negative": {
+        "positive": 74,
+        "negative": 243,
+        "neutral": 21
+      },
+      "neutral": {
+        "positive": 30,
+        "negative": 19,
+        "neutral": 14
+      }
+    }
+  },
+  "mt5multi_zh": {
+    "file": "mt5_multi_on_zh_test",
+    "n_sentences": 1656,
+    "micro_f1": 65.56,
+    "micro_ci": [
+      63.5,
+      67.64
+    ],
+    "macro_f1": 49.03,
+    "macro_ci": [
+      45.74,
+      52.22
+    ],
+    "neutral_f1": 20.11,
+    "neutral_ci": [
+      12.2,
+      28.3
+    ],
+    "precision": 65.88,
+    "recall": 65.25,
+    "pos_f1": 71.22,
+    "neg_f1": 55.77,
+    "aspect_f1": 74.51,
+    "polarity_acc": 87.35,
+    "explicit_f1": 66.53,
+    "null_f1": 61.86,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 67.51,
+        "macro_f1": 45.24,
+        "neutral_f1": 15.38,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 62.88,
+        "macro_f1": 49.95,
+        "neutral_f1": 20.22,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 65.84,
+        "macro_f1": 49.85,
+        "neutral_f1": 23.53,
+        "n": 540
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1127,
+        "negative": 48,
+        "neutral": 24
+      },
+      "negative": {
+        "positive": 53,
+        "negative": 278,
+        "neutral": 30
+      },
+      "neutral": {
+        "positive": 29,
+        "negative": 22,
+        "neutral": 18
+      }
+    }
+  },
+  "mt5_vi_mono": {
+    "file": "mt5_vi_wl_e8_s42_on_vi_test",
+    "n_sentences": 1656,
+    "micro_f1": 59.17,
+    "micro_ci": [
+      57.11,
+      61.3
+    ],
+    "macro_f1": 43.02,
+    "macro_ci": [
+      40.35,
+      45.73
+    ],
+    "neutral_f1": 15.31,
+    "neutral_ci": [
+      8.91,
+      21.74
+    ],
+    "precision": 60.38,
+    "recall": 58.0,
+    "pos_f1": 65.38,
+    "neg_f1": 48.36,
+    "aspect_f1": 69.93,
+    "polarity_acc": 83.58,
+    "explicit_f1": 59.18,
+    "null_f1": 59.11,
+    "null_gold": 583,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 62.05,
+        "macro_f1": 39.39,
+        "neutral_f1": 13.95,
+        "n": 583
+      },
+      "laptop": {
+        "micro_f1": 54.39,
+        "macro_f1": 42.33,
+        "neutral_f1": 14.89,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 60.32,
+        "macro_f1": 44.98,
+        "neutral_f1": 16.67,
+        "n": 541
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 1018,
+        "negative": 57,
+        "neutral": 33
+      },
+      "negative": {
+        "positive": 76,
+        "negative": 228,
+        "neutral": 35
+      },
+      "neutral": {
+        "positive": 30,
+        "negative": 17,
+        "neutral": 16
+      }
+    }
+  },
+  "mt5_en_zs_vi": {
+    "file": "mt5_en_zeroshot_on_vi_test",
+    "n_sentences": 1656,
+    "micro_f1": 16.56,
+    "micro_ci": [
+      14.68,
+      18.53
+    ],
+    "macro_f1": 12.38,
+    "macro_ci": [
+      10.3,
+      14.64
+    ],
+    "neutral_f1": 3.48,
+    "neutral_ci": [
+      0.0,
+      8.93
+    ],
+    "precision": 33.24,
+    "recall": 11.03,
+    "pos_f1": 17.46,
+    "neg_f1": 16.2,
+    "aspect_f1": 21.82,
+    "polarity_acc": 75.47,
+    "explicit_f1": 15.88,
+    "null_f1": 18.29,
+    "null_gold": 583,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 12.55,
+        "macro_f1": 8.06,
+        "neutral_f1": 0.0,
+        "n": 583
+      },
+      "laptop": {
+        "micro_f1": 23.24,
+        "macro_f1": 18.21,
+        "neutral_f1": 7.14,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 13.53,
+        "macro_f1": 8.78,
+        "neutral_f1": 0.0,
+        "n": 541
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 175,
+        "negative": 49,
+        "neutral": 6
+      },
+      "negative": {
+        "positive": 10,
+        "negative": 63,
+        "neutral": 3
+      },
+      "neutral": {
+        "positive": 1,
+        "negative": 9,
+        "neutral": 2
+      }
+    }
+  },
+  "mt5_en_zs_zh": {
+    "file": "mt5_en_zeroshot_on_zh_test",
+    "n_sentences": 1656,
+    "micro_f1": 39.46,
+    "micro_ci": [
+      37.18,
+      41.66
+    ],
+    "macro_f1": 25.28,
+    "macro_ci": [
+      23.3,
+      27.58
+    ],
+    "neutral_f1": 2.08,
+    "neutral_ci": [
+      0.0,
+      7.02
+    ],
+    "precision": 51.55,
+    "recall": 31.96,
+    "pos_f1": 44.32,
+    "neg_f1": 29.45,
+    "aspect_f1": 47.24,
+    "polarity_acc": 83.27,
+    "explicit_f1": 41.11,
+    "null_f1": 33.75,
+    "null_gold": 514,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 33.12,
+        "macro_f1": 21.74,
+        "neutral_f1": 10.53,
+        "n": 584
+      },
+      "laptop": {
+        "micro_f1": 45.58,
+        "macro_f1": 30.07,
+        "neutral_f1": 0.0,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 40.32,
+        "macro_f1": 24.52,
+        "neutral_f1": 0.0,
+        "n": 540
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 566,
+        "negative": 85,
+        "neutral": 1
+      },
+      "negative": {
+        "positive": 17,
+        "negative": 130,
+        "neutral": 0
+      },
+      "neutral": {
+        "positive": 15,
+        "negative": 22,
+        "neutral": 1
+      }
+    }
+  },
+  "bart_en_zs_vi": {
+    "file": "bart_base_zeroshot_on_vi_test",
+    "n_sentences": 1656,
+    "micro_f1": 1.6,
+    "micro_ci": [
+      0.9,
+      2.36
+    ],
+    "macro_f1": 0.91,
+    "macro_ci": [
+      0.48,
+      1.42
+    ],
+    "neutral_f1": 0.0,
+    "neutral_ci": [
+      0.0,
+      0.0
+    ],
+    "precision": 24.0,
+    "recall": 0.83,
+    "pos_f1": 1.97,
+    "neg_f1": 0.75,
+    "aspect_f1": 2.81,
+    "polarity_acc": 56.25,
+    "explicit_f1": 0.12,
+    "null_f1": 5.44,
+    "null_gold": 583,
+    "per_domain": {
+      "hotel": {
+        "micro_f1": 1.25,
+        "macro_f1": 0.5,
+        "neutral_f1": 0.0,
+        "n": 583
+      },
+      "laptop": {
+        "micro_f1": 0.3,
+        "macro_f1": 0.17,
+        "neutral_f1": 0.0,
+        "n": 532
+      },
+      "restaurant": {
+        "micro_f1": 3.1,
+        "macro_f1": 1.95,
+        "neutral_f1": 0.0,
+        "n": 541
+      }
+    },
+    "confusion": {
+      "positive": {
+        "positive": 16,
+        "negative": 6,
+        "neutral": 0
+      },
+      "negative": {
+        "positive": 6,
+        "negative": 2,
+        "neutral": 0
+      },
+      "neutral": {
+        "positive": 1,
+        "negative": 1,
+        "neutral": 0
+      }
+    }
+  }
+}

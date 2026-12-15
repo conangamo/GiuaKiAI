@@ -196,12 +196,16 @@ def main():
                     scaler.unscale_(optimizer)
                 torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
                 if use_amp:
+                    old_scale = scaler.get_scale()
                     scaler.step(optimizer)
                     scaler.update()
+                    stepped = scaler.get_scale() >= old_scale
                 else:
                     optimizer.step()
+                    stepped = True
                 optimizer.zero_grad()
-                scheduler.step()
+                if stepped:
+                    scheduler.step()
 
             pbar.set_postfix(loss=f"{run_loss / n_steps:.4f}")
             if args.dry_run and step >= 2:

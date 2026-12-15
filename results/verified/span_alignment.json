@@ -1,0 +1,38 @@
+{
+  "en/train": {
+    "explicit_pairs": 3533,
+    "found_in_sentence": 3461,
+    "aligned_to_tokens": 3461,
+    "rate_pct": 97.96
+  },
+  "en/test": {
+    "explicit_pairs": 1671,
+    "found_in_sentence": 1634,
+    "aligned_to_tokens": 1634,
+    "rate_pct": 97.79
+  },
+  "vi/train": {
+    "explicit_pairs": 3327,
+    "found_in_sentence": 3221,
+    "aligned_to_tokens": 3221,
+    "rate_pct": 96.81
+  },
+  "vi/test": {
+    "explicit_pairs": 1593,
+    "found_in_sentence": 1535,
+    "aligned_to_tokens": 1534,
+    "rate_pct": 96.3
+  },
+  "zh/train": {
+    "explicit_pairs": 3523,
+    "found_in_sentence": 3437,
+    "aligned_to_tokens": 3437,
+    "rate_pct": 97.56
+  },
+  "zh/test": {
+    "explicit_pairs": 1667,
+    "found_in_sentence": 1632,
+    "aligned_to_tokens": 1632,
+    "rate_pct": 97.9
+  }
+}

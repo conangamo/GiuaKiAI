@@ -1,8 +1,10 @@
 import os
 import re
+import time
 import json
-import glob
 import html
+from datetime import datetime
+
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -15,24 +17,107 @@ from src.dataset_xlmr import decode_xlmr_prediction
 from src.model_xlmr import XLMRMultiTaskABSA
 from src.metrics import parse_uabsa_string
 
-# Page configuration
+# -----------------------------------------------------------------------------
+# CẤU HÌNH TRANG & GIAO DIỆN
+# -----------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Hệ Thống ABSA Đa Miền & Đa Ngôn Ngữ (EN / VI / ZH)",
-    page_icon="🎯",
-    layout="wide"
+    page_title="Multi-Domain & Multilingual ABSA",
+    layout="wide",
+    initial_sidebar_state="expanded",
 )
 
-st.title("🎯 Hệ Thống Phân Tích Quan Điểm Theo Khía Cạnh (ABSA)")
-st.markdown("Đồ án: **Multi-Task, Multi-Domain & Multilingual ABSA** — So sánh **XLM-R 2-Head (Hard Parameter Sharing)** vs **mT5 / Flan-T5 / BART (Seq2Seq)**")
+st.markdown("""
+<style>
+    .block-container { padding-top: 1.5rem; padding-bottom: 2rem; }
+    .absa-box {
+        font-size: 17px;
+        line-height: 1.85;
+        padding: 16px 18px;
+        border-left: 5px solid #1976D2;
+        border-radius: 8px;
+        background-color: #f8f9fa;
+        color: #1f2937;
+        margin-top: 8px;
+        margin-bottom: 12px;
+    }
+    .absa-badge {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 6px;
+        font-weight: 600;
+        color: #ffffff;
+        font-size: 0.92em;
+        margin: 0 2px;
+    }
+    .null-pill {
+        display: inline-block;
+        margin-top: 10px;
+        margin-right: 6px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #ffffff;
+    }
+    .latency-tag {
+        font-size: 12.5px;
+        color: #6b7280;
+        margin-top: -6px;
+        margin-bottom: 8px;
+    }
+</style>
+""", unsafe_allow_html=True)
 
-# Sidebar
-st.sidebar.header("⚙️ Cấu Hình Hệ Thống")
-
-device_str = "cuda" if torch.cuda.is_available() else "cpu"
-st.sidebar.success(f"Thiết bị sử dụng: **{device_str.upper()}** ({torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU'})")
-st.sidebar.info("Tác vụ: **UABSA** — Trích xuất đồng thời cặp `(Khía cạnh, Cảm xúc)` trên 3 miền & 3 ngôn ngữ (`en / vi / zh`)")
+HISTORY_FILE = os.path.join("results", "demo_history.json")
+POL_COLORS = {"positive": "#2E7D32", "negative": "#C62828", "neutral": "#D97706"}
+POL_LABELS_VI = {"positive": "Tích cực", "negative": "Tiêu cực", "neutral": "Trung tính"}
 
 
+# -----------------------------------------------------------------------------
+# LƯU & ĐỌC LỊCH SỬ CÁC CÂU ĐÃ NHẬP VÀO MODEL
+# -----------------------------------------------------------------------------
+def load_history():
+    if not os.path.exists(HISTORY_FILE):
+        return []
+    try:
+        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
+def save_history(records):
+    os.makedirs(os.path.dirname(HISTORY_FILE), exist_ok=True)
+    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        json.dump(records, f, indent=2, ensure_ascii=False)
+
+
+def append_history_entry(sentence, model_label, raw_output, pairs, latency_ms):
+    records = load_history()
+    pos_c = sum(1 for _, p in pairs if p == "positive")
+    neg_c = sum(1 for _, p in pairs if p == "negative")
+    neu_c = sum(1 for _, p in pairs if p == "neutral")
+    entry = {
+        "id": time.time_ns(),
+        "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "sentence": sentence.strip(),
+        "model": model_label,
+        "prediction": raw_output,
+        "n_aspects": len(pairs),
+        "positive": pos_c,
+        "negative": neg_c,
+        "neutral": neu_c,
+        "latency_ms": round(latency_ms, 1),
+    }
+    records.insert(0, entry)  # Mới nhất lên đầu
+    save_history(records)
+    return entry
+
+
+# -----------------------------------------------------------------------------
+# QUẢN LÝ & NẠP MÔ HÌNH (CHỈ GIỮ 4 MÔ HÌNH CỐT LÕI CỦA ĐỒ ÁN)
+# -----------------------------------------------------------------------------
 def is_seq2seq_ckpt(path):
     return os.path.isdir(path) and (
         os.path.exists(os.path.join(path, "model.safetensors")) or
@@ -44,56 +129,23 @@ def is_xlmr_ckpt(path):
     return os.path.isdir(path) and os.path.exists(os.path.join(path, "xlmr_absa.pt"))
 
 
-def discover_models():
-    """Quét tự động toàn bộ checkpoint hợp lệ (XLM-R 2-Head & Seq2Seq)."""
-    models = {}
-    preferred = [
-        ("🏆 XLM-R 2-Head Multilingual (en+vi+zh — Tốt nhất)", "checkpoints/xlmr_multi_e8_s42/best_model", "xlmr"),
-        ("🌐 mT5-small Multilingual (en+vi+zh, Seq2Seq)", "checkpoints/mt5_multi_wl_e6_s42/best_model", "seq2seq"),
-        ("🇺🇸 BART-base English Multi-Domain (Seq2Seq)", "checkpoints/bart_base_wl_e8_s42/best_model", "seq2seq"),
-        ("⚡ Flan-T5-small English Multi-Domain (77M)", "checkpoints/flan_t5_small_wl_e8_s42/best_model", "seq2seq"),
-        ("🇻🇳 mT5-small Monolingual English (WL p=0.3, 8ep)", "checkpoints/wl_p03_e8_s42/best_model", "seq2seq"),
-        ("📌 mT5-small Baseline 8-epoch (en)", "checkpoints/baseline_e8_s42/best_model", "seq2seq"),
-        ("📌 mT5-small Baseline 3-epoch gốc (en)", "checkpoints/best_model", "seq2seq"),
+def get_core_models():
+    candidates = [
+        ("XLM-R 2-Head Multilingual (EN / VI / ZH)", "checkpoints/xlmr_multi_e8_s42/best_model", "xlmr"),
+        ("mT5-small Multilingual (EN / VI / ZH)", "checkpoints/mt5_multi_wl_e6_s42/best_model", "seq2seq"),
+        ("BART-base English", "checkpoints/bart_base_wl_e8_s42/best_model", "seq2seq"),
+        ("Flan-T5-small English", "checkpoints/flan_t5_small_wl_e8_s42/best_model", "seq2seq"),
     ]
-    seen_paths = set()
-    for label, path, kind in preferred:
+    models = {}
+    for label, path, kind in candidates:
         if (kind == "xlmr" and is_xlmr_ckpt(path)) or (kind == "seq2seq" and is_seq2seq_ckpt(path)):
             models[label] = (path, kind)
-            seen_paths.add(os.path.normpath(path))
-
-    ckpt_root = "checkpoints"
-    if os.path.isdir(ckpt_root):
-        for entry in sorted(os.listdir(ckpt_root), reverse=True):
-            sub_best = os.path.join(ckpt_root, entry, "best_model")
-            norm = os.path.normpath(sub_best)
-            if norm in seen_paths:
-                continue
-            if is_xlmr_ckpt(sub_best):
-                models[f"{entry}/best_model (XLM-R 2-Head)"] = (sub_best, "xlmr")
-            elif is_seq2seq_ckpt(sub_best):
-                models[f"{entry}/best_model (Seq2Seq)"] = (sub_best, "seq2seq")
-
-    models["google/mt5-small (Pre-trained chưa fine-tune)"] = ("google/mt5-small", "seq2seq")
+    if not models:
+        models["google/mt5-small (Pre-trained)"] = ("google/mt5-small", "seq2seq")
     return models
 
 
-model_dict = discover_models()
-selected_label = st.sidebar.selectbox("Mô hình suy luận:", list(model_dict.keys()))
-model_path, model_kind = model_dict[selected_label]
-
-if model_kind == "seq2seq":
-    num_beams = st.sidebar.selectbox("Chế độ giải mã (Beam Search):", [1, 2, 4], index=0,
-                                     help="1 = Greedy (giống evaluate_model.py), 2-4 = Beam Search")
-    use_norm_spacing = st.sidebar.checkbox("Chuẩn hóa dấu câu tiếng Anh (khớp SemEval)", value=False,
-                                           help="Chỉ nên bật khi nhập câu tiếng Anh tự nhiên cho mô hình Seq2Seq")
-else:
-    num_beams = 1
-    use_norm_spacing = False
-    st.sidebar.caption("Kiến trúc XLM-R 2-Head giải mã trực tiếp bằng BIO + Sentiment Head (không dùng Beam Search).")
-
-
-@st.cache_resource
+@st.cache_resource(show_spinner=False)
 def load_seq2seq_model(path):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     tokenizer = AutoTokenizer.from_pretrained(path)
@@ -102,7 +154,7 @@ def load_seq2seq_model(path):
     return tokenizer, model, device
 
 
-@st.cache_resource
+@st.cache_resource(show_spinner=False)
 def load_xlmr_model(path):
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     tokenizer = AutoTokenizer.from_pretrained(path, use_fast=True)
@@ -111,9 +163,15 @@ def load_xlmr_model(path):
     return tokenizer, model, device
 
 
-def run_inference(text, path, kind, beams=1, norm_en=False):
+def is_ascii_english(text):
+    """Kiểm tra nhanh câu thuần ASCII (tiếng Anh) để tự chuẩn hóa dấu câu cho Seq2Seq."""
+    return all(ord(ch) < 128 for ch in text)
+
+
+def run_inference(text, path, kind):
     if kind == "xlmr":
         tokenizer, model, device = load_xlmr_model(path)
+        t0 = time.perf_counter()
         enc = tokenizer(text, max_length=128, padding="max_length", truncation=True,
                         return_offsets_mapping=True, return_tensors="pt")
         with torch.no_grad():
@@ -122,23 +180,27 @@ def run_inference(text, path, kind, beams=1, norm_en=False):
         bio_preds = torch.argmax(out["bio_logits"], dim=-1).cpu()[0]
         sent_logits = out["sent_logits"].cpu()[0]
         null_pred = int(torch.argmax(out["null_logits"], dim=-1).cpu()[0].item())
-        return decode_xlmr_prediction(text, enc["offset_mapping"][0], enc["attention_mask"][0],
-                                      bio_preds, sent_logits, null_pred)
+        raw = decode_xlmr_prediction(text, enc["offset_mapping"][0], enc["attention_mask"][0],
+                                     bio_preds, sent_logits, null_pred)
+        latency_ms = (time.perf_counter() - t0) * 1000.0
     else:
         tokenizer, model, device = load_seq2seq_model(path)
-        inp_text = normalize_english_spacing(text) if norm_en else text.strip()
+        t0 = time.perf_counter()
+        inp_text = normalize_english_spacing(text) if is_ascii_english(text) else text.strip()
         inputs = tokenizer(inp_text, max_length=128, truncation=True, return_tensors="pt").to(device)
-        gen_kwargs = dict(input_ids=inputs["input_ids"], attention_mask=inputs["attention_mask"],
-                          max_length=64, num_beams=beams)
-        if beams > 1:
-            gen_kwargs["early_stopping"] = True
         with torch.no_grad():
-            outputs = model.generate(**gen_kwargs)
-        return tokenizer.decode(outputs[0], skip_special_tokens=True)
+            outputs = model.generate(input_ids=inputs["input_ids"],
+                                     attention_mask=inputs["attention_mask"],
+                                     max_length=64, num_beams=1)
+        raw = tokenizer.decode(outputs[0], skip_special_tokens=True)
+        latency_ms = (time.perf_counter() - t0) * 1000.0
+    return raw, latency_ms
 
 
+# -----------------------------------------------------------------------------
+# HÀM HIỂN THỊ TRỰC QUAN HÓA CÂU & THẺ CẢM XÚC
+# -----------------------------------------------------------------------------
 def highlight_aspects_html(sentence, pairs):
-    """Tô màu khía cạnh không phân biệt hoa/thường và an toàn HTML (hỗ trợ EN/VI/ZH)."""
     explicit = {}
     for aspect, polarity in pairs:
         if aspect.lower() != "null" and aspect.strip():
@@ -148,298 +210,490 @@ def highlight_aspects_html(sentence, pairs):
 
     sorted_terms = sorted(explicit.keys(), key=len, reverse=True)
     pattern = re.compile(r"(?i)(" + "|".join(re.escape(t) for t in sorted_terms) + r")")
-    parts = []
-    last = 0
+    parts, last = [], 0
     for m in pattern.finditer(sentence):
         parts.append(html.escape(sentence[last:m.start()]))
-        matched_text = m.group(0)
-        pol = explicit[matched_text.lower()]
-        color = "#28a745" if pol == "positive" else ("#dc3545" if pol == "negative" else "#e0a800")
-        parts.append(
-            f"<span style='background-color: {color}; color: white; padding: 2px 6px; "
-            f"border-radius: 4px; font-weight: bold;'>{html.escape(matched_text)} ({pol})</span>"
-        )
+        matched = m.group(0)
+        pol = explicit[matched.lower()]
+        color = POL_COLORS.get(pol, "#455A64")
+        parts.append(f"<span class='absa-badge' style='background-color:{color};'>{html.escape(matched)} ({pol})</span>")
         last = m.end()
     parts.append(html.escape(sentence[last:]))
     return "".join(parts)
 
 
-# Tabs
-tab1, tab2, tab3, tab4 = st.tabs([
-    "🔍 Trực Quan Hóa Dự Đoán (EN / VI / ZH)",
-    "📊 Khám Phá Dữ Liệu Đa Miền",
-    "📈 Chi Tiết Từng Mô Hình",
-    "🏆 Bảng So Sánh Đa Mô Hình & Đa Ngôn Ngữ",
-])
+def render_null_badges_html(pairs):
+    badges = []
+    for aspect, pol in pairs:
+        if aspect.lower() == "null":
+            color = POL_COLORS.get(pol, "#455A64")
+            badges.append(
+                f"<span class='null-pill' style='background-color:{color};'>"
+                f"Khía cạnh ẩn (NULL): {POL_LABELS_VI.get(pol, pol)} ({pol})</span>"
+            )
+    return "".join(badges)
 
-# TAB 1: LIVE INFERENCE
-with tab1:
-    st.subheader("Trích xuất Khía cạnh & Phân loại Cảm xúc theo thời gian thực (Tiếng Anh / Tiếng Việt / Tiếng Trung)")
 
-    sample_sentences = [
-        "🇻🇳 Đồ ăn ở đây rất ngon và tươi, nhưng nhân viên phục vụ quá chậm.",
-        "🇻🇳 Phòng khách sạn sạch sẽ và vị trí thuận tiện, tuy nhiên giá hơi đắt.",
-        "🇻🇳 Phòng ở mức cơ bản, không có gì quá nổi bật nhưng đủ dùng.",
-        "🇻🇳 Thời lượng pin rất trâu và màn hình sắc nét, nhưng bàn phím hơi cứng.",
-        "🇺🇸 The food was absolutely amazing, but the service was terrible and slow.",
-        "🇺🇸 Rooms are on the basic side, but they have everything that you'd need.",
-        "🇺🇸 Great battery life and clear screen, though the keyboard feels a bit cheap.",
-        "🇨🇳 食物非常美味，但是服务太慢了。",
-        "🇨🇳 酒店位置很方便，房间干净整洁，只是价格有点贵。",
-        "🇨🇳 电池续航很棒，屏幕清晰，但键盘手感一般。",
-    ]
+def render_prediction_panel(sentence, raw_output, pairs, latency_ms, compact=False):
+    st.markdown(f"<div class='latency-tag'>Thời gian suy luận: <b>{latency_ms:.1f} ms</b> &nbsp;|&nbsp; Đầu ra: <code>{html.escape(raw_output)}</code></div>",
+                unsafe_allow_html=True)
 
-    selected_sample = st.selectbox("Chọn câu ví dụ (EN / VI / ZH):", ["(Tự nhập câu đánh giá...)"] + sample_sentences)
+    if not pairs:
+        st.info("Không phát hiện khía cạnh nào mang sắc thái cảm xúc (None).")
+        return
 
-    if selected_sample == "(Tự nhập câu đánh giá...)":
-        user_input = st.text_area("Nhập văn bản đánh giá (Review):", "Đồ ăn ngon tuyệt vời, nhưng nhân viên phục vụ hơi chậm.")
-    else:
-        clean_sample = selected_sample.split(" ", 1)[1] if selected_sample[:2] in ("🇻🇳", "🇺🇸", "🇨🇳") else selected_sample
-        user_input = st.text_area("Nhập văn bản đánh giá (Review):", clean_sample)
-
-    compare_both = st.checkbox(
-        "⚔️ So sánh song song 2 kiến trúc đa ngôn ngữ (XLM-R 2-Head vs mT5-Multi)",
-        value=False,
-        help="Chạy đồng thời cả XLM-R 2-Head và mT5-small Multilingual trên cùng câu vừa nhập"
+    highlighted = highlight_aspects_html(sentence, pairs)
+    null_html = render_null_badges_html(pairs)
+    st.markdown(
+        f"<div class='absa-box'>{highlighted}"
+        f"{'<div>' + null_html + '</div>' if null_html else ''}</div>",
+        unsafe_allow_html=True,
     )
 
-    if st.button("🚀 Phân Tích Quan Điểm", type="primary"):
-        if not user_input.strip():
-            st.warning("Vui lòng nhập văn bản cần phân tích!")
-        elif compare_both and is_xlmr_ckpt("checkpoints/xlmr_multi_e8_s42/best_model") and is_seq2seq_ckpt("checkpoints/mt5_multi_wl_e6_s42/best_model"):
-            with st.spinner("Đang suy luận song song bằng XLM-R 2-Head và mT5-Multi..."):
-                pred_xlmr = run_inference(user_input, "checkpoints/xlmr_multi_e8_s42/best_model", "xlmr")
-                pred_mt5 = run_inference(user_input, "checkpoints/mt5_multi_wl_e6_s42/best_model", "seq2seq",
-                                         beams=num_beams, norm_en=use_norm_spacing)
-            col_a, col_b = st.columns(2)
-            for col, title, raw_p in [
-                (col_a, "🏆 XLM-R 2-Head (Hard Parameter Sharing)", pred_xlmr),
-                (col_b, "🌐 mT5-small Multilingual (Seq2Seq)", pred_mt5),
-            ]:
-                with col:
-                    st.markdown(f"#### {title}")
-                    st.info(f"`{raw_p}`")
-                    ps = sorted(parse_uabsa_string(raw_p))
-                    if not ps:
-                        st.write("Không phát hiện khía cạnh mang cảm xúc (None).")
-                    else:
-                        st.markdown(
-                            f"<div style='font-size: 16px; padding: 12px; border-left: 4px solid #007bff; "
-                            f"background: #f8f9fa; color: #212529;'>{highlight_aspects_html(user_input, ps)}</div>",
-                            unsafe_allow_html=True,
-                        )
+    if not compact:
+        cols = st.columns(min(len(pairs), 4))
+        for idx, (aspect, polarity) in enumerate(pairs):
+            title = "KHÍA CẠNH ẨN (NULL)" if aspect == "null" else aspect.upper()
+            text = f"**{title}**\n\n{POL_LABELS_VI.get(polarity, polarity)}"
+            with cols[idx % len(cols)]:
+                if polarity == "positive":
+                    st.success(text)
+                elif polarity == "negative":
+                    st.error(text)
+                else:
+                    st.warning(text)
+
+
+# -----------------------------------------------------------------------------
+# HEADER & SIDEBAR
+# -----------------------------------------------------------------------------
+st.title("Phân Tích Quan Điểm Theo Khía Cạnh (ABSA)")
+
+model_dict = get_core_models()
+
+with st.sidebar:
+    st.header("Thiết Lập")
+
+    demo_mode = st.radio(
+        "Chế độ:",
+        ["Chạy 1 mô hình", "So sánh song song (XLM-R vs mT5)"],
+        index=0,
+    )
+
+    if demo_mode == "Chạy 1 mô hình":
+        selected_label = st.selectbox("Chọn mô hình:", list(model_dict.keys()), index=0)
+        model_path, model_kind = model_dict[selected_label]
+    else:
+        selected_label = "XLM-R 2-Head vs mT5-Multi"
+        model_path, model_kind = None, None
+
+    st.markdown("---")
+    hist_count = len(load_history())
+    st.metric("Tổng câu đã lưu", hist_count)
+
+
+# -----------------------------------------------------------------------------
+# 4 TAB CHÍNH
+# -----------------------------------------------------------------------------
+tab_demo, tab_history, tab_bench, tab_data = st.tabs([
+    "Phân Tích",
+    f"Lịch Sử ({hist_count})",
+    "Đánh Giá Thực Nghiệm",
+    "Dữ Liệu",
+])
+
+
+# =============================================================================
+# TAB 1: LIVE DEMO
+# =============================================================================
+with tab_demo:
+    samples = {
+        "(Tự nhập câu đánh giá...)": "",
+        "VI - Nhà hàng (Trái chiều)": "Món ăn ngon xuất sắc nhưng phục vụ quá tệ và giá hơi chát.",
+        "VI - Khách sạn (Đa khía cạnh)": "Phòng khách sạn sạch sẽ và vị trí thuận tiện, tuy nhiên giá hơi đắt.",
+        "VI - Laptop (3 khía cạnh)": "Bàn phím gõ sướng tay, trackpad mượt, chỉ tiếc là không có đèn nền.",
+        "VI - Trung tính (Neutral)": "Cơm tấm ở đây ăn cũng tạm được, không quá ngon cũng không dở.",
+        "VI - Khía cạnh ẩn (NULL)": "Không có gì để chê cả, chắc chắn sẽ quay lại!",
+        "EN - Contrastive": "The steak was overcooked and dry, yet the desserts and ambiance saved the night.",
+        "EN - Laptop": "Battery lasts all day, keyboard is comfortable, though the fan gets loud under load.",
+        "EN - Neutral": "Rooms are on the basic side, but they have everything that you'd need.",
+        "ZH - Laptop": "电池续航很棒，屏幕清晰，但键盘手感一般。",
+        "ZH - Restaurant": "菜很好吃，环境也不错，就是上菜太慢了。",
+    }
+
+    # Quản lý state ô nhập liệu & kết quả gần nhất (không bị mất khi chuyển tab)
+    if "demo_input" not in st.session_state:
+        st.session_state["demo_input"] = "Phòng khách sạn sạch sẽ và vị trí thuận tiện, tuy nhiên giá hơi đắt."
+
+    def _on_sample_pick():
+        picked_val = samples.get(st.session_state.get("sample_picker", ""), "")
+        if picked_val:
+            st.session_state["demo_input"] = picked_val
+
+    st.selectbox(
+        "Chọn câu mẫu:",
+        list(samples.keys()),
+        key="sample_picker",
+        on_change=_on_sample_pick,
+    )
+
+    user_input = st.text_area(
+        "Nhập câu đánh giá:",
+        key="demo_input",
+        height=95,
+    )
+
+    col_btn, col_auto = st.columns([1.5, 4])
+    with col_btn:
+        run_clicked = st.button("Phân Tích", type="primary", width="stretch")
+    with col_auto:
+        save_to_hist = st.checkbox("Lưu vào lịch sử", value=True)
+
+    if run_clicked:
+        cleaned = user_input.strip()
+        if not cleaned:
+            st.warning("Vui lòng nhập nội dung câu đánh giá.")
         else:
-            with st.spinner(f"Đang suy luận bằng {selected_label}..."):
-                raw_prediction = run_inference(user_input, model_path, model_kind,
-                                               beams=num_beams, norm_en=use_norm_spacing)
+            if demo_mode == "So sánh song song (XLM-R vs mT5)":
+                xlmr_p = "checkpoints/xlmr_multi_e8_s42/best_model"
+                mt5_p = "checkpoints/mt5_multi_wl_e6_s42/best_model"
+                if not (is_xlmr_ckpt(xlmr_p) and is_seq2seq_ckpt(mt5_p)):
+                    st.error("Thiếu checkpoint `xlmr_multi_e8_s42` hoặc `mt5_multi_wl_e6_s42`.")
+                else:
+                    with st.spinner("Đang phân tích..."):
+                        raw_x, ms_x = run_inference(cleaned, xlmr_p, "xlmr")
+                        raw_m, ms_m = run_inference(cleaned, mt5_p, "seq2seq")
+                    pairs_x = sorted(parse_uabsa_string(raw_x))
+                    pairs_m = sorted(parse_uabsa_string(raw_m))
 
-            st.markdown("### Kết Quả Trích Xuất:")
-            st.info(f"**Đầu ra chuẩn hóa (`{model_kind.upper()}`):** `{raw_prediction}`")
+                    if save_to_hist:
+                        append_history_entry(cleaned, "XLM-R 2-Head (Multi)", raw_x, pairs_x, ms_x)
+                        append_history_entry(cleaned, "mT5-small (Multi)", raw_m, pairs_m, ms_m)
 
-            pairs = sorted(parse_uabsa_string(raw_prediction))
-            if not pairs:
-                st.write("Không phát hiện khía cạnh nào mang cảm xúc trong câu.")
+                    st.session_state["last_demo_result"] = {
+                        "mode": "compare",
+                        "sentence": cleaned,
+                        "xlmr": (raw_x, pairs_x, ms_x),
+                        "mt5": (raw_m, pairs_m, ms_m),
+                    }
             else:
-                cols = st.columns(min(len(pairs), 4))
-                for idx, (aspect, polarity) in enumerate(pairs):
-                    label_aspect = "KHÍA CẠNH ẨN (NULL)" if aspect == "null" else aspect.upper()
-                    with cols[idx % len(cols)]:
-                        if polarity == "positive":
-                            st.success(f"**Khía cạnh:** {label_aspect}\n\n**Cảm xúc:** Tích cực 👍")
-                        elif polarity == "negative":
-                            st.error(f"**Khía cạnh:** {label_aspect}\n\n**Cảm xúc:** Tiêu cực 👎")
-                        else:
-                            st.warning(f"**Khía cạnh:** {label_aspect}\n\n**Cảm xúc:** Trung tính 😐")
+                with st.spinner("Đang phân tích..."):
+                    raw_out, ms = run_inference(cleaned, model_path, model_kind)
+                pairs = sorted(parse_uabsa_string(raw_out))
+                if save_to_hist:
+                    append_history_entry(cleaned, selected_label, raw_out, pairs, ms)
 
-                highlighted_html = highlight_aspects_html(user_input, pairs)
-                st.markdown("### Trực quan hóa câu văn:")
-                st.markdown(
-                    f"<div style='font-size: 18px; padding: 15px; border-left: 5px solid #007bff; "
-                    f"background: #f8f9fa; color: #212529;'>{highlighted_html}</div>",
-                    unsafe_allow_html=True,
-                )
+                st.session_state["last_demo_result"] = {
+                    "mode": "single",
+                    "sentence": cleaned,
+                    "label": selected_label,
+                    "result": (raw_out, pairs, ms),
+                }
+
+    last_res = st.session_state.get("last_demo_result")
+    if last_res:
+        st.markdown("---")
+        if last_res["mode"] == "compare":
+            raw_x, pairs_x, ms_x = last_res["xlmr"]
+            raw_m, pairs_m, ms_m = last_res["mt5"]
+            c_left, c_right = st.columns(2)
+            with c_left:
+                st.markdown("#### XLM-R 2-Head (Hard Parameter Sharing)")
+                render_prediction_panel(last_res["sentence"], raw_x, pairs_x, ms_x, compact=True)
+            with c_right:
+                st.markdown("#### mT5-small Multilingual (Seq2Seq)")
+                render_prediction_panel(last_res["sentence"], raw_m, pairs_m, ms_m, compact=True)
+        else:
+            raw_out, pairs, ms = last_res["result"]
+            st.markdown(f"#### Kết Quả ({last_res['label']})")
+            render_prediction_panel(last_res["sentence"], raw_out, pairs, ms, compact=False)
 
 
-# TAB 2: DATASET EXPLORER
-with tab2:
-    st.subheader("Khám Phá Dữ Liệu Đa Miền & Đa Ngôn Ngữ (M-ABSA Dataset)")
+# =============================================================================
+# TAB 2: LỊCH SỬ TẤT CẢ CÁC CÂU ĐÃ NHẬP VÀO MODEL
+# =============================================================================
+with tab_history:
+    st.subheader("Lịch Sử Các Câu Đã Nhập")
+    records = load_history()
 
-    col_domain, col_lang, col_split = st.columns(3)
-    with col_domain:
-        domain_raw = st.selectbox("Chọn tập/miền:", [
-            "multilingual_en_vi_zh (Trộn EN + VI + ZH)",
-            "multi_domain (EN: Hotel + Laptop + Restaurant)",
-            "multi_domain_vi (VI: Hotel + Laptop + Restaurant)",
-            "multi_domain_zh (ZH: Hotel + Laptop + Restaurant)",
-            "restaurant", "hotel", "laptop", "phone", "food", "coursera", "sight",
-        ])
-        domain = domain_raw.split(" ")[0]
-    with col_lang:
-        lang = st.selectbox("Chọn ngôn ngữ (khi xem miền đơn):", ["en", "vi", "zh", "fr", "de", "es", "ja"])
-    with col_split:
-        split = st.selectbox("Chọn tập (Split):", ["train", "dev", "test"])
+    if not records:
+        st.info("Chưa có câu nào được lưu.")
+    else:
+        df_hist = pd.DataFrame(records)
+
+        h1, h2, h3, h4, h5 = st.columns(5)
+        h1.metric("Tổng lượt thử", len(df_hist))
+        h2.metric("Positive", int(df_hist["positive"].sum()))
+        h3.metric("Negative", int(df_hist["negative"].sum()))
+        h4.metric("Neutral", int(df_hist["neutral"].sum()))
+        h5.metric("Tốc độ TB", f"{df_hist['latency_ms'].mean():.1f} ms")
+
+        f1, f2 = st.columns([2, 1.5])
+        with f1:
+            search_q = st.text_input("Tìm kiếm:", placeholder="Nhập từ khóa...")
+        with f2:
+            model_list = ["Tất cả mô hình"] + sorted(df_hist["model"].unique().tolist())
+            model_filter = st.selectbox("Lọc theo mô hình:", model_list)
+
+        df_view = df_hist.copy()
+        if search_q.strip():
+            q = search_q.strip().lower()
+            df_view = df_view[
+                df_view["sentence"].str.lower().str.contains(q, na=False)
+                | df_view["prediction"].str.lower().str.contains(q, na=False)
+            ]
+        if model_filter != "Tất cả mô hình":
+            df_view = df_view[df_view["model"] == model_filter]
+
+        display_cols = ["timestamp", "sentence", "model", "prediction", "n_aspects", "latency_ms"]
+        rename_map = {
+            "timestamp": "Thời gian",
+            "sentence": "Câu đã nhập",
+            "model": "Mô hình",
+            "prediction": "Kết quả trích xuất",
+            "n_aspects": "Số khía cạnh",
+            "latency_ms": "Thời gian (ms)",
+        }
+        st.dataframe(df_view[display_cols].rename(columns=rename_map), width="stretch", height=360)
+
+        def _load_sentence_to_demo(sent_text):
+            st.session_state["demo_input"] = sent_text
+            st.session_state["sample_picker"] = "(Tự nhập câu đánh giá...)"
+
+        rec_options = [
+            f"[{r['timestamp']}] {r['sentence'][:75]}{'...' if len(r['sentence']) > 75 else ''}"
+            for r in records
+        ]
+        col_pick_h, col_reuse, col_del_one = st.columns([3, 1.2, 1.2])
+        with col_pick_h:
+            chosen_idx = st.selectbox(
+                "Chọn câu trong lịch sử:",
+                range(len(records)),
+                format_func=lambda i: rec_options[i],
+            )
+        with col_reuse:
+            st.markdown("<div style='height:28px;'></div>", unsafe_allow_html=True)
+            if st.button(
+                "Nạp vào Phân Tích",
+                width="stretch",
+                on_click=_load_sentence_to_demo,
+                args=(records[chosen_idx]["sentence"],),
+            ):
+                st.toast("Đã nạp câu vào Tab Phân Tích.")
+        with col_del_one:
+            st.markdown("<div style='height:28px;'></div>", unsafe_allow_html=True)
+            if st.button("Xóa câu này", width="stretch"):
+                remaining = [r for i, r in enumerate(records) if i != chosen_idx]
+                save_history(remaining)
+                st.rerun()
+
+        col_dl1, col_dl2, col_del = st.columns([1.2, 1.2, 2])
+        with col_dl1:
+            csv_bytes = df_view[display_cols].to_csv(index=False).encode("utf-8-sig")
+            st.download_button("Tải CSV", data=csv_bytes, file_name="absa_demo_history.csv",
+                               mime="text/csv", width="stretch")
+        with col_dl2:
+            json_bytes = json.dumps(records, indent=2, ensure_ascii=False).encode("utf-8")
+            st.download_button("Tải JSON", data=json_bytes, file_name="absa_demo_history.json",
+                               mime="application/json", width="stretch")
+        with col_del:
+            with st.expander("Xóa hàng loạt"):
+                if st.button("Xóa bản ghi mới nhất", width="stretch"):
+                    save_history(records[1:])
+                    st.rerun()
+                if st.button("Xóa toàn bộ lịch sử", type="secondary", width="stretch"):
+                    save_history([])
+                    st.rerun()
+
+
+# =============================================================================
+# TAB 3: SO SÁNH & ĐÁNH GIÁ THỰC NGHIỆM (3 TRỤC + CHI TIẾT)
+# =============================================================================
+with tab_bench:
+    st.subheader("Kết Quả Thực Nghiệm")
+
+    def _load_test_json(run_name):
+        p = os.path.join("results", f"{run_name}_test.json")
+        if not os.path.exists(p):
+            return None
+        with open(p, "r", encoding="utf-8") as f:
+            return json.load(f)
+
+    axis = st.radio(
+        "Chọn góc nhìn so sánh:",
+        [
+            "Trục 1: 4 Kiến trúc trên Tiếng Anh (EN)",
+            "Trục 2: Đa ngôn ngữ (EN / VI / ZH) — XLM-R vs mT5",
+            "Trục 3: Chuyển giao xuyên ngôn ngữ trên Tiếng Việt (VI)",
+        ],
+        horizontal=True,
+    )
+
+    if axis.startswith("Trục 1"):
+        spec = [
+            ("mT5-small (Baseline 3ep)", "legacy_baseline"),
+            ("mT5-small (WL p=0.3, 8ep)", "wl_p03_e8_s42"),
+            ("Flan-T5-small (77M)", "flan_t5_small_wl_e8_s42"),
+            ("BART-base (139M)", "bart_base_wl_e8_s42"),
+            ("XLM-R 2-Head (Multi)", "xlmr_multi_on_en"),
+        ]
+    elif axis.startswith("Trục 2"):
+        spec = [
+            ("mT5 Multi → EN", "mt5_multi_on_en"),
+            ("XLM-R 2-Head → EN", "xlmr_multi_on_en"),
+            ("mT5 Multi → VI", "mt5_multi_on_vi"),
+            ("XLM-R 2-Head → VI", "xlmr_multi_on_vi"),
+            ("mT5 Multi → ZH", "mt5_multi_on_zh"),
+            ("XLM-R 2-Head → ZH", "xlmr_multi_on_zh"),
+        ]
+    else:
+        spec = [
+            ("BART Zero-shot (en→vi)", "bart_base_zeroshot_on_vi"),
+            ("mT5 Zero-shot (en→vi)", "mt5_en_zeroshot_on_vi"),
+            ("mT5 Monolingual (vi)", "mt5_vi_wl_e8_s42_on_vi"),
+            ("mT5 Multilingual (en+vi+zh)", "mt5_multi_on_vi"),
+            ("XLM-R 2-Head (en+vi+zh)", "xlmr_multi_on_vi"),
+        ]
+
+    rows = []
+    for label, rname in spec:
+        d = _load_test_json(rname)
+        if not d:
+            continue
+        pc = d["per_class"]
+        rows.append({
+            "Cấu hình": label,
+            "Micro-F1 (%)": d["f1"],
+            "Macro-F1 (%)": d["macro_f1"],
+            "Positive F1": pc["positive"]["f1"],
+            "Negative F1": pc["negative"]["f1"],
+            "Neutral F1": pc["neutral"]["f1"],
+            "Aspect F1": d["aspect_only"]["f1"],
+            "Polarity Acc (%)": d["polarity_acc_on_matched_aspects"],
+        })
+
+    if rows:
+        df_axis = pd.DataFrame(rows)
+        fig = px.bar(
+            df_axis,
+            x="Cấu hình",
+            y=["Micro-F1 (%)", "Macro-F1 (%)", "Neutral F1"],
+            barmode="group",
+            text_auto=".1f",
+            color_discrete_sequence=["#1976D2", "#2E7D32", "#F59E0B"],
+        )
+        fig.update_layout(yaxis_title="Điểm số (%)", xaxis_title="", legend_title="Chỉ số")
+        st.plotly_chart(fig, width="stretch")
+        st.dataframe(df_axis, width="stretch")
+
+    st.markdown("---")
+    with st.expander("Xem chi tiết từng mô hình"):
+        res_files = sorted(
+            f for f in os.listdir("results") if f.endswith("_test.json")
+        ) if os.path.isdir("results") else []
+        if res_files:
+            def_i = res_files.index("xlmr_multi_on_vi_test.json") if "xlmr_multi_on_vi_test.json" in res_files else 0
+            chosen = st.selectbox("Chọn file đánh giá:", res_files, index=def_i)
+            with open(os.path.join("results", chosen), "r", encoding="utf-8") as f:
+                det = json.load(f)
+
+            cl, cr = st.columns(2)
+            with cl:
+                st.markdown("**Theo lớp cảm xúc:**")
+                c_rows = [
+                    {"Lớp": c.upper(), "P (%)": det["per_class"][c]["precision"],
+                     "R (%)": det["per_class"][c]["recall"], "F1 (%)": det["per_class"][c]["f1"],
+                     "Gold": det["per_class"][c]["n_gold"], "Pred": det["per_class"][c]["n_pred"]}
+                    for c in ("positive", "negative", "neutral")
+                ]
+                st.dataframe(pd.DataFrame(c_rows), width="stretch")
+            with cr:
+                st.markdown("**Theo từng miền:**")
+                d_rows = [
+                    {"Miền": k.capitalize(), "Câu": v["n_sentences"], "Micro-F1": v["f1"],
+                     "Macro-F1": v["macro_f1"], "Neutral F1": v["per_class"]["neutral"]["f1"]}
+                    for k, v in det.get("per_domain", {}).items()
+                ]
+                if d_rows:
+                    st.dataframe(pd.DataFrame(d_rows), width="stretch")
+
+            cm = det.get("polarity_confusion(gold->pred)", {})
+            if cm:
+                st.markdown("**Ma trận nhầm lẫn cảm xúc (Gold → Pred):**")
+                cm_df = pd.DataFrame(cm).T
+                cm_df.columns = [f"Pred: {c}" for c in cm_df.columns]
+                cm_df.index = [f"Gold: {i}" for i in cm_df.index]
+                st.dataframe(cm_df, width="stretch")
+
+            tsv_p = os.path.join("results", chosen.replace(".json", "_predictions.tsv"))
+            if os.path.exists(tsv_p):
+                df_p = pd.read_csv(tsv_p, sep="\t")
+                pcol = "prediction" if "prediction" in df_p.columns else "pred"
+                flt = st.radio("Lọc mẫu:", ["Tất cả", "Mẫu sai (Gold ≠ Pred)", "Mẫu Neutral đúng"], horizontal=True)
+                if flt == "Mẫu sai (Gold ≠ Pred)":
+                    df_p = df_p[df_p["gold"] != df_p[pcol]]
+                elif flt == "Mẫu Neutral đúng":
+                    df_p = df_p[df_p["gold"].str.contains("neutral", na=False) & df_p[pcol].str.contains("neutral", na=False)]
+                st.dataframe(df_p.head(40), width="stretch")
+
+
+# =============================================================================
+# TAB 4: KHÁM PHÁ DỮ LIỆU ĐA NGÔN NGỮ
+# =============================================================================
+with tab_data:
+    st.subheader("Tập Dữ Liệu Đa Miền & Đa Ngôn Ngữ")
+
+    col_ds, col_sp = st.columns(2)
+    with col_ds:
+        ds_map = {
+            "Đa ngôn ngữ (EN + VI + ZH)": "multilingual_en_vi_zh",
+            "Tiếng Anh (EN)": "multi_domain",
+            "Tiếng Việt (VI)": "multi_domain_vi",
+            "Tiếng Trung (ZH)": "multi_domain_zh",
+        }
+        ds_label = st.selectbox("Chọn tập dữ liệu:", list(ds_map.keys()))
+        ds_key = ds_map[ds_label]
+    with col_sp:
+        sp = st.selectbox("Chọn phân chia (Split):", ["train", "dev", "test"])
 
     try:
-        file_path = resolve_data_path(domain, split=split, lang=lang)
-        sents, labels = read_mabsa_file(file_path)
-        st.write(f"📁 Tệp dữ liệu: `{file_path}`")
+        fpath = resolve_data_path(ds_key, split=sp, lang="en")
+        sents, labels = read_mabsa_file(fpath)
 
-        total_sents = len(sents)
-        total_triplets = sum(len(l) for l in labels)
         pol_counts = {"positive": 0, "negative": 0, "neutral": 0}
-        aspect_list = []
-        for l in labels:
-            for tri in l:
-                if len(tri) >= 3:
-                    aspect_list.append(tri[0])
-                    p = tri[2].lower()
+        uniq_aspects = set()
+        null_cnt = 0
+        for lab in labels:
+            for t in lab:
+                if len(t) >= 3:
+                    a, p = str(t[0]).strip(), str(t[2]).strip().lower()
+                    uniq_aspects.add(a.lower())
+                    if a.upper() == "NULL":
+                        null_cnt += 1
                     if p in pol_counts:
                         pol_counts[p] += 1
 
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Tổng số câu", f"{total_sents:,}")
-        c2.metric("Tổng số nhãn bộ ba", f"{total_triplets:,}")
-        c3.metric("Khía cạnh duy nhất", f"{len(set(a.lower() for a in aspect_list)):,}")
-        c4.metric("Pos / Neg / Neu", f"{pol_counts['positive']} / {pol_counts['negative']} / {pol_counts['neutral']}")
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric("Tổng số câu", f"{len(sents):,}")
+        m2.metric("Tổng nhãn bộ ba", f"{sum(pol_counts.values()):,}")
+        m3.metric("Khía cạnh duy nhất", f"{len(uniq_aspects):,}")
+        m4.metric("Khía cạnh ẩn (NULL)", f"{null_cnt:,}")
 
-        df_pol = pd.DataFrame(list(pol_counts.items()), columns=["Cảm xúc", "Số lượng"])
-        fig_pie = px.pie(df_pol, values="Số lượng", names="Cảm xúc", color="Cảm xúc",
-                         color_discrete_map={"positive": "#28a745", "negative": "#dc3545", "neutral": "#ffc107"},
-                         title="Biểu đồ phân bố cảm xúc")
-        st.plotly_chart(fig_pie, use_container_width=True)
-
-        st.markdown("#### 10 mẫu câu đầu tiên:")
-        samples_df = [{"STT": i + 1, "Câu đánh giá": sents[i], "Nhãn (Triplets)": str(labels[i])}
-                      for i in range(min(10, len(sents)))]
-        st.dataframe(pd.DataFrame(samples_df), use_container_width=True)
+        c_chart, c_tbl = st.columns([1.2, 2.3])
+        with c_chart:
+            df_p = pd.DataFrame(list(pol_counts.items()), columns=["Cảm xúc", "Số lượng"])
+            fig_d = px.pie(df_p, values="Số lượng", names="Cảm xúc", hole=0.45, color="Cảm xúc",
+                           color_discrete_map=POL_COLORS, title="Phân bố cảm xúc")
+            st.plotly_chart(fig_d, width="stretch")
+        with c_tbl:
+            kw = st.text_input("Lọc mẫu câu theo từ khóa:", placeholder="vd: phòng, battery, 房间...")
+            rows_s = []
+            for idx, (s, l) in enumerate(zip(sents, labels), 1):
+                if kw.strip() and kw.strip().lower() not in s.lower():
+                    continue
+                rows_s.append({"#": idx, "Câu đánh giá": s, "Nhãn (Triplets)": str(l)})
+                if len(rows_s) >= 25:
+                    break
+            st.dataframe(pd.DataFrame(rows_s), width="stretch", height=340)
     except Exception as e:
-        st.error(f"Không thể nạp dữ liệu cho tùy chọn này: {e}")
-
-
-# TAB 3: SINGLE MODEL EVALUATION DETAIL
-with tab3:
-    st.subheader("📈 Chi Tiết Đánh Giá Từng Mô Hình (Đo lường trung thực từ results/)")
-
-    res_dir = "results"
-    avail_runs = sorted(
-        f for f in os.listdir(res_dir) if f.endswith(".json") and f != "data_analysis.json"
-    ) if os.path.isdir(res_dir) else []
-
-    if not avail_runs:
-        st.warning("Chưa tìm thấy tệp kết quả nào trong `results/`.")
-    else:
-        default_idx = avail_runs.index("xlmr_multi_on_en_test.json") if "xlmr_multi_on_en_test.json" in avail_runs else 0
-        selected_file = st.selectbox("Chọn tệp kết quả kiểm thử:", avail_runs, index=default_idx)
-        with open(os.path.join(res_dir, selected_file), "r", encoding="utf-8") as f:
-            data = json.load(f)
-
-        c1, c2, c3, c4, c5 = st.columns(5)
-        c1.metric("Micro F1-Score", f"{data.get('f1', 0):.2f}%")
-        c2.metric("Macro F1-Score", f"{data.get('macro_f1', 0):.2f}%")
-        c3.metric("Precision", f"{data.get('precision', 0):.2f}%")
-        c4.metric("Recall", f"{data.get('recall', 0):.2f}%")
-        c5.metric("Polarity Acc (Aspect đúng)", f"{data.get('polarity_acc_on_matched_aspects', 0):.2f}%")
-
-        st.markdown("---")
-        col_left, col_right = st.columns(2)
-
-        with col_left:
-            st.markdown("#### 🎯 Hiệu năng theo lớp cảm xúc")
-            per_class = data.get("per_class", {})
-            class_rows = []
-            for cls_name in ["positive", "negative", "neutral"]:
-                c_stats = per_class.get(cls_name, {})
-                class_rows.append({
-                    "Lớp cảm xúc": cls_name.upper(),
-                    "Precision (%)": f"{c_stats.get('precision', 0):.2f}",
-                    "Recall (%)": f"{c_stats.get('recall', 0):.2f}",
-                    "F1-Score (%)": f"{c_stats.get('f1', 0):.2f}",
-                    "Gold": c_stats.get("n_gold", 0),
-                    "Pred": c_stats.get("n_pred", 0),
-                    "TP": c_stats.get("tp", 0),
-                })
-            st.dataframe(pd.DataFrame(class_rows), use_container_width=True)
-
-        with col_right:
-            st.markdown("#### 🏢 Hiệu năng phân rã theo miền")
-            per_domain = data.get("per_domain", {})
-            dom_rows = []
-            for d_name, d_stats in per_domain.items():
-                neu_f1 = d_stats.get("per_class", {}).get("neutral", {}).get("f1", 0)
-                dom_rows.append({
-                    "Miền": d_name.capitalize(),
-                    "Số câu": d_stats.get("n_sentences", 0),
-                    "Micro F1 (%)": f"{d_stats.get('f1', 0):.2f}",
-                    "Macro F1 (%)": f"{d_stats.get('macro_f1', 0):.2f}",
-                    "Neutral F1 (%)": f"{neu_f1:.2f}",
-                })
-            if dom_rows:
-                st.dataframe(pd.DataFrame(dom_rows), use_container_width=True)
-
-        conf_mat = data.get("polarity_confusion(gold->pred)", {})
-        if conf_mat:
-            st.markdown("#### 🔀 Ma trận nhầm lẫn cảm xúc (Gold ➔ Pred)")
-            conf_df = pd.DataFrame(conf_mat).T
-            conf_df.columns = [f"Pred: {c}" for c in conf_df.columns]
-            conf_df.index = [f"Gold: {idx}" for idx in conf_df.index]
-            st.dataframe(conf_df, use_container_width=True)
-
-        tsv_path = os.path.join(res_dir, selected_file.replace(".json", "_predictions.tsv"))
-        if os.path.exists(tsv_path):
-            st.markdown("---")
-            st.markdown("#### 🔬 Phân tích mẫu dự đoán thực tế")
-            df_preds = pd.read_csv(tsv_path, sep="\t")
-            pred_col = "prediction" if "prediction" in df_preds.columns else "pred"
-            filter_opt = st.radio(
-                "Bộ lọc:",
-                ["Tất cả mẫu", "Chỉ các mẫu sai (Gold != Pred)",
-                 "Các mẫu chứa Neutral trong Gold", "Các mẫu Neutral dự đoán đúng"],
-                horizontal=True,
-            )
-            if filter_opt == "Chỉ các mẫu sai (Gold != Pred)":
-                df_preds = df_preds[df_preds["gold"] != df_preds[pred_col]]
-            elif filter_opt == "Các mẫu chứa Neutral trong Gold":
-                df_preds = df_preds[df_preds["gold"].str.contains("neutral", na=False)]
-            elif filter_opt == "Các mẫu Neutral dự đoán đúng":
-                df_preds = df_preds[
-                    df_preds["gold"].str.contains("neutral", na=False)
-                    & df_preds[pred_col].str.contains("neutral", na=False)
-                ]
-            st.caption(f"Hiển thị {min(50, len(df_preds))} / {len(df_preds)} mẫu:")
-            st.dataframe(df_preds.head(50), use_container_width=True)
-
-
-# TAB 4: MULTI-MODEL & MULTILINGUAL COMPARISON BENCHMARK
-with tab4:
-    st.subheader("🏆 Bảng Tổng Hợp So Sánh Đa Mô Hình & Đa Ngôn Ngữ (Tập Test)")
-    test_files = sorted(glob.glob(os.path.join("results", "*_test.json")))
-    if not test_files:
-        st.info("Chưa có file `*_test.json` trong thư mục `results/`.")
-    else:
-        rows = []
-        for path in test_files:
-            with open(path, "r", encoding="utf-8") as f:
-                d = json.load(f)
-            name = os.path.basename(path).replace("_test.json", "")
-            pc = d["per_class"]
-            rows.append({
-                "Thí nghiệm (Run)": name,
-                "Micro-F1 (%)": d["f1"],
-                "Macro-F1 (%)": d["macro_f1"],
-                "Positive F1": pc["positive"]["f1"],
-                "Negative F1": pc["negative"]["f1"],
-                "Neutral F1": pc["neutral"]["f1"],
-                "Aspect F1": d["aspect_only"]["f1"],
-                "Polarity Acc (%)": d["polarity_acc_on_matched_aspects"],
-            })
-        df_all = pd.DataFrame(rows).sort_values("Micro-F1 (%)", ascending=False)
-        st.dataframe(df_all, use_container_width=True)
-
-        fig_cmp = px.bar(
-            df_all,
-            x="Thí nghiệm (Run)",
-            y=["Micro-F1 (%)", "Macro-F1 (%)", "Neutral F1"],
-            barmode="group",
-            title="Đối sánh Micro-F1, Macro-F1 và Neutral F1 giữa tất cả các thí nghiệm",
-        )
-        st.plotly_chart(fig_cmp, use_container_width=True)
+        st.error(f"Không thể nạp dữ liệu: {e}")

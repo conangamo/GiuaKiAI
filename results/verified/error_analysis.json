@@ -1,0 +1,624 @@
+{
+  "counts": {
+    "mt5_wl8": {
+      "gold_total": 2185,
+      "correct": 1372,
+      "pred_total": 2062,
+      "boundary_error": 130,
+      "boundary_error_pred": 125,
+      "spurious_aspect": 329,
+      "missed_aspect": 290,
+      "spurious_NULL": 63,
+      "wrong_polarity_neutral_gold": 46,
+      "missed_NULL": 201,
+      "wrong_polarity": 146
+    },
+    "bart_wl8": {
+      "gold_total": 2185,
+      "correct": 1563,
+      "pred_total": 2150,
+      "boundary_error": 119,
+      "boundary_error_pred": 118,
+      "missed_aspect": 230,
+      "spurious_NULL": 77,
+      "spurious_aspect": 271,
+      "missed_NULL": 135,
+      "wrong_polarity_neutral_gold": 37,
+      "wrong_polarity": 101
+    },
+    "xlmr_en": {
+      "gold_total": 2185,
+      "correct": 1554,
+      "pred_total": 2117,
+      "spurious_NULL": 90,
+      "boundary_error": 105,
+      "boundary_error_pred": 112,
+      "missed_aspect": 241,
+      "missed_NULL": 143,
+      "spurious_aspect": 253,
+      "wrong_polarity": 104,
+      "wrong_polarity_neutral_gold": 38
+    },
+    "xlmr_vi": {
+      "gold_total": 2176,
+      "correct": 1379,
+      "pred_total": 1967,
+      "spurious_aspect": 244,
+      "missed_aspect": 345,
+      "wrong_polarity": 115,
+      "missed_NULL": 179,
+      "spurious_NULL": 104,
+      "boundary_error": 124,
+      "boundary_error_pred": 126,
+      "wrong_polarity_neutral_gold": 34
+    },
+    "xlmr_zh": {
+      "gold_total": 2181,
+      "correct": 1475,
+      "pred_total": 2077,
+      "spurious_aspect": 249,
+      "wrong_polarity_neutral_gold": 42,
+      "boundary_error": 148,
+      "boundary_error_pred": 145,
+      "missed_aspect": 263,
+      "missed_NULL": 150,
+      "wrong_polarity": 103,
+      "spurious_NULL": 96
+    },
+    "mt5multi_vi": {
+      "gold_total": 2176,
+      "correct": 1306,
+      "pred_total": 2124,
+      "missed_NULL": 205,
+      "spurious_aspect": 400,
+      "missed_aspect": 302,
+      "boundary_error": 136,
+      "boundary_error_pred": 133,
+      "wrong_polarity": 178,
+      "spurious_NULL": 85,
+      "wrong_polarity_neutral_gold": 49
+    }
+  },
+  "examples": {
+    "mt5_wl8": {
+      "boundary_error": [
+        [
+          "no backlit keyboard .",
+          "(keyboard, negative)",
+          "(backlit keyboard, negative)"
+        ],
+        [
+          "Love the enchiladas and chicken soup - and be sure to check out their specials .",
+          "(enchiladas, positive); (chicken soup, positive); (specials, positive)",
+          "(enchiladas and chicken soup, positive)"
+        ],
+        [
+          "Love the enchiladas and chicken soup - and be sure to check out their specials .",
+          "(enchiladas, positive); (chicken soup, positive); (specials, positive)",
+          "(enchiladas and chicken soup, positive)"
+        ],
+        [
+          "The taxi service available through the hotel was very friendly and helpful .",
+          "(taxi service, positive)",
+          "(service, positive)"
+        ]
+      ],
+      "spurious_aspect": [
+        [
+          "Our room had recently been refurbished and was lovely with even a drinking water tap .",
+          "(room, positive)",
+          "(room, positive); (drinking water tap, positive)"
+        ],
+        [
+          "Note , it did not have exercise facilities and the on site restaurant was pricey ; however , eating options were readily available at a number of restaurants within 1 to 3 minute walk .",
+          "(facilities, negative)",
+          "(NULL, positive); (restaurant, positive)"
+        ],
+        [
+          "Only complaint was the television in the room was too small .",
+          "(television, negative)",
+          "(TV, negative)"
+        ],
+        [
+          "Excellent location and view !",
+          "(location, positive)",
+          "(location, positive); (view, positive)"
+        ]
+      ],
+      "missed_aspect": [
+        [
+          "Note , it did not have exercise facilities and the on site restaurant was pricey ; however , eating options were readily available at a number of restaurants within 1 to 3 minute walk .",
+          "(facilities, negative)",
+          "(NULL, positive); (restaurant, positive)"
+        ],
+        [
+          "Only complaint was the television in the room was too small .",
+          "(television, negative)",
+          "(TV, negative)"
+        ],
+        [
+          "i really enjoy the 2 - 1 aspect of the device and really like how when folded into tablet mode , there aren ' t any weird groves on the sides .",
+          "(tablet mode, positive)",
+          "(device, positive)"
+        ],
+        [
+          "If I want to stand in line on Sunday for an hour to get average brunch food , then I would put Murphy 's at the top of the list .",
+          "(brunch food, neutral); (NULL, negative)",
+          "(Murphy 's, positive)"
+        ]
+      ],
+      "wrong_polarity": [
+        [
+          "the plugs are good and bad .",
+          "(plugs, neutral)",
+          "(plugs, positive)"
+        ],
+        [
+          "clean and tidy maid was a bit hit and miss with towels but not a problem beach was very nice and clean plenty of entertainment regardless of what you liked",
+          "(NULL, positive); (maid, neutral); (beach, positive)",
+          "(maid, positive); (beach, positive); (NULL, positive)"
+        ],
+        [
+          "Maybe it is good for that one night once in a blue moon when the chefs decide to use fish that 's half-way decent .",
+          "(fish, negative)",
+          "(fish, positive)"
+        ],
+        [
+          "this is nothing more than an okay laptop to get you through basic work activities .",
+          "(laptop, positive)",
+          "(laptop, neutral)"
+        ]
+      ]
+    },
+    "bart_wl8": {
+      "boundary_error": [
+        [
+          "no backlit keyboard .",
+          "(keyboard, negative)",
+          "(backlit keyboard, negative)"
+        ],
+        [
+          "Love the enchiladas and chicken soup - and be sure to check out their specials .",
+          "(enchiladas, positive); (chicken soup, positive); (specials, positive)",
+          "(enchiladas and chicken soup, positive); (specials, positive)"
+        ],
+        [
+          "Love the enchiladas and chicken soup - and be sure to check out their specials .",
+          "(enchiladas, positive); (chicken soup, positive); (specials, positive)",
+          "(enchiladas and chicken soup, positive); (specials, positive)"
+        ],
+        [
+          "got the second laptop , died within a month and same thing .",
+          "(second laptop, negative)",
+          "(laptop, negative)"
+        ]
+      ],
+      "missed_aspect": [
+        [
+          "Note , it did not have exercise facilities and the on site restaurant was pricey ; however , eating options were readily available at a number of restaurants within 1 to 3 minute walk .",
+          "(facilities, negative)",
+          "(NULL, negative); (on site restaurant, negative); (NULL, positive)"
+        ],
+        [
+          "Only complaint was the television in the room was too small .",
+          "(television, negative)",
+          "(TV, negative)"
+        ],
+        [
+          "the plugs are good and bad .",
+          "(plugs, neutral)",
+          "(plugges, positive)"
+        ],
+        [
+          "Above all we were impressed by the roof top bar , which serves free tea and coffee and was a fantastic place to watch the sun go down .",
+          "(roof top bar, positive)",
+          "(rooftop top bar, positive)"
+        ]
+      ],
+      "spurious_aspect": [
+        [
+          "Note , it did not have exercise facilities and the on site restaurant was pricey ; however , eating options were readily available at a number of restaurants within 1 to 3 minute walk .",
+          "(facilities, negative)",
+          "(NULL, negative); (on site restaurant, negative); (NULL, positive)"
+        ],
+        [
+          "Only complaint was the television in the room was too small .",
+          "(television, negative)",
+          "(TV, negative)"
+        ],
+        [
+          "the plugs are good and bad .",
+          "(plugs, neutral)",
+          "(plugges, positive)"
+        ],
+        [
+          "I guarantee you wo n't be disappointed , there 's also valet parking .",
+          "(NULL, positive)",
+          "(valet parking, positive)"
+        ]
+      ],
+      "wrong_polarity": [
+        [
+          "If I want to stand in line on Sunday for an hour to get average brunch food , then I would put Murphy 's at the top of the list .",
+          "(brunch food, neutral); (NULL, negative)",
+          "(brunch food, positive)"
+        ],
+        [
+          "this product was fantastic - - great build quality , screen resolution , keyboard - - until one day it stopped turning on .",
+          "(product, positive); (build quality, positive); (screen resolution, positive); (keyboard, positive); (NULL, negative)",
+          "(product, positive); (build quality, positive); (screen resolution, positive); (keyboard, negative)"
+        ],
+        [
+          "with all the great spec hardware in this laptop , why would you put a 5400rpm hard drive in this unit ?",
+          "(spec, positive); (hardware, positive); (hard drive, negative)",
+          "(spec hardware, positive); (laptop, negative); (hard drive, positive)"
+        ],
+        [
+          "Maybe it is good for that one night once in a blue moon when the chefs decide to use fish that 's half-way decent .",
+          "(fish, negative)",
+          "(fish, positive)"
+        ]
+      ]
+    },
+    "xlmr_en": {
+      "boundary_error": [
+        [
+          "no backlit keyboard .",
+          "(keyboard, negative)",
+          "(backlit keyboard, negative)"
+        ],
+        [
+          "i really enjoy the 2 - 1 aspect of the device and really like how when folded into tablet mode , there aren ' t any weird groves on the sides .",
+          "(tablet mode, positive)",
+          "(device, positive); (tablet, positive)"
+        ],
+        [
+          "got the second laptop , died within a month and same thing .",
+          "(second laptop, negative)",
+          "(laptop, negative)"
+        ],
+        [
+          "this product was fantastic - - great build quality , screen resolution , keyboard - - until one day it stopped turning on .",
+          "(product, positive); (build quality, positive); (screen resolution, positive); (keyboard, positive); (NULL, negative)",
+          "(product, positive); (build quality, positive); (screen, positive); (keyboard, positive)"
+        ]
+      ],
+      "missed_aspect": [
+        [
+          "Note , it did not have exercise facilities and the on site restaurant was pricey ; however , eating options were readily available at a number of restaurants within 1 to 3 minute walk .",
+          "(facilities, negative)",
+          "(NULL, positive)"
+        ],
+        [
+          "If I want to stand in line on Sunday for an hour to get average brunch food , then I would put Murphy 's at the top of the list .",
+          "(brunch food, neutral); (NULL, negative)",
+          "None"
+        ],
+        [
+          "The waiter was a bit unfriendly and the feel of the restaurant was crowded .",
+          "(waiter, negative); (feel, negative)",
+          "(waiter, negative)"
+        ],
+        [
+          "with all the great spec hardware in this laptop , why would you put a 5400rpm hard drive in this unit ?",
+          "(spec, positive); (hardware, positive); (hard drive, negative)",
+          "(spec hardware, positive); (laptop, positive)"
+        ]
+      ],
+      "spurious_aspect": [
+        [
+          "Took forever to get our order taken , water refills were too much to ask for and the only time she was fast was when we asked for our bill when we could get her attention .",
+          "(NULL, negative)",
+          "(water, negative); (NULL, negative)"
+        ],
+        [
+          "I guarantee you wo n't be disappointed , there 's also valet parking .",
+          "(NULL, positive)",
+          "(valet parking, positive); (NULL, positive)"
+        ],
+        [
+          "i really enjoy the 2 - 1 aspect of the device and really like how when folded into tablet mode , there aren ' t any weird groves on the sides .",
+          "(tablet mode, positive)",
+          "(device, positive); (tablet, positive)"
+        ],
+        [
+          "Above all we were impressed by the roof top bar , which serves free tea and coffee and was a fantastic place to watch the sun go down .",
+          "(roof top bar, positive)",
+          "(roof top bar, positive); (tea, positive)"
+        ]
+      ],
+      "wrong_polarity": [
+        [
+          "I 'm astonished that this restaurant is categorized as $ $ $ rather than $ $ $ $ .",
+          "(restaurant, negative)",
+          "(restaurant, positive)"
+        ],
+        [
+          "Maybe it is good for that one night once in a blue moon when the chefs decide to use fish that 's half-way decent .",
+          "(fish, negative)",
+          "(fish, positive)"
+        ],
+        [
+          "Good value for money , very clean and OK breakfast .",
+          "(NULL, positive); (breakfast, neutral)",
+          "(breakfast, positive); (NULL, positive)"
+        ],
+        [
+          "finally got the warranty honored after almost 6 months .",
+          "(warranty, negative)",
+          "(warranty, positive)"
+        ]
+      ]
+    },
+    "xlmr_vi": {
+      "spurious_aspect": [
+        [
+          "Thật là một món ăn ngon và giòn tan!",
+          "(NULL, positive)",
+          "(tan, positive); (NULL, positive)"
+        ],
+        [
+          "Chúng được đựng trong hộp đựng tiện lợi và kèm theo một ít kem phủ tự làm; rất nhẹ và không quá ngọt.",
+          "(NULL, positive)",
+          "(hộp đựng, positive); (NULL, positive)"
+        ],
+        [
+          "Một nhân viên lễ tân luôn tỏ ra khó chịu, thiếu nhiệt tình đã ngăn cản việc đưa ra đánh giá tuyệt vời.",
+          "(NULL, negative)",
+          "(nhân viên lễ tân, negative)"
+        ],
+        [
+          "Tôi thực sự yêu chiếc máy tính xách tay này  , nó có kích thước đẹp, 15.",
+          "(NULL, positive)",
+          "(máy tính xách tay, positive)"
+        ]
+      ],
+      "missed_aspect": [
+        [
+          "Tôi đã ở tại khách sạn này vào đầu tháng 3, mặc dù vị trí rất tuyệt vời, chúng tôi sẽ không quay lại khách sạn này.",
+          "(vị trí, positive); (khách sạn, negative)",
+          "(vị trí, positive)"
+        ],
+        [
+          "khi đang sử dụng, máy tự khởi động lại, sau đó vào vòng lặp khởi động vô tận, nên tôi đã thử khôi phục cài đặt gốc, giờ máy báo chrome os bị thiếu hoặc hỏng.",
+          "(chrome os, negative)",
+          "None"
+        ],
+        [
+          "Tuyệt vời Vị trí Vị trí tuyệt vời, tôi muốn giới thiệu khách sạn này khách sạn cho kỳ nghỉ ngắn ngày trong thành phố!",
+          "(Vị trí, positive); (khách sạn, positive)",
+          "(Vị trí, positive)"
+        ],
+        [
+          "Vấn đề duy nhất là căn hộ 3 phòng ngủ không có phòng khách phòng và không có bếp đầy đủ tiện nghi.",
+          "(phòng, negative)",
+          "(NULL, negative)"
+        ]
+      ],
+      "wrong_polarity": [
+        [
+          "Tôi mới sử dụng sản phẩm này được 3 tháng.",
+          "(NULL, negative)",
+          "(NULL, neutral)"
+        ],
+        [
+          "bánh kếp nên lớn hơn (ít nhất là 8``) để biện minh cho chi phí ngay cả với những sản phẩm độc đáo.",
+          "(bánh kếp, negative)",
+          "(bánh kếp, positive)"
+        ],
+        [
+          "– Tôi đã ăn ở đây hơn 8 năm nay và chưa bao giờ gặp phải một bữa ăn nào tệ bữa ăn.",
+          "(bữa ăn, positive)",
+          "(bữa ăn, negative)"
+        ],
+        [
+          "Đánh giá trước đó cho biết thân thiện với trẻ em... giúp tôi có thời gian nghỉ ngơi thoải mái khi có hai đứa con nhỏ.",
+          "(NULL, negative)",
+          "(NULL, positive)"
+        ]
+      ],
+      "boundary_error": [
+        [
+          "cập nhật: đây là chiếc máy tính tệ nhất mà tôi từng mua.",
+          "(máy tính, negative)",
+          "(máy, negative); (NULL, negative)"
+        ],
+        [
+          "a Chromebook đáp ứng hầu hết những gì tôi cần, ngoại trừ chơi game.",
+          "(Chromebook, positive)",
+          "(a Chromebook, positive)"
+        ],
+        [
+          "nhạc phát ra rất hợp thời, khoảng 20-30 bản nhạc pop nhạc, nhưng loa siêu trầm của hệ thống âm thanh lại nằm dưới ghế của tôi, điều này trở nên khó chịu vào giữa bữa tối.",
+          "(nhạc, positive); (loa siêu trầm của hệ thống âm thanh, negative)",
+          "(nhạc, positive); (loa, negative)"
+        ],
+        [
+          "cuối cùng đã nhận được bảo hành sau gần 6 tháng.",
+          "(bảo hành, negative)",
+          "(bảo, negative)"
+        ]
+      ]
+    },
+    "xlmr_zh": {
+      "spurious_aspect": [
+        [
+          "糟糕位置、傲慢工作人员以及餐厅看上去更像军队食堂而不是酒店餐厅，所有这一切都导致这次酒店体验非常不愉快。",
+          "(位置, negative); (工作人员, negative)",
+          "(位置, negative); (工作人员, negative); (餐厅, negative)"
+        ],
+        [
+          "首先，我们可爱的服务员布鲁克很快就过来为我拿下饮料订单。",
+          "(布鲁克, positive)",
+          "(服务员, positive)"
+        ],
+        [
+          "这个地方是我妈妈做的饭菜以外最好的。",
+          "(NULL, positive)",
+          "(地方, positive)"
+        ],
+        [
+          "41 绝对是一颗宝石，它很舒适，而且工作人员非常周到、真诚友好。",
+          "(工作人员, positive)",
+          "(41, positive); (工作人员, positive)"
+        ]
+      ],
+      "wrong_polarity": [
+        [
+          "它不是最便宜的寿司但每次都是值得的。",
+          "(寿司, neutral); (寿司, positive)",
+          "(寿司, positive)"
+        ],
+        [
+          "服务 不错。",
+          "(服务, neutral)",
+          "(服务, positive)"
+        ],
+        [
+          "从 食物 方面来说，还不错，但是考虑到 餐厅 并不是一个高档的地方，所以价格有点贵。",
+          "(食物, neutral); (餐厅, negative); (餐厅, neutral)",
+          "(食物, neutral); (餐厅, negative)"
+        ],
+        [
+          "声音 对我来说不错，但不如 外部扬声器。",
+          "(声音, positive); (外部扬声器, positive)",
+          "(声音, neutral)"
+        ]
+      ],
+      "boundary_error": [
+        [
+          "土豆配菜美味极了，labne（酸奶酱）也同样美味。",
+          "(土豆配菜, positive); (labne（酸奶酱, positive)",
+          "(土豆配菜, positive); (labne（酸奶酱）, positive)"
+        ],
+        [
+          "这是一个非常适合观赏人们的地方。",
+          "(地方, positive)",
+          "(的地方, positive); (NULL, positive)"
+        ],
+        [
+          "唯一的问题是 3 间卧室没有客厅房间也没有全套厨房",
+          "(房间, negative)",
+          "(卧室, negative); (客厅房间, negative); (厨房, negative); (NULL, negative)"
+        ],
+        [
+          "它的速度更快，屏幕更漂亮，并且拥有两倍的内存和四倍的驱动器空间。",
+          "(NULL, positive); (屏幕, positive); (内存, positive); (驱动器空间, positive)",
+          "(屏幕, positive); (内存, positive); (驱动, positive); (NULL, positive)"
+        ]
+      ],
+      "missed_aspect": [
+        [
+          "首先，我们可爱的服务员布鲁克很快就过来为我拿下饮料订单。",
+          "(布鲁克, positive)",
+          "(服务员, positive)"
+        ],
+        [
+          "声音 对我来说不错，但不如 外部扬声器。",
+          "(声音, positive); (外部扬声器, positive)",
+          "(声音, neutral)"
+        ],
+        [
+          "房间和走廊有点旧了，但是一尘不染，而且有很多便利设施。",
+          "(房间, negative); (走廊, negative); (房间, positive); (走廊, positive); (便利设施, positive)",
+          "(房间, negative); (走廊, negative)"
+        ],
+        [
+          "室外露台区有一个简短的菜单。",
+          "(菜单, neutral)",
+          "None"
+        ]
+      ]
+    },
+    "mt5multi_vi": {
+      "spurious_aspect": [
+        [
+          "Với tư cách là một thành viên trong nhóm nhỏ gồm bốn người, đồ ăn của chúng tôi được mang đến mà không có lời bình luận nào;",
+          "(NULL, negative)",
+          "(thành viên, positive); (đồ ăn, positive)"
+        ],
+        [
+          "Với tư cách là một thành viên trong nhóm nhỏ gồm bốn người, đồ ăn của chúng tôi được mang đến mà không có lời bình luận nào;",
+          "(NULL, negative)",
+          "(thành viên, positive); (đồ ăn, positive)"
+        ],
+        [
+          "Thật là một món ăn ngon và giòn tan!",
+          "(NULL, positive)",
+          "(món ăn, positive)"
+        ],
+        [
+          "đã ăn nhiều món nhưng món TUYỆT NHẤT là tôm hùm 3 cách.",
+          "(tôm hùm 3 cách, positive)",
+          "(món, positive); (tôm hùm 3, positive)"
+        ]
+      ],
+      "missed_aspect": [
+        [
+          "Tôi đã ở tại khách sạn này vào đầu tháng 3, mặc dù vị trí rất tuyệt vời, chúng tôi sẽ không quay lại khách sạn này.",
+          "(vị trí, positive); (khách sạn, negative)",
+          "(vị trí, positive)"
+        ],
+        [
+          "khách sạn nằm ở vị trí thuận tiện gần các phương tiện giao thông công cộng và chúng tôi luôn nhận được chỉ dẫn tốt tại quầy lễ tân.",
+          "(NULL, positive); (quầy lễ tân, positive)",
+          "(khách sạn, positive); (vị trí, positive)"
+        ],
+        [
+          "Tuy nhiên, việc xây dựng bên trong được thực hiện quá tiết kiệm và có rất nhiều công việc bảo trì bị trì hoãn trong phòng.",
+          "(phòng, negative)",
+          "(NULL, negative)"
+        ],
+        [
+          "Chúng tôi cũng thích các hoạt động bên hồ bơi như các bài học tiếng Tây Ban Nha, Thể dục nhịp điệu dưới nước - cảm ơn nhóm hoạt động đã làm việc rất tuyệt vời.",
+          "(các hoạt động bên hồ bơi, positive); (nhóm hoạt động, positive)",
+          "(NULL, positive)"
+        ]
+      ],
+      "boundary_error": [
+        [
+          "đã ăn nhiều món nhưng món TUYỆT NHẤT là tôm hùm 3 cách.",
+          "(tôm hùm 3 cách, positive)",
+          "(món, positive); (tôm hùm 3, positive)"
+        ],
+        [
+          "khi đang sử dụng, máy tự khởi động lại, sau đó vào vòng lặp khởi động vô tận, nên tôi đã thử khôi phục cài đặt gốc, giờ máy báo chrome os bị thiếu hoặc hỏng.",
+          "(chrome os, negative)",
+          "(máy báo chrome os, negative)"
+        ],
+        [
+          "bóng bẩy thiết kế .",
+          "(thiết kế, positive)",
+          "(bóng bẩy thiết kế, positive)"
+        ],
+        [
+          "Vấn đề duy nhất là căn hộ 3 phòng ngủ không có phòng khách phòng và không có bếp đầy đủ tiện nghi.",
+          "(phòng, negative)",
+          "(phòng khách phòng, negative); (phòng khách phòng, negative)"
+        ]
+      ],
+      "wrong_polarity": [
+        [
+          "đơn vị có giá ban đầu là 275 đô la, vì vậy không đáng để sửa chữa.",
+          "(đơn vị, negative)",
+          "(đơn vị, neutral)"
+        ],
+        [
+          "Tôi mới sử dụng sản phẩm này được 3 tháng.",
+          "(NULL, negative)",
+          "(NULL, positive)"
+        ],
+        [
+          "Không gian có hạn, nhưng thức ăn đã bù đắp lại.",
+          "(Không gian, negative); (thức ăn, positive)",
+          "(Không gian, neutral); (thức ăn, negative)"
+        ],
+        [
+          "Không gian có hạn, nhưng thức ăn đã bù đắp lại.",
+          "(Không gian, negative); (thức ăn, positive)",
+          "(Không gian, neutral); (thức ăn, negative)"
+        ]
+      ]
+    }
+  }
+}
